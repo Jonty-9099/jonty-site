@@ -1,6 +1,78 @@
 {
  "recently_played": [
   {
+   "name": "Somebody Else",
+   "artists": [
+    "The 1975"
+   ],
+   "album": "I like it when you sleep, for you are so beautiful yet so unaware of it",
+   "image": "https://i.scdn.co/image/ab67616d00004851d3de03550f715df1ea7e0c08",
+   "url": "https://open.spotify.com/track/5hc71nKsUgtwQ3z52KEKQk",
+   "played_at": "2026-11-29T12:54:34.628Z"
+  },
+  {
+   "name": "2 Hard 4 The Radio",
+   "artists": [
+    "Drake"
+   ],
+   "album": "ICEMAN",
+   "image": "https://i.scdn.co/image/ab67616d00004851fe9d3ab9adb1d3b59835b81c",
+   "url": "https://open.spotify.com/track/7COiiObIVJIdBcW3J43Iy2",
+   "played_at": "2026-11-29T12:49:15.034Z"
+  },
+  {
+   "name": "I Am Not Okay",
+   "artists": [
+    "Jelly Roll"
+   ],
+   "album": "Beautifully Broken",
+   "image": "https://i.scdn.co/image/ab67616d00004851d80f1f7607d4b12390321773",
+   "url": "https://open.spotify.com/track/3SaS0Va6o6jYkWvadT86C6",
+   "played_at": "2026-11-29T12:44:33.813Z"
+  },
+  {
+   "name": "Triple OG",
+   "artists": [
+    "DIVINE"
+   ],
+   "album": "Walking on Water",
+   "image": "https://i.scdn.co/image/ab67616d00004851c9750cf7a3824ab5499302f9",
+   "url": "https://open.spotify.com/track/1VvVYNXnnK9Asilj7j3GxF",
+   "played_at": "2026-11-29T11:55:35.604Z"
+  },
+  {
+   "name": "Akhiyaan Gulaab (From \"Teri Baaton Mein Aisa Uljha Jiya\")",
+   "artists": [
+    "Mitraz"
+   ],
+   "album": "Akhiyaan Gulaab (From \"Teri Baaton Mein Aisa Uljha Jiya\")",
+   "image": "https://i.scdn.co/image/ab67616d0000485152e3a807b72281cb40c08092",
+   "url": "https://open.spotify.com/track/0M0ANKNzmM4Odd7FNKghzW",
+   "played_at": "2026-11-29T11:52:31.507Z"
+  },
+  {
+   "name": "DAMN IT RABBIT",
+   "artists": [
+    "whysoKai",
+    "Aditya Pushkarna"
+   ],
+   "album": "Hustle 5 - Episode 10",
+   "image": "https://i.scdn.co/image/ab67616d00004851ae5743115b70eeb4928bfbf1",
+   "url": "https://open.spotify.com/track/41P5ixs4bxZENT3IvvxOSw",
+   "played_at": "2026-11-29T11:49:39.869Z"
+  },
+  {
+   "name": "See You In My Dreams (feat. SZA)",
+   "artists": [
+    "Victoria Monét",
+    "SZA"
+   ],
+   "album": "Frequency Of Love",
+   "image": "https://i.scdn.co/image/ab67616d0000485196c1d798f17bede9a5457507",
+   "url": "https://open.spotify.com/track/5sDYIz1pOavfbjfMVIMOzW",
+   "played_at": "2026-11-29T11:46:36.180Z"
+  },
+  {
    "name": "Need A Favor",
    "artists": [
     "Jelly Roll"
@@ -30,80 +102,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
    "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd",
    "played_at": "2026-11-29T01:21:50.202Z"
-  },
-  {
-   "name": "Last Night",
-   "artists": [
-    "Morgan Wallen"
-   ],
-   "album": "One Thing At A Time",
-   "image": "https://i.scdn.co/image/ab67616d00004851c37a94d92b0a874ba2419ed7",
-   "url": "https://open.spotify.com/track/583dMdiUquLMenarTp7PQm",
-   "played_at": "2026-11-29T01:18:00.201Z"
-  },
-  {
-   "name": "Losin Control",
-   "artists": [
-    "Russ"
-   ],
-   "album": "There's Really A Wolf",
-   "image": "https://i.scdn.co/image/ab67616d00004851cb045e684adce8d49ada4045",
-   "url": "https://open.spotify.com/track/4cxMGhkinTocPSVVKWIw0d",
-   "played_at": "2026-11-29T01:15:06.301Z"
-  },
-  {
-   "name": "Do Not Disturb",
-   "artists": [
-    "Drake"
-   ],
-   "album": "More Life",
-   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
-   "url": "https://open.spotify.com/track/2KvHC9z14GSl4YpkNMX384",
-   "played_at": "2026-11-28T23:48:06.699Z"
-  },
-  {
-   "name": "Do Not Disturb",
-   "artists": [
-    "Drake"
-   ],
-   "album": "More Life",
-   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
-   "url": "https://open.spotify.com/track/2KvHC9z14GSl4YpkNMX384",
-   "played_at": "2026-11-28T23:07:01.985Z"
-  },
-  {
-   "name": "exes",
-   "artists": [
-    "Tate McRae"
-   ],
-   "album": "THINK LATER",
-   "image": "https://i.scdn.co/image/ab67616d00004851c4258b134ff5756932f9c46f",
-   "url": "https://open.spotify.com/track/4E63weMCaNZuGPEFMnuEi8",
-   "played_at": "2026-11-28T22:19:08.788Z"
-  },
-  {
-   "name": "Habits (Stay High)",
-   "artists": [
-    "Tove Lo"
-   ],
-   "album": "Queen Of The Clouds",
-   "image": "https://i.scdn.co/image/ab67616d00004851edbdf62135e9112a98bffa0c",
-   "url": "https://open.spotify.com/track/14OxJlLdcHNpgsm4DRwDOB",
-   "played_at": "2026-11-28T22:15:50.385Z"
-  },
-  {
-   "name": "Move",
-   "artists": [
-    "Adam Port",
-    "Stryv",
-    "Keinemusik",
-    "Orso",
-    "Malachiii"
-   ],
-   "album": "Move",
-   "image": "https://i.scdn.co/image/ab67616d00004851a959d221820e650bee1ca487",
-   "url": "https://open.spotify.com/track/1BJJbSX6muJVF2AK7uH1x4",
-   "played_at": "2026-11-28T13:41:20.501Z"
   }
  ],
  "top_artists": [
@@ -422,5 +420,5 @@
    ]
   }
  },
- "updated_at": "2026-11-29T02:47:59+00:00"
+ "updated_at": "2026-11-29T19:30:21+00:00"
 }
