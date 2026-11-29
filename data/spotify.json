@@ -1,6 +1,97 @@
 {
  "recently_played": [
   {
+   "name": "Need A Favor",
+   "artists": [
+    "Jelly Roll"
+   ],
+   "album": "Whitsitt Chapel",
+   "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
+   "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy",
+   "played_at": "2026-11-29T01:28:33.602Z"
+  },
+  {
+   "name": "Liar",
+   "artists": [
+    "Jelly Roll"
+   ],
+   "album": "Beautifully Broken",
+   "image": "https://i.scdn.co/image/ab67616d00004851d80f1f7607d4b12390321773",
+   "url": "https://open.spotify.com/track/0llPOBVoJYDAtdmVlNE41A",
+   "played_at": "2026-11-29T01:25:15.685Z"
+  },
+  {
+   "name": "Bloodline",
+   "artists": [
+    "Alex Warren",
+    "Jelly Roll"
+   ],
+   "album": "You'll Be Alright, Kid",
+   "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
+   "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd",
+   "played_at": "2026-11-29T01:21:50.202Z"
+  },
+  {
+   "name": "Last Night",
+   "artists": [
+    "Morgan Wallen"
+   ],
+   "album": "One Thing At A Time",
+   "image": "https://i.scdn.co/image/ab67616d00004851c37a94d92b0a874ba2419ed7",
+   "url": "https://open.spotify.com/track/583dMdiUquLMenarTp7PQm",
+   "played_at": "2026-11-29T01:18:00.201Z"
+  },
+  {
+   "name": "Losin Control",
+   "artists": [
+    "Russ"
+   ],
+   "album": "There's Really A Wolf",
+   "image": "https://i.scdn.co/image/ab67616d00004851cb045e684adce8d49ada4045",
+   "url": "https://open.spotify.com/track/4cxMGhkinTocPSVVKWIw0d",
+   "played_at": "2026-11-29T01:15:06.301Z"
+  },
+  {
+   "name": "Do Not Disturb",
+   "artists": [
+    "Drake"
+   ],
+   "album": "More Life",
+   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
+   "url": "https://open.spotify.com/track/2KvHC9z14GSl4YpkNMX384",
+   "played_at": "2026-11-28T23:48:06.699Z"
+  },
+  {
+   "name": "Do Not Disturb",
+   "artists": [
+    "Drake"
+   ],
+   "album": "More Life",
+   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
+   "url": "https://open.spotify.com/track/2KvHC9z14GSl4YpkNMX384",
+   "played_at": "2026-11-28T23:07:01.985Z"
+  },
+  {
+   "name": "exes",
+   "artists": [
+    "Tate McRae"
+   ],
+   "album": "THINK LATER",
+   "image": "https://i.scdn.co/image/ab67616d00004851c4258b134ff5756932f9c46f",
+   "url": "https://open.spotify.com/track/4E63weMCaNZuGPEFMnuEi8",
+   "played_at": "2026-11-28T22:19:08.788Z"
+  },
+  {
+   "name": "Habits (Stay High)",
+   "artists": [
+    "Tove Lo"
+   ],
+   "album": "Queen Of The Clouds",
+   "image": "https://i.scdn.co/image/ab67616d00004851edbdf62135e9112a98bffa0c",
+   "url": "https://open.spotify.com/track/14OxJlLdcHNpgsm4DRwDOB",
+   "played_at": "2026-11-28T22:15:50.385Z"
+  },
+  {
    "name": "Move",
    "artists": [
     "Adam Port",
@@ -13,98 +104,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851a959d221820e650bee1ca487",
    "url": "https://open.spotify.com/track/1BJJbSX6muJVF2AK7uH1x4",
    "played_at": "2026-11-28T13:41:20.501Z"
-  },
-  {
-   "name": "What You Need",
-   "artists": [
-    "Tems"
-   ],
-   "album": "Love Is A Kingdom",
-   "image": "https://i.scdn.co/image/ab67616d000048514522df9fc7103540be3e7950",
-   "url": "https://open.spotify.com/track/7x5RhTT2bzS6CCQFeNb5HU",
-   "played_at": "2026-11-28T12:27:21.223Z"
-  },
-  {
-   "name": "So Good (feat. Kendrick Lamar)",
-   "artists": [
-    "Jhené Aiko",
-    "Kendrick Lamar"
-   ],
-   "album": "Westside Whimsy",
-   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
-   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
-   "played_at": "2026-11-28T12:23:55.525Z"
-  },
-  {
-   "name": "So Easy (To Fall In Love)",
-   "artists": [
-    "Olivia Dean"
-   ],
-   "album": "The Art of Loving",
-   "image": "https://i.scdn.co/image/ab67616d000048519a336bfb6d40bbd90a507417",
-   "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
-   "played_at": "2026-11-28T12:20:06.128Z"
-  },
-  {
-   "name": "Love Me Not",
-   "artists": [
-    "Ravyn Lenae"
-   ],
-   "album": "Bird's Eye",
-   "image": "https://i.scdn.co/image/ab67616d000048510e62daaea2c7b94053e1c142",
-   "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
-   "played_at": "2026-11-28T12:17:17.326Z"
-  },
-  {
-   "name": "hate that i made you love me",
-   "artists": [
-    "Ariana Grande"
-   ],
-   "album": "hate that i made you love me",
-   "image": "https://i.scdn.co/image/ab67616d00004851b622d42c30697e1e1414343c",
-   "url": "https://open.spotify.com/track/20jbSiX29FDX4oQxBXyUEi",
-   "played_at": "2026-11-28T12:14:12.028Z"
-  },
-  {
-   "name": "Massive",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Honestly, Nevermind",
-   "image": "https://i.scdn.co/image/ab67616d0000485122dfcfcc0742f339986d20cb",
-   "url": "https://open.spotify.com/track/0oiv4E896TUTTeQU0cmIui",
-   "played_at": "2026-11-27T21:25:53.524Z"
-  },
-  {
-   "name": "MIA",
-   "artists": [
-    "Bad Bunny",
-    "Drake"
-   ],
-   "album": "X 100PRE",
-   "image": "https://i.scdn.co/image/ab67616d00004851519266cd05491a5b5bc22d1e",
-   "url": "https://open.spotify.com/track/3gE4eQH3K83Sght0ZLvuBK",
-   "played_at": "2026-11-27T21:20:38.543Z"
-  },
-  {
-   "name": "Dog Days Are Over",
-   "artists": [
-    "Florence + The Machine"
-   ],
-   "album": "Lungs (Deluxe Edition)",
-   "image": "https://i.scdn.co/image/ab67616d000048510672b0f8756ae2af86e8a5ce",
-   "url": "https://open.spotify.com/track/1YLJVmuzeM2YSUkCCaTNUB",
-   "played_at": "2026-11-27T21:16:11.404Z"
-  },
-  {
-   "name": "Dog Days Are Over",
-   "artists": [
-    "Florence + The Machine"
-   ],
-   "album": "Lungs (Deluxe Edition)",
-   "image": "https://i.scdn.co/image/ab67616d000048510672b0f8756ae2af86e8a5ce",
-   "url": "https://open.spotify.com/track/1YLJVmuzeM2YSUkCCaTNUB",
-   "played_at": "2026-11-27T21:11:52.916Z"
   }
  ],
  "top_artists": [
@@ -423,5 +422,5 @@
    ]
   }
  },
- "updated_at": "2026-11-28T13:51:49+00:00"
+ "updated_at": "2026-11-29T02:47:59+00:00"
 }
