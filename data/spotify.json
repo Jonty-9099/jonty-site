@@ -1,6 +1,100 @@
 {
  "recently_played": [
   {
+   "name": "Massive",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Honestly, Nevermind",
+   "image": "https://i.scdn.co/image/ab67616d0000485122dfcfcc0742f339986d20cb",
+   "url": "https://open.spotify.com/track/0oiv4E896TUTTeQU0cmIui",
+   "played_at": "2026-12-05T17:16:13.921Z"
+  },
+  {
+   "name": "Headlines",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Take Care (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d00004851c7ea04a9b455e3f68ef82550",
+   "url": "https://open.spotify.com/track/6LxSe8YmdPxy095Ux6znaQ",
+   "played_at": "2026-12-05T17:10:36.527Z"
+  },
+  {
+   "name": "One Dance",
+   "artists": [
+    "Drake",
+    "Wizkid",
+    "Kyla"
+   ],
+   "album": "Views",
+   "image": "https://i.scdn.co/image/ab67616d000048519416ed64daf84936d89e671c",
+   "url": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
+   "played_at": "2026-12-05T17:01:43.327Z"
+  },
+  {
+   "name": "I Had Some Help (Feat. Morgan Wallen)",
+   "artists": [
+    "Post Malone",
+    "Morgan Wallen"
+   ],
+   "album": "I Had Some Help",
+   "image": "https://i.scdn.co/image/ab67616d0000485197306976e3eb8aad53b754eb",
+   "url": "https://open.spotify.com/track/7221xIgOnuakPdLqT0F3nP",
+   "played_at": "2026-12-05T16:59:52.423Z"
+  },
+  {
+   "name": "ATM",
+   "artists": [
+    "Don Toliver"
+   ],
+   "album": "OCTANE",
+   "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
+   "url": "https://open.spotify.com/track/03auLpFLdCv4HozP4pQseu",
+   "played_at": "2026-12-05T16:56:46.543Z"
+  },
+  {
+   "name": "Choosin' Texas",
+   "artists": [
+    "Ella Langley"
+   ],
+   "album": "Dandelion",
+   "image": "https://i.scdn.co/image/ab67616d000048518606848da949bbaddf447d87",
+   "url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
+   "played_at": "2026-12-05T16:54:23.355Z"
+  },
+  {
+   "name": "DAMN IT RABBIT",
+   "artists": [
+    "whysoKai",
+    "Aditya Pushkarna"
+   ],
+   "album": "Hustle 5 - Episode 10",
+   "image": "https://i.scdn.co/image/ab67616d00004851ae5743115b70eeb4928bfbf1",
+   "url": "https://open.spotify.com/track/41P5ixs4bxZENT3IvvxOSw",
+   "played_at": "2026-12-05T16:50:37.549Z"
+  },
+  {
+   "name": "Quebec",
+   "artists": [
+    "Drake"
+   ],
+   "album": "HABIBTI (FOMO)",
+   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
+   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
+   "played_at": "2026-12-05T16:48:14.154Z"
+  },
+  {
+   "name": "Believe In Me",
+   "artists": [
+    "Robin Knaak"
+   ],
+   "album": "Believe In Me",
+   "image": "https://i.scdn.co/image/ab67616d00004851ed7b0472a9b42f5ff47fd29d",
+   "url": "https://open.spotify.com/track/16dZuIVe6C9fZFRpd7XBnq",
+   "played_at": "2026-12-05T16:45:07.864Z"
+  },
+  {
    "name": "Lose Control",
    "artists": [
     "Teddy Swims"
@@ -9,99 +103,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851ebea8d4457c4db5b2088f287",
    "url": "https://open.spotify.com/track/17phhZDn6oGtzMe56NuWvj",
    "played_at": "2026-12-05T02:07:10.243Z"
-  },
-  {
-   "name": "Cupid's Chokehold / Breakfast in America",
-   "artists": [
-    "Gym Class Heroes"
-   ],
-   "album": "The Papercut Chronicles",
-   "image": "https://i.scdn.co/image/ab67616d00004851faa6560290393ee2057a6581",
-   "url": "https://open.spotify.com/track/2Lhdl74nwwVGOE2Gv35QuK",
-   "played_at": "2026-12-05T00:28:16.460Z"
-  },
-  {
-   "name": "Wait a Minute!",
-   "artists": [
-    "WILLOW"
-   ],
-   "album": "ARDIPITHECUS",
-   "image": "https://i.scdn.co/image/ab67616d0000485153b17b025865ae89bcb68062",
-   "url": "https://open.spotify.com/track/0y60itmpH0aPKsFiGxmtnh",
-   "played_at": "2026-12-05T00:24:20.557Z"
-  },
-  {
-   "name": "Messy",
-   "artists": [
-    "Lola Young"
-   ],
-   "album": "Messy",
-   "image": "https://i.scdn.co/image/ab67616d00004851a0cb974834e04f46b63b99a8",
-   "url": "https://open.spotify.com/track/3SKH53SPQbEnZR4cJPVaz2",
-   "played_at": "2026-12-04T22:30:27.513Z"
-  },
-  {
-   "name": "Just A Girl",
-   "artists": [
-    "No Doubt"
-   ],
-   "album": "Tragic Kingdom",
-   "image": "https://i.scdn.co/image/ab67616d000048516ebd5e789646a833b8f7d4ba",
-   "url": "https://open.spotify.com/track/5lWRaa0fBxDE5yU91npPq7",
-   "played_at": "2026-12-04T20:40:25.583Z"
-  },
-  {
-   "name": "In the End",
-   "artists": [
-    "Linkin Park"
-   ],
-   "album": "Hybrid Theory",
-   "image": "https://i.scdn.co/image/ab67616d000048516741ca6e9ba6fdc166037321",
-   "url": "https://open.spotify.com/track/3tSmXSxaAnU1EPGKa6NytH",
-   "played_at": "2026-12-04T20:37:29.286Z"
-  },
-  {
-   "name": "I Like It",
-   "artists": [
-    "Enrique Iglesias",
-    "Pitbull"
-   ],
-   "album": "Euphoria",
-   "image": "https://i.scdn.co/image/ab67616d00004851f6fa4a75fccc308f26c726c6",
-   "url": "https://open.spotify.com/track/7HacCTm33hZYYN8DXpCYuG",
-   "played_at": "2026-12-04T20:34:26.459Z"
-  },
-  {
-   "name": "Calabria 2008 (feat. Natasja)",
-   "artists": [
-    "Enur",
-    "Natasja"
-   ],
-   "album": "Raggatronic",
-   "image": "https://i.scdn.co/image/ab67616d00004851f7f8425b932ff813193b2388",
-   "url": "https://open.spotify.com/track/0mwbc2AqVHIziVGg3syEI9",
-   "played_at": "2026-12-04T20:30:49.685Z"
-  },
-  {
-   "name": "Blinding Lights",
-   "artists": [
-    "The Weeknd"
-   ],
-   "album": "After Hours",
-   "image": "https://i.scdn.co/image/ab67616d000048518863bc11d2aa12b54f5aeb36",
-   "url": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
-   "played_at": "2026-12-04T20:26:57.197Z"
-  },
-  {
-   "name": "The Sweet Escape",
-   "artists": [
-    "Gwen Stefani",
-    "Akon"
-   ],
-   "album": "The Sweet Escape",
-   "image": "https://i.scdn.co/image/ab67616d000048518dd53da15b55d402dfc3a20e",
-   "url": "https://open.spotify.com/track/66ZcOcouenzZEnzTJvoFmH",
-   "played_at": "2026-12-04T20:00:01.140Z"
   }
  ],
  "top_artists": [
@@ -111,14 +112,14 @@
    "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
   },
   {
-   "name": "Jelly Roll",
-   "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
-   "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
-  },
-  {
    "name": "Post Malone",
    "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
    "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+  },
+  {
+   "name": "Jelly Roll",
+   "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
+   "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
   },
   {
    "name": "Tate McRae",
@@ -154,16 +155,6 @@
    "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
   },
   {
-   "name": "Abrar’s Entry | Jamal Kudu (From \"ANIMAL\")",
-   "artists": [
-    "Harshavardhan Rameshwar",
-    "Choir"
-   ],
-   "album": "Abrar’s Entry | Jamal Kudu (From \"ANIMAL\")",
-   "image": "https://i.scdn.co/image/ab67616d00004851106eb07ca5ca32a6894049c4",
-   "url": "https://open.spotify.com/track/35FFqjqaPv1Fr9B1GtJdZO"
-  },
-  {
    "name": "Last Night",
    "artists": [
     "Morgan Wallen"
@@ -180,17 +171,18 @@
    "album": "petal",
    "image": "https://i.scdn.co/image/ab67616d000048518baf677ee2d8dda6cc9fcbd7",
    "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
+  },
+  {
+   "name": "Need A Favor",
+   "artists": [
+    "Jelly Roll"
+   ],
+   "album": "Whitsitt Chapel",
+   "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
+   "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
   }
  ],
- "now_playing": {
-  "name": "Believe In Me",
-  "artists": [
-   "Robin Knaak"
-  ],
-  "album": "Believe In Me",
-  "image": "https://i.scdn.co/image/ab67616d00004851ed7b0472a9b42f5ff47fd29d",
-  "url": "https://open.spotify.com/track/16dZuIVe6C9fZFRpd7XBnq"
- },
+ "now_playing": null,
  "time_ranges": {
   "short_term": {
    "top_artists": [
@@ -200,14 +192,14 @@
      "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
-     "name": "Jelly Roll",
-     "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
-     "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
-    },
-    {
      "name": "Post Malone",
      "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
      "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+    },
+    {
+     "name": "Jelly Roll",
+     "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
+     "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
     },
     {
      "name": "Tate McRae",
@@ -243,16 +235,6 @@
      "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
     },
     {
-     "name": "Abrar’s Entry | Jamal Kudu (From \"ANIMAL\")",
-     "artists": [
-      "Harshavardhan Rameshwar",
-      "Choir"
-     ],
-     "album": "Abrar’s Entry | Jamal Kudu (From \"ANIMAL\")",
-     "image": "https://i.scdn.co/image/ab67616d00004851106eb07ca5ca32a6894049c4",
-     "url": "https://open.spotify.com/track/35FFqjqaPv1Fr9B1GtJdZO"
-    },
-    {
      "name": "Last Night",
      "artists": [
       "Morgan Wallen"
@@ -269,6 +251,15 @@
      "album": "petal",
      "image": "https://i.scdn.co/image/ab67616d000048518baf677ee2d8dda6cc9fcbd7",
      "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
+    },
+    {
+     "name": "Need A Favor",
+     "artists": [
+      "Jelly Roll"
+     ],
+     "album": "Whitsitt Chapel",
+     "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
+     "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
     }
    ]
   },
@@ -428,5 +419,5 @@
    ]
   }
  },
- "updated_at": "2026-12-05T09:31:21+00:00"
+ "updated_at": "2026-12-05T18:36:57+00:00"
 }
