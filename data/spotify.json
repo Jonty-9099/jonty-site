@@ -1,6 +1,16 @@
 {
  "recently_played": [
   {
+   "name": "Lose Control",
+   "artists": [
+    "Teddy Swims"
+   ],
+   "album": "I've Tried Everything But Therapy (Part 1)",
+   "image": "https://i.scdn.co/image/ab67616d00004851ebea8d4457c4db5b2088f287",
+   "url": "https://open.spotify.com/track/17phhZDn6oGtzMe56NuWvj",
+   "played_at": "2026-12-05T02:07:10.243Z"
+  },
+  {
    "name": "Cupid's Chokehold / Breakfast in America",
    "artists": [
     "Gym Class Heroes"
@@ -92,17 +102,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048518dd53da15b55d402dfc3a20e",
    "url": "https://open.spotify.com/track/66ZcOcouenzZEnzTJvoFmH",
    "played_at": "2026-12-04T20:00:01.140Z"
-  },
-  {
-   "name": "Ride Wit Me",
-   "artists": [
-    "Nelly",
-    "City Spud"
-   ],
-   "album": "Country Grammar",
-   "image": "https://i.scdn.co/image/ab67616d00004851a7ad64a69a42647de9dd0dad",
-   "url": "https://open.spotify.com/track/3Gf5nttwcX9aaSQXRWidEZ",
-   "played_at": "2026-12-04T19:56:05.536Z"
   }
  ],
  "top_artists": [
@@ -183,7 +182,15 @@
    "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
   }
  ],
- "now_playing": null,
+ "now_playing": {
+  "name": "Believe In Me",
+  "artists": [
+   "Robin Knaak"
+  ],
+  "album": "Believe In Me",
+  "image": "https://i.scdn.co/image/ab67616d00004851ed7b0472a9b42f5ff47fd29d",
+  "url": "https://open.spotify.com/track/16dZuIVe6C9fZFRpd7XBnq"
+ },
  "time_ranges": {
   "short_term": {
    "top_artists": [
@@ -421,5 +428,5 @@
    ]
   }
  },
- "updated_at": "2026-12-05T01:11:20+00:00"
+ "updated_at": "2026-12-05T09:31:21+00:00"
 }
