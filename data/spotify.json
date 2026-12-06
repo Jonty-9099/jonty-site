@@ -1,6 +1,92 @@
 {
  "recently_played": [
   {
+   "name": "DIE TRYING",
+   "artists": [
+    "PARTYNEXTDOOR",
+    "Drake",
+    "Yebba"
+   ],
+   "album": "$ome $exy $ongs 4 U",
+   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
+   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
+   "played_at": "2026-12-06T13:25:30.149Z"
+  },
+  {
+   "name": "DIE TRYING",
+   "artists": [
+    "PARTYNEXTDOOR",
+    "Drake",
+    "Yebba"
+   ],
+   "album": "$ome $exy $ongs 4 U",
+   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
+   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
+   "played_at": "2026-12-06T13:23:20.159Z"
+  },
+  {
+   "name": "Losin Control",
+   "artists": [
+    "Russ"
+   ],
+   "album": "There's Really A Wolf",
+   "image": "https://i.scdn.co/image/ab67616d00004851cb045e684adce8d49ada4045",
+   "url": "https://open.spotify.com/track/4cxMGhkinTocPSVVKWIw0d",
+   "played_at": "2026-12-06T12:38:25.208Z"
+  },
+  {
+   "name": "Homewrecker",
+   "artists": [
+    "sombr"
+   ],
+   "album": "Homewrecker",
+   "image": "https://i.scdn.co/image/ab67616d000048519a8d41dca4c7d0ef23d76dd7",
+   "url": "https://open.spotify.com/track/7tICCrK3CcyRFKza7yrR0z",
+   "played_at": "2026-12-06T12:34:33.399Z"
+  },
+  {
+   "name": "hate that i made you love me",
+   "artists": [
+    "Ariana Grande"
+   ],
+   "album": "petal",
+   "image": "https://i.scdn.co/image/ab67616d000048518baf677ee2d8dda6cc9fcbd7",
+   "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
+   "played_at": "2026-12-06T12:31:09.304Z"
+  },
+  {
+   "name": "Spin Bout U",
+   "artists": [
+    "Drake",
+    "21 Savage"
+   ],
+   "album": "Her Loss",
+   "image": "https://i.scdn.co/image/ab67616d0000485102854a7060fccc1a66a4b5ad",
+   "url": "https://open.spotify.com/track/2ZL7WZcjuYKi1KUDtp4kCC",
+   "played_at": "2026-12-06T12:28:06.943Z"
+  },
+  {
+   "name": "So Good (feat. Kendrick Lamar)",
+   "artists": [
+    "Jhené Aiko",
+    "Kendrick Lamar"
+   ],
+   "album": "Westside Whimsy",
+   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+   "played_at": "2026-12-06T12:24:40.077Z"
+  },
+  {
+   "name": "It's ok I'm ok",
+   "artists": [
+    "Tate McRae"
+   ],
+   "album": "So Close To What",
+   "image": "https://i.scdn.co/image/ab67616d0000485130420759f1a2cd4923c5c65b",
+   "url": "https://open.spotify.com/track/3OfqwyE7RrZrtuxCRixfII",
+   "played_at": "2026-12-06T11:34:01.973Z"
+  },
+  {
    "name": "Back To Back",
    "artists": [
     "Drake"
@@ -19,90 +105,6 @@
    "image": "https://i.scdn.co/image/ab67616d0000485122dfcfcc0742f339986d20cb",
    "url": "https://open.spotify.com/track/0oiv4E896TUTTeQU0cmIui",
    "played_at": "2026-12-05T17:16:13.921Z"
-  },
-  {
-   "name": "Headlines",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Take Care (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d00004851c7ea04a9b455e3f68ef82550",
-   "url": "https://open.spotify.com/track/6LxSe8YmdPxy095Ux6znaQ",
-   "played_at": "2026-12-05T17:10:36.527Z"
-  },
-  {
-   "name": "One Dance",
-   "artists": [
-    "Drake",
-    "Wizkid",
-    "Kyla"
-   ],
-   "album": "Views",
-   "image": "https://i.scdn.co/image/ab67616d000048519416ed64daf84936d89e671c",
-   "url": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
-   "played_at": "2026-12-05T17:01:43.327Z"
-  },
-  {
-   "name": "I Had Some Help (Feat. Morgan Wallen)",
-   "artists": [
-    "Post Malone",
-    "Morgan Wallen"
-   ],
-   "album": "I Had Some Help",
-   "image": "https://i.scdn.co/image/ab67616d0000485197306976e3eb8aad53b754eb",
-   "url": "https://open.spotify.com/track/7221xIgOnuakPdLqT0F3nP",
-   "played_at": "2026-12-05T16:59:52.423Z"
-  },
-  {
-   "name": "ATM",
-   "artists": [
-    "Don Toliver"
-   ],
-   "album": "OCTANE",
-   "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
-   "url": "https://open.spotify.com/track/03auLpFLdCv4HozP4pQseu",
-   "played_at": "2026-12-05T16:56:46.543Z"
-  },
-  {
-   "name": "Choosin' Texas",
-   "artists": [
-    "Ella Langley"
-   ],
-   "album": "Dandelion",
-   "image": "https://i.scdn.co/image/ab67616d000048518606848da949bbaddf447d87",
-   "url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
-   "played_at": "2026-12-05T16:54:23.355Z"
-  },
-  {
-   "name": "DAMN IT RABBIT",
-   "artists": [
-    "whysoKai",
-    "Aditya Pushkarna"
-   ],
-   "album": "Hustle 5 - Episode 10",
-   "image": "https://i.scdn.co/image/ab67616d00004851ae5743115b70eeb4928bfbf1",
-   "url": "https://open.spotify.com/track/41P5ixs4bxZENT3IvvxOSw",
-   "played_at": "2026-12-05T16:50:37.549Z"
-  },
-  {
-   "name": "Quebec",
-   "artists": [
-    "Drake"
-   ],
-   "album": "HABIBTI (FOMO)",
-   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
-   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
-   "played_at": "2026-12-05T16:48:14.154Z"
-  },
-  {
-   "name": "Believe In Me",
-   "artists": [
-    "Robin Knaak"
-   ],
-   "album": "Believe In Me",
-   "image": "https://i.scdn.co/image/ab67616d00004851ed7b0472a9b42f5ff47fd29d",
-   "url": "https://open.spotify.com/track/16dZuIVe6C9fZFRpd7XBnq",
-   "played_at": "2026-12-05T16:45:07.864Z"
   }
  ],
  "top_artists": [
@@ -173,13 +175,13 @@
    "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
   },
   {
-   "name": "Need A Favor",
+   "name": "Homewrecker",
    "artists": [
-    "Jelly Roll"
+    "sombr"
    ],
-   "album": "Whitsitt Chapel",
-   "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
-   "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
+   "album": "Homewrecker",
+   "image": "https://i.scdn.co/image/ab67616d000048519a8d41dca4c7d0ef23d76dd7",
+   "url": "https://open.spotify.com/track/7tICCrK3CcyRFKza7yrR0z"
   }
  ],
  "now_playing": null,
@@ -253,13 +255,13 @@
      "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
     },
     {
-     "name": "Need A Favor",
+     "name": "Homewrecker",
      "artists": [
-      "Jelly Roll"
+      "sombr"
      ],
-     "album": "Whitsitt Chapel",
-     "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
-     "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
+     "album": "Homewrecker",
+     "image": "https://i.scdn.co/image/ab67616d000048519a8d41dca4c7d0ef23d76dd7",
+     "url": "https://open.spotify.com/track/7tICCrK3CcyRFKza7yrR0z"
     }
    ]
   },
@@ -419,5 +421,5 @@
    ]
   }
  },
- "updated_at": "2026-12-06T00:45:57+00:00"
+ "updated_at": "2026-12-06T17:38:35+00:00"
 }
