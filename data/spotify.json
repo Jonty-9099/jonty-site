@@ -1,6 +1,16 @@
 {
  "recently_played": [
   {
+   "name": "Back To Back",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Back To Back",
+   "image": "https://i.scdn.co/image/ab67616d000048513dc98872a3cf00117e4623e5",
+   "url": "https://open.spotify.com/track/5lFDtgWsjRJu8fPOAyJIAK",
+   "played_at": "2026-12-05T22:01:43.934Z"
+  },
+  {
    "name": "Massive",
    "artists": [
     "Drake"
@@ -93,16 +103,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851ed7b0472a9b42f5ff47fd29d",
    "url": "https://open.spotify.com/track/16dZuIVe6C9fZFRpd7XBnq",
    "played_at": "2026-12-05T16:45:07.864Z"
-  },
-  {
-   "name": "Lose Control",
-   "artists": [
-    "Teddy Swims"
-   ],
-   "album": "I've Tried Everything But Therapy (Part 1)",
-   "image": "https://i.scdn.co/image/ab67616d00004851ebea8d4457c4db5b2088f287",
-   "url": "https://open.spotify.com/track/17phhZDn6oGtzMe56NuWvj",
-   "played_at": "2026-12-05T02:07:10.243Z"
   }
  ],
  "top_artists": [
@@ -112,14 +112,14 @@
    "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
   },
   {
-   "name": "Post Malone",
-   "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
-   "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
-  },
-  {
    "name": "Jelly Roll",
    "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
    "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
+  },
+  {
+   "name": "Post Malone",
+   "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
+   "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
   },
   {
    "name": "Tate McRae",
@@ -127,9 +127,9 @@
    "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
   },
   {
-   "name": "Harry Styles",
-   "image": "https://i.scdn.co/image/ab6761610000f178e309f8c3056a59f20d0968ca",
-   "url": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
+   "name": "Olivia Rodrigo",
+   "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
+   "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
   }
  ],
  "top_tracks": [
@@ -192,14 +192,14 @@
      "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
-     "name": "Post Malone",
-     "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
-     "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
-    },
-    {
      "name": "Jelly Roll",
      "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
      "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
+    },
+    {
+     "name": "Post Malone",
+     "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
+     "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
     },
     {
      "name": "Tate McRae",
@@ -207,9 +207,9 @@
      "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
     },
     {
-     "name": "Harry Styles",
-     "image": "https://i.scdn.co/image/ab6761610000f178e309f8c3056a59f20d0968ca",
-     "url": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
+     "name": "Olivia Rodrigo",
+     "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
+     "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
     }
    ],
    "top_tracks": [
@@ -419,5 +419,5 @@
    ]
   }
  },
- "updated_at": "2026-12-05T18:36:57+00:00"
+ "updated_at": "2026-12-06T00:45:57+00:00"
 }
