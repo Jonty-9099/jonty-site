@@ -1,6 +1,106 @@
 {
  "recently_played": [
   {
+   "name": "Raat Bhar (From \"Heropanti\")",
+   "artists": [
+    "Arijit Singh",
+    "Shreya Ghoshal"
+   ],
+   "album": "Best Of Arijit Singh - Revisited",
+   "image": "https://i.scdn.co/image/ab67616d00004851e0129ac6975a3a8b658f708b",
+   "url": "https://open.spotify.com/track/3AJ6uSlFH1VIgIQRQhrUSl",
+   "played_at": "2026-12-07T01:17:51.088Z"
+  },
+  {
+   "name": "Chaleya",
+   "artists": [
+    "Anirudh Ravichander",
+    "Arijit Singh",
+    "Shilpa Rao",
+    "Kumaar"
+   ],
+   "album": "Jawan",
+   "image": "https://i.scdn.co/image/ab67616d00004851e452a6e11147f3e56aee6f5b",
+   "url": "https://open.spotify.com/track/3xMHXmedL5Rvfxmiar9Ryv",
+   "played_at": "2026-12-07T01:11:20.065Z"
+  },
+  {
+   "name": "Gal Mitthi Mitthi",
+   "artists": [
+    "Amit Trivedi",
+    "Tochi Raina"
+   ],
+   "album": "Aisha (Original Motion Picture Soundtrack)",
+   "image": "https://i.scdn.co/image/ab67616d00004851c82a4c10b28c394a59f70c0c",
+   "url": "https://open.spotify.com/track/4J9n7thOdqi8gxRGNyQoVC",
+   "played_at": "2026-12-07T01:07:53.066Z"
+  },
+  {
+   "name": "It's the Time to Disco",
+   "artists": [
+    "Shankar-Ehsaan-Loy",
+    "Vasundhara Das",
+    "KK",
+    "Shaan",
+    "Loy Mendonsa"
+   ],
+   "album": "Kal Ho Naa Ho (Original Motion Picture Soundtrack)",
+   "image": "https://i.scdn.co/image/ab67616d00004851a2055e0b847ff66fb5206099",
+   "url": "https://open.spotify.com/track/3hCUkos0NxuSFl73oOHJzb",
+   "played_at": "2026-12-07T01:03:36.633Z"
+  },
+  {
+   "name": "Ainvayi Ainvayi",
+   "artists": [
+    "Salim–Sulaiman",
+    "Salim Merchant",
+    "Sunidhi Chauhan",
+    "Amitabh Bhattacharya"
+   ],
+   "album": "Band Baaja Baaraat",
+   "image": "https://i.scdn.co/image/ab67616d00004851e8a91c48543ddaf13583a09a",
+   "url": "https://open.spotify.com/track/74AqVxZ3oXwJ8olHssBUG3",
+   "played_at": "2026-12-07T00:51:43.069Z"
+  },
+  {
+   "name": "Bandook Meri Laila (From \"A Gentleman\") (feat. Raftaar, Sidharth Malhotra)",
+   "artists": [
+    "Ash King",
+    "Jigar Saraiya",
+    "Sachin-Jigar",
+    "Raftaar",
+    "Sidharth Malhotra"
+   ],
+   "album": "Bandook Meri Laila (From \"A Gentleman\")",
+   "image": "https://i.scdn.co/image/ab67616d0000485110f6e20e16cfb965735480bc",
+   "url": "https://open.spotify.com/track/3eDsxtliwduBeC3UAdOMG5",
+   "played_at": "2026-12-07T00:47:06.451Z"
+  },
+  {
+   "name": "Ek Main Aur Ekk Tu",
+   "artists": [
+    "Benny Dayal",
+    "Anushka Manchanda",
+    "Amit Trivedi"
+   ],
+   "album": "Ek Main Aur Ekk Tu",
+   "image": "https://i.scdn.co/image/ab67616d00004851dbde461b6d5675fac8ea50e9",
+   "url": "https://open.spotify.com/track/4UDFr3P1lRS6seQfmzCjz7",
+   "played_at": "2026-12-07T00:43:03.802Z"
+  },
+  {
+   "name": "Ek Main Aur Ekk Tu",
+   "artists": [
+    "Benny Dayal",
+    "Anushka Manchanda",
+    "Amit Trivedi"
+   ],
+   "album": "Ek Main Aur Ekk Tu",
+   "image": "https://i.scdn.co/image/ab67616d00004851dbde461b6d5675fac8ea50e9",
+   "url": "https://open.spotify.com/track/4UDFr3P1lRS6seQfmzCjz7",
+   "played_at": "2026-12-07T00:42:57.925Z"
+  },
+  {
    "name": "Dhan Te Nan (From \"Kaminey\")",
    "artists": [
     "Sukhwinder Singh",
@@ -24,90 +124,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851707ea5b8023ac77d31756ed4",
    "url": "https://open.spotify.com/track/3W1XPf7mvuQcWQB7U7MbTM",
    "played_at": "2026-12-06T23:29:07.212Z"
-  },
-  {
-   "name": "Thodi Si Daaru",
-   "artists": [
-    "AP Dhillon",
-    "Shreya Ghoshal"
-   ],
-   "album": "Thodi Si Daaru",
-   "image": "https://i.scdn.co/image/ab67616d00004851eb0516ec1c97c3cc97f4cb61",
-   "url": "https://open.spotify.com/track/3JiLQJmVW7d4O8AQDFB3oj",
-   "played_at": "2026-12-06T23:24:46.119Z"
-  },
-  {
-   "name": "Solar Eclipse (feat. Don Toliver)",
-   "artists": [
-    "Drake",
-    "Don Toliver"
-   ],
-   "album": "HABIBTI (FOMO)",
-   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
-   "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
-   "played_at": "2026-12-06T21:28:28.876Z"
-  },
-  {
-   "name": "A Keeper",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Honestly, Nevermind",
-   "image": "https://i.scdn.co/image/ab67616d000048518dc0d801766a5aa6a33cbe37",
-   "url": "https://open.spotify.com/track/0nAZGkBGKQCXyaoSJfRhC1",
-   "played_at": "2026-12-06T21:24:49.959Z"
-  },
-  {
-   "name": "The Motion",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Nothing Was The Same (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d00004851adfb5909ec66db5fbb4d06c8",
-   "url": "https://open.spotify.com/track/3t8pnImpBpOwxdtYBpKvA9",
-   "played_at": "2026-12-06T21:21:56.362Z"
-  },
-  {
-   "name": "Quebec",
-   "artists": [
-    "Drake"
-   ],
-   "album": "HABIBTI (FOMO)",
-   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
-   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
-   "played_at": "2026-12-06T21:16:47.738Z"
-  },
-  {
-   "name": "No Friends In The Industry",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Certified Lover Boy",
-   "image": "https://i.scdn.co/image/ab67616d00004851cd945b4e3de57edd28481a3f",
-   "url": "https://open.spotify.com/track/2tUL6dZf1mywCj5WvCPZw6",
-   "played_at": "2026-12-06T21:12:51.566Z"
-  },
-  {
-   "name": "Wow.",
-   "artists": [
-    "Post Malone"
-   ],
-   "album": "Hollywood's Bleeding",
-   "image": "https://i.scdn.co/image/ab67616d000048519478c87599550dd73bfa7e02",
-   "url": "https://open.spotify.com/track/7xQAfvXzm3AkraOtGPWIZg",
-   "played_at": "2026-12-06T21:09:31.372Z"
-  },
-  {
-   "name": "DIE TRYING",
-   "artists": [
-    "PARTYNEXTDOOR",
-    "Drake",
-    "Yebba"
-   ],
-   "album": "$ome $exy $ongs 4 U",
-   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
-   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
-   "played_at": "2026-12-06T13:25:30.149Z"
   }
  ],
  "top_artists": [
@@ -424,5 +440,5 @@
    ]
   }
  },
- "updated_at": "2026-12-06T23:54:05+00:00"
+ "updated_at": "2026-12-07T06:09:17+00:00"
 }
