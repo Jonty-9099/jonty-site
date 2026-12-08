@@ -1,6 +1,90 @@
 {
  "recently_played": [
   {
+   "name": "NEW DROP",
+   "artists": [
+    "Don Toliver"
+   ],
+   "album": "HARDSTONE PSYCHO",
+   "image": "https://i.scdn.co/image/ab67616d00004851b5050e0d58c704da6bb519e1",
+   "url": "https://open.spotify.com/track/2c7z5oRcPBbqRaBY2mLWcf",
+   "played_at": "2026-12-08T18:05:02.409Z"
+  },
+  {
+   "name": "Toosie Slide",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Dark Lane Demo Tapes",
+   "image": "https://i.scdn.co/image/ab67616d00004851bba7cfaf7c59ff0898acba1f",
+   "url": "https://open.spotify.com/track/466cKvZn1j45IpxDdYZqdA",
+   "played_at": "2026-12-08T18:01:34.415Z"
+  },
+  {
+   "name": "Not Like Us",
+   "artists": [
+    "Kendrick Lamar"
+   ],
+   "album": "Not Like Us",
+   "image": "https://i.scdn.co/image/ab67616d000048511ea0c62b2339cbf493a999ad",
+   "url": "https://open.spotify.com/track/6AI3ezQ4o3HUoP6Dhudph3",
+   "played_at": "2026-12-08T17:57:50.883Z"
+  },
+  {
+   "name": "American Girls",
+   "artists": [
+    "Harry Styles"
+   ],
+   "album": "Kiss All The Time. Disco, Occasionally.",
+   "image": "https://i.scdn.co/image/ab67616d0000485174959140f550b11049c18a38",
+   "url": "https://open.spotify.com/track/7gtG45ieyQzKtNKobfLd49",
+   "played_at": "2026-12-08T17:53:17.777Z"
+  },
+  {
+   "name": "Victory Lap",
+   "artists": [
+    "Fred again..",
+    "Skepta",
+    "PlaqueBoyMax"
+   ],
+   "album": "Victory Lap",
+   "image": "https://i.scdn.co/image/ab67616d00004851bf705b821b031cefe91d7b90",
+   "url": "https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP",
+   "played_at": "2026-12-08T17:50:27.482Z"
+  },
+  {
+   "name": "SaWaDiKa",
+   "artists": [
+    "LISA"
+   ],
+   "album": "SaWaDiKa",
+   "image": "https://i.scdn.co/image/ab67616d0000485173ae1df692b540f56d14617e",
+   "url": "https://open.spotify.com/track/1VWiDyYTrqQhhmnWANWkFa",
+   "played_at": "2026-12-08T17:47:41.697Z"
+  },
+  {
+   "name": "Get It Together",
+   "artists": [
+    "Drake",
+    "Black Coffee",
+    "Jorja Smith"
+   ],
+   "album": "More Life",
+   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
+   "url": "https://open.spotify.com/track/7y6c07pgjZvtHI9kuMVqk1",
+   "played_at": "2026-12-08T17:44:40.582Z"
+  },
+  {
+   "name": "Livin' On A Prayer",
+   "artists": [
+    "Bon Jovi"
+   ],
+   "album": "Slippery When Wet",
+   "image": "https://i.scdn.co/image/ab67616d000048511336b31b6a1799f0de5807ac",
+   "url": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF",
+   "played_at": "2026-12-08T17:40:44.135Z"
+  },
+  {
    "name": "One Right Now (with The Weeknd)",
    "artists": [
     "Post Malone",
@@ -21,89 +105,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851c05f7aac1a4fd32d034715aa",
    "url": "https://open.spotify.com/track/07DFrL1wSWFpQHkx7lnIfP",
    "played_at": "2026-12-07T18:21:14.174Z"
-  },
-  {
-   "name": "Believe Me",
-   "artists": [
-    "Lil Wayne",
-    "Drake"
-   ],
-   "album": "Believe Me",
-   "image": "https://i.scdn.co/image/ab67616d00004851a097c007351b6dc514af10fc",
-   "url": "https://open.spotify.com/track/6t2eIONH4Sax3R21QWiKNp",
-   "played_at": "2026-12-07T18:17:45.354Z"
-  },
-  {
-   "name": "Hate It Or Love It",
-   "artists": [
-    "The Game",
-    "50 Cent"
-   ],
-   "album": "The Documentary",
-   "image": "https://i.scdn.co/image/ab67616d00004851b1d860ab1ba847e778b2796d",
-   "url": "https://open.spotify.com/track/2wGSgTmgSF3xjRrHkTc25R",
-   "played_at": "2026-12-07T18:13:00.893Z"
-  },
-  {
-   "name": "Circadian Rhythm",
-   "artists": [
-    "Drake"
-   ],
-   "album": "100 GIGS",
-   "image": "https://i.scdn.co/image/ab67616d00004851e955f0f0a0471ace604ecdf6",
-   "url": "https://open.spotify.com/track/1eroCliWpJrEu1V7VSObcO",
-   "played_at": "2026-12-07T18:09:58.533Z"
-  },
-  {
-   "name": "Beauty And A Beat",
-   "artists": [
-    "Justin Bieber",
-    "Nicki Minaj"
-   ],
-   "album": "Believe",
-   "image": "https://i.scdn.co/image/ab67616d00004851f1d02a6cec967f8b6b78f76e",
-   "url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7",
-   "played_at": "2026-12-07T18:07:58.451Z"
-  },
-  {
-   "name": "Good Luck, Babe!",
-   "artists": [
-    "Chappell Roan"
-   ],
-   "album": "Good Luck, Babe!",
-   "image": "https://i.scdn.co/image/ab67616d0000485191b4bc7c88d91a42e0f3a8b7",
-   "url": "https://open.spotify.com/track/0WbMK4wrZ1wFSty9F7FCgu",
-   "played_at": "2026-12-07T18:04:18.041Z"
-  },
-  {
-   "name": "September",
-   "artists": [
-    "Earth, Wind & Fire"
-   ],
-   "album": "September (sped up + slowed)",
-   "image": "https://i.scdn.co/image/ab67616d000048510faf2fc17446651865ce2282",
-   "url": "https://open.spotify.com/track/3kXoKlD84c6OmIcOLfrfEs",
-   "played_at": "2026-12-07T18:00:49.763Z"
-  },
-  {
-   "name": "Come and Get Your Love - Single Version",
-   "artists": [
-    "Redbone"
-   ],
-   "album": "Come and Get Your Love",
-   "image": "https://i.scdn.co/image/ab67616d0000485146814e1b44e54d806753801e",
-   "url": "https://open.spotify.com/track/7GVUmCP00eSsqc4tzj1sDD",
-   "played_at": "2026-12-07T17:57:20.664Z"
-  },
-  {
-   "name": "Dracula",
-   "artists": [
-    "Tame Impala"
-   ],
-   "album": "Deadbeat",
-   "image": "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b",
-   "url": "https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA",
-   "played_at": "2026-12-07T17:54:18.066Z"
   }
  ],
  "top_artists": [
@@ -416,5 +417,5 @@
    ]
   }
  },
- "updated_at": "2026-12-08T06:49:44+00:00"
+ "updated_at": "2026-12-08T19:17:49+00:00"
 }
