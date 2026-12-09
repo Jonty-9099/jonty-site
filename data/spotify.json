@@ -1,6 +1,48 @@
 {
  "recently_played": [
   {
+   "name": "MILLION DOLLAR BABY",
+   "artists": [
+    "Tommy Richman"
+   ],
+   "album": "MILLION DOLLAR BABY",
+   "image": "https://i.scdn.co/image/ab67616d0000485101c0cd5da820e6128655854f",
+   "url": "https://open.spotify.com/track/5AJ9hqTS2wcFQCELCFRO7A",
+   "played_at": "2026-12-08T22:27:52.291Z"
+  },
+  {
+   "name": "All Me",
+   "artists": [
+    "Drake",
+    "2 Chainz",
+    "Big Sean"
+   ],
+   "album": "Nothing Was The Same (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d00004851adfb5909ec66db5fbb4d06c8",
+   "url": "https://open.spotify.com/track/5ngydCLbzCEdtu8SEOXhPU",
+   "played_at": "2026-12-08T22:25:47.082Z"
+  },
+  {
+   "name": "Ain't In LA",
+   "artists": [
+    "ADÉLA"
+   ],
+   "album": "PRIMA",
+   "image": "https://i.scdn.co/image/ab67616d00004851ac9d5d5263e9f03802d6864c",
+   "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
+   "played_at": "2026-12-08T22:19:58.490Z"
+  },
+  {
+   "name": "hot girl bummer",
+   "artists": [
+    "blackbear"
+   ],
+   "album": "everything means nothing",
+   "image": "https://i.scdn.co/image/ab67616d00004851e9b6f26ff354f4d70847f02d",
+   "url": "https://open.spotify.com/track/6jRq8gaZhMUyy5RclRPcAf",
+   "played_at": "2026-12-08T22:16:57.966Z"
+  },
+  {
    "name": "NEW DROP",
    "artists": [
     "Don Toliver"
@@ -61,50 +103,6 @@
    "image": "https://i.scdn.co/image/ab67616d0000485173ae1df692b540f56d14617e",
    "url": "https://open.spotify.com/track/1VWiDyYTrqQhhmnWANWkFa",
    "played_at": "2026-12-08T17:47:41.697Z"
-  },
-  {
-   "name": "Get It Together",
-   "artists": [
-    "Drake",
-    "Black Coffee",
-    "Jorja Smith"
-   ],
-   "album": "More Life",
-   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
-   "url": "https://open.spotify.com/track/7y6c07pgjZvtHI9kuMVqk1",
-   "played_at": "2026-12-08T17:44:40.582Z"
-  },
-  {
-   "name": "Livin' On A Prayer",
-   "artists": [
-    "Bon Jovi"
-   ],
-   "album": "Slippery When Wet",
-   "image": "https://i.scdn.co/image/ab67616d000048511336b31b6a1799f0de5807ac",
-   "url": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF",
-   "played_at": "2026-12-08T17:40:44.135Z"
-  },
-  {
-   "name": "One Right Now (with The Weeknd)",
-   "artists": [
-    "Post Malone",
-    "The Weeknd"
-   ],
-   "album": "Twelve Carat Toothache",
-   "image": "https://i.scdn.co/image/ab67616d0000485134362676667a4322838ccc97",
-   "url": "https://open.spotify.com/track/1nltpRhEiXikwDlVn4UADk",
-   "played_at": "2026-12-07T18:24:17.029Z"
-  },
-  {
-   "name": "Come and See Me (feat. Drake)",
-   "artists": [
-    "PARTYNEXTDOOR",
-    "Drake"
-   ],
-   "album": "PARTYNEXTDOOR 3 (P3)",
-   "image": "https://i.scdn.co/image/ab67616d00004851c05f7aac1a4fd32d034715aa",
-   "url": "https://open.spotify.com/track/07DFrL1wSWFpQHkx7lnIfP",
-   "played_at": "2026-12-07T18:21:14.174Z"
   }
  ],
  "top_artists": [
@@ -129,9 +127,9 @@
    "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
   },
   {
-   "name": "Olivia Rodrigo",
-   "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
-   "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+   "name": "Harry Styles",
+   "image": "https://i.scdn.co/image/ab6761610000f178e309f8c3056a59f20d0968ca",
+   "url": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
   }
  ],
  "top_tracks": [
@@ -164,6 +162,15 @@
    "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
   },
   {
+   "name": "Ain't In LA",
+   "artists": [
+    "ADÉLA"
+   ],
+   "album": "PRIMA",
+   "image": "https://i.scdn.co/image/ab67616d00004851ac9d5d5263e9f03802d6864c",
+   "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
+  },
+  {
    "name": "Stop The Wedding!",
    "artists": [
     "Ashe"
@@ -171,15 +178,6 @@
    "album": "The Girl Of Your Dreams",
    "image": "https://i.scdn.co/image/ab67616d00004851efe09b635b15763133198101",
    "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8"
-  },
-  {
-   "name": "Homewrecker",
-   "artists": [
-    "sombr"
-   ],
-   "album": "Homewrecker",
-   "image": "https://i.scdn.co/image/ab67616d000048519a8d41dca4c7d0ef23d76dd7",
-   "url": "https://open.spotify.com/track/7tICCrK3CcyRFKza7yrR0z"
   }
  ],
  "now_playing": null,
@@ -207,9 +205,9 @@
      "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
     },
     {
-     "name": "Olivia Rodrigo",
-     "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
-     "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+     "name": "Harry Styles",
+     "image": "https://i.scdn.co/image/ab6761610000f178e309f8c3056a59f20d0968ca",
+     "url": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
     }
    ],
    "top_tracks": [
@@ -242,6 +240,15 @@
      "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
     },
     {
+     "name": "Ain't In LA",
+     "artists": [
+      "ADÉLA"
+     ],
+     "album": "PRIMA",
+     "image": "https://i.scdn.co/image/ab67616d00004851ac9d5d5263e9f03802d6864c",
+     "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
+    },
+    {
      "name": "Stop The Wedding!",
      "artists": [
       "Ashe"
@@ -249,15 +256,6 @@
      "album": "The Girl Of Your Dreams",
      "image": "https://i.scdn.co/image/ab67616d00004851efe09b635b15763133198101",
      "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8"
-    },
-    {
-     "name": "Homewrecker",
-     "artists": [
-      "sombr"
-     ],
-     "album": "Homewrecker",
-     "image": "https://i.scdn.co/image/ab67616d000048519a8d41dca4c7d0ef23d76dd7",
-     "url": "https://open.spotify.com/track/7tICCrK3CcyRFKza7yrR0z"
     }
    ]
   },
@@ -417,5 +415,5 @@
    ]
   }
  },
- "updated_at": "2026-12-08T19:17:49+00:00"
+ "updated_at": "2026-12-09T04:13:42+00:00"
 }
