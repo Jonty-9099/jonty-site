@@ -1,6 +1,57 @@
 {
  "recently_played": [
   {
+   "name": "Poor Thang",
+   "artists": [
+    "J. Cole"
+   ],
+   "album": "The Fall-Off",
+   "image": "https://i.scdn.co/image/ab67616d0000485180788f104c780412212e97e3",
+   "url": "https://open.spotify.com/track/1nhNz1tWU8p5WvFAAgFW2h",
+   "played_at": "2026-12-09T22:23:57.547Z"
+  },
+  {
+   "name": "one of wun",
+   "artists": [
+    "Gunna"
+   ],
+   "album": "One of Wun",
+   "image": "https://i.scdn.co/image/ab67616d000048519a0cbe7c93bc691f48f356ed",
+   "url": "https://open.spotify.com/track/4Na2HfNSr58chvfX69fy36",
+   "played_at": "2026-12-09T22:19:38.986Z"
+  },
+  {
+   "name": "Wanna Know Remix (feat. Drake)",
+   "artists": [
+    "Dave",
+    "Drake"
+   ],
+   "album": "Wanna Know Remix (feat. Drake)",
+   "image": "https://i.scdn.co/image/ab67616d0000485156bdcf2d861bdc74933136d0",
+   "url": "https://open.spotify.com/track/0BmNN8DEbom7q9Cp1W2BMy",
+   "played_at": "2026-12-09T22:17:21.860Z"
+  },
+  {
+   "name": "Gyalchester",
+   "artists": [
+    "Drake"
+   ],
+   "album": "More Life",
+   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
+   "url": "https://open.spotify.com/track/6UjfByV1lDLW0SOVQA4NAi",
+   "played_at": "2026-12-09T22:14:14.666Z"
+  },
+  {
+   "name": "Gyalchester",
+   "artists": [
+    "Drake"
+   ],
+   "album": "More Life",
+   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
+   "url": "https://open.spotify.com/track/6UjfByV1lDLW0SOVQA4NAi",
+   "played_at": "2026-12-09T22:11:30.393Z"
+  },
+  {
    "name": "Solid (feat. Drake)",
    "artists": [
     "Young Stoner Life",
@@ -52,57 +103,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
    "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
    "played_at": "2026-12-09T12:29:24.970Z"
-  },
-  {
-   "name": "DAMN IT RABBIT",
-   "artists": [
-    "whysoKai",
-    "Aditya Pushkarna"
-   ],
-   "album": "Hustle 5 - Episode 10",
-   "image": "https://i.scdn.co/image/ab67616d00004851ae5743115b70eeb4928bfbf1",
-   "url": "https://open.spotify.com/track/41P5ixs4bxZENT3IvvxOSw",
-   "played_at": "2026-12-09T12:27:40.115Z"
-  },
-  {
-   "name": "Everybody Wants To Rule The World",
-   "artists": [
-    "Tears For Fears"
-   ],
-   "album": "Songs From The Big Chair",
-   "image": "https://i.scdn.co/image/ab67616d000048515e12c35cb4c848a927ef4b69",
-   "url": "https://open.spotify.com/track/2YiCMmONQcoMPX2bV1LxE0",
-   "played_at": "2026-12-09T11:41:31.993Z"
-  },
-  {
-   "name": "Right Now (Na Na Na)",
-   "artists": [
-    "Akon"
-   ],
-   "album": "Freedom",
-   "image": "https://i.scdn.co/image/ab67616d00004851e77aece1352dcc4f4cfd097f",
-   "url": "https://open.spotify.com/track/5Ravsw8TmHN5wBiYPPYUFw",
-   "played_at": "2026-12-09T11:37:21.445Z"
-  },
-  {
-   "name": "The Promise",
-   "artists": [
-    "When In Rome"
-   ],
-   "album": "When In Rome",
-   "image": "https://i.scdn.co/image/ab67616d00004851d12fd00a64529cff635a75f2",
-   "url": "https://open.spotify.com/track/48p5E25cFPanxuwCTmTpuL",
-   "played_at": "2026-12-09T11:33:37.044Z"
-  },
-  {
-   "name": "Hideaway",
-   "artists": [
-    "Kiesza"
-   ],
-   "album": "Sound Of A Woman",
-   "image": "https://i.scdn.co/image/ab67616d00004851409c576a374c0e7dc31f1dd3",
-   "url": "https://open.spotify.com/track/5fYovldszObZhx7XdvMbgN",
-   "played_at": "2026-12-09T11:30:26.045Z"
   }
  ],
  "top_artists": [
@@ -415,5 +415,5 @@
    ]
   }
  },
- "updated_at": "2026-12-09T18:13:16+00:00"
+ "updated_at": "2026-12-10T07:48:20+00:00"
 }
