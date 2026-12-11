@@ -1,108 +1,109 @@
 {
  "recently_played": [
   {
-   "name": "Poor Thang",
+   "name": "What They Want",
    "artists": [
-    "J. Cole"
+    "Russ"
    ],
-   "album": "The Fall-Off",
-   "image": "https://i.scdn.co/image/ab67616d0000485180788f104c780412212e97e3",
-   "url": "https://open.spotify.com/track/1nhNz1tWU8p5WvFAAgFW2h",
-   "played_at": "2026-12-09T22:23:57.547Z"
+   "album": "There's Really A Wolf",
+   "image": "https://i.scdn.co/image/ab67616d00004851cb045e684adce8d49ada4045",
+   "url": "https://open.spotify.com/track/3pndPhlQWjuSoXhcIIdBjv",
+   "played_at": "2026-12-10T21:50:15.532Z"
   },
   {
-   "name": "one of wun",
+   "name": "Love On The Brain",
    "artists": [
-    "Gunna"
+    "Rihanna"
    ],
-   "album": "One of Wun",
-   "image": "https://i.scdn.co/image/ab67616d000048519a0cbe7c93bc691f48f356ed",
-   "url": "https://open.spotify.com/track/4Na2HfNSr58chvfX69fy36",
-   "played_at": "2026-12-09T22:19:38.986Z"
+   "album": "ANTI (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d000048516be9bac15995f089579074de",
+   "url": "https://open.spotify.com/track/5oO3drDxtziYU2H1X23ZIp",
+   "played_at": "2026-12-10T21:47:58.289Z"
   },
   {
-   "name": "Wanna Know Remix (feat. Drake)",
-   "artists": [
-    "Dave",
-    "Drake"
-   ],
-   "album": "Wanna Know Remix (feat. Drake)",
-   "image": "https://i.scdn.co/image/ab67616d0000485156bdcf2d861bdc74933136d0",
-   "url": "https://open.spotify.com/track/0BmNN8DEbom7q9Cp1W2BMy",
-   "played_at": "2026-12-09T22:17:21.860Z"
-  },
-  {
-   "name": "Gyalchester",
+   "name": "Do Not Disturb",
    "artists": [
     "Drake"
    ],
    "album": "More Life",
    "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
-   "url": "https://open.spotify.com/track/6UjfByV1lDLW0SOVQA4NAi",
-   "played_at": "2026-12-09T22:14:14.666Z"
+   "url": "https://open.spotify.com/track/2KvHC9z14GSl4YpkNMX384",
+   "played_at": "2026-12-10T21:44:14.593Z"
   },
   {
-   "name": "Gyalchester",
+   "name": "Do Not Disturb",
    "artists": [
     "Drake"
    ],
    "album": "More Life",
    "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
-   "url": "https://open.spotify.com/track/6UjfByV1lDLW0SOVQA4NAi",
-   "played_at": "2026-12-09T22:11:30.393Z"
+   "url": "https://open.spotify.com/track/2KvHC9z14GSl4YpkNMX384",
+   "played_at": "2026-12-10T21:43:28.561Z"
   },
   {
-   "name": "Solid (feat. Drake)",
+   "name": "Poetic Justice",
    "artists": [
-    "Young Stoner Life",
+    "Kendrick Lamar",
+    "Drake"
+   ],
+   "album": "good kid, m.A.A.d city (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d00004851d58e537cea05c2156792c53d",
+   "url": "https://open.spotify.com/track/2P3SLxeQHPqh8qKB6gtJY2",
+   "played_at": "2026-12-10T12:18:04.114Z"
+  },
+  {
+   "name": "Psycho (feat. Ty Dolla $ign)",
+   "artists": [
+    "Post Malone",
+    "Ty Dolla $ign"
+   ],
+   "album": "beerbongs & bentleys",
+   "image": "https://i.scdn.co/image/ab67616d00004851b1c4b76e23414c9f20242268",
+   "url": "https://open.spotify.com/track/3swc6WTsr7rl9DqQKQA55C",
+   "played_at": "2026-12-10T11:20:55.164Z"
+  },
+  {
+   "name": "The London (feat. J. Cole & Travis Scott)",
+   "artists": [
     "Young Thug",
-    "Gunna",
-    "Drake"
+    "J. Cole",
+    "Travis Scott"
    ],
-   "album": "Slime Language 2",
-   "image": "https://i.scdn.co/image/ab67616d00004851f60bfdd72c27eee42bf73d54",
-   "url": "https://open.spotify.com/track/6rTInqW3YECMkQsBEHw4sd",
-   "played_at": "2026-12-09T12:42:48.068Z"
+   "album": "So Much Fun",
+   "image": "https://i.scdn.co/image/ab67616d000048518da62aa4aa86bb58f67196e9",
+   "url": "https://open.spotify.com/track/3s4mrPrEFFPF0LmAfutW0n",
+   "played_at": "2026-12-10T11:17:27.511Z"
   },
   {
-   "name": "Choosin' Texas",
-   "artists": [
-    "Ella Langley"
-   ],
-   "album": "Dandelion",
-   "image": "https://i.scdn.co/image/ab67616d000048518606848da949bbaddf447d87",
-   "url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
-   "played_at": "2026-12-09T12:39:19.454Z"
-  },
-  {
-   "name": "Sweater Weather",
-   "artists": [
-    "The Neighbourhood"
-   ],
-   "album": "I Love You.",
-   "image": "https://i.scdn.co/image/ab67616d000048518265a736a1eb838ad5a0b921",
-   "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
-   "played_at": "2026-12-09T12:35:28.963Z"
-  },
-  {
-   "name": "ATM",
+   "name": "No Pole",
    "artists": [
     "Don Toliver"
    ],
-   "album": "OCTANE",
-   "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
-   "url": "https://open.spotify.com/track/03auLpFLdCv4HozP4pQseu",
-   "played_at": "2026-12-09T12:31:48.332Z"
+   "album": "Love Sick (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d00004851307323fa550564b0201b1d76",
+   "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
+   "played_at": "2026-12-10T11:14:11.075Z"
   },
   {
-   "name": "Quebec",
+   "name": "Levels",
    "artists": [
-    "Drake"
+    "BigXthaPlug"
    ],
-   "album": "HABIBTI (FOMO)",
-   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
-   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
-   "played_at": "2026-12-09T12:29:24.970Z"
+   "album": "AMAR",
+   "image": "https://i.scdn.co/image/ab67616d00004851ae3073d954bc1e018ae87a71",
+   "url": "https://open.spotify.com/track/6vOeokRJNZjouabFGDLH1C",
+   "played_at": "2026-12-10T11:11:03.612Z"
+  },
+  {
+   "name": "Slime You Out (feat. SZA)",
+   "artists": [
+    "Drake",
+    "SZA"
+   ],
+   "album": "For All The Dogs",
+   "image": "https://i.scdn.co/image/ab67616d000048517d384516b23347e92a587ed1",
+   "url": "https://open.spotify.com/track/0AYt6NMyyLd0rLuvr0UkMH",
+   "played_at": "2026-12-10T11:08:42.424Z"
   }
  ],
  "top_artists": [
@@ -415,5 +416,5 @@
    ]
   }
  },
- "updated_at": "2026-12-10T07:48:20+00:00"
+ "updated_at": "2026-12-11T01:03:57+00:00"
 }
