@@ -1,88 +1,78 @@
 {
  "recently_played": [
   {
-   "name": "What They Want",
+   "name": "Murder on My Mind",
    "artists": [
-    "Russ"
+    "YNW Melly"
    ],
-   "album": "There's Really A Wolf",
-   "image": "https://i.scdn.co/image/ab67616d00004851cb045e684adce8d49ada4045",
-   "url": "https://open.spotify.com/track/3pndPhlQWjuSoXhcIIdBjv",
-   "played_at": "2026-12-10T21:50:15.532Z"
+   "album": "I AM YOU",
+   "image": "https://i.scdn.co/image/ab67616d000048510f5397dc6aa91374897182e0",
+   "url": "https://open.spotify.com/track/7eBqSVxrzQZtK2mmgRG6lC",
+   "played_at": "2026-12-12T23:37:55.287Z"
   },
   {
-   "name": "Love On The Brain",
-   "artists": [
-    "Rihanna"
-   ],
-   "album": "ANTI (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d000048516be9bac15995f089579074de",
-   "url": "https://open.spotify.com/track/5oO3drDxtziYU2H1X23ZIp",
-   "played_at": "2026-12-10T21:47:58.289Z"
-  },
-  {
-   "name": "Do Not Disturb",
+   "name": "Quebec",
    "artists": [
     "Drake"
    ],
-   "album": "More Life",
-   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
-   "url": "https://open.spotify.com/track/2KvHC9z14GSl4YpkNMX384",
-   "played_at": "2026-12-10T21:44:14.593Z"
+   "album": "HABIBTI (FOMO)",
+   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
+   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
+   "played_at": "2026-12-12T21:24:23.347Z"
   },
   {
-   "name": "Do Not Disturb",
+   "name": "American Girls",
    "artists": [
-    "Drake"
+    "Harry Styles"
    ],
-   "album": "More Life",
-   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
-   "url": "https://open.spotify.com/track/2KvHC9z14GSl4YpkNMX384",
-   "played_at": "2026-12-10T21:43:28.561Z"
+   "album": "Kiss All The Time. Disco, Occasionally.",
+   "image": "https://i.scdn.co/image/ab67616d0000485174959140f550b11049c18a38",
+   "url": "https://open.spotify.com/track/7gtG45ieyQzKtNKobfLd49",
+   "played_at": "2026-12-12T20:59:34.791Z"
   },
   {
-   "name": "Poetic Justice",
+   "name": "DIE TRYING",
    "artists": [
-    "Kendrick Lamar",
-    "Drake"
+    "PARTYNEXTDOOR",
+    "Drake",
+    "Yebba"
    ],
-   "album": "good kid, m.A.A.d city (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d00004851d58e537cea05c2156792c53d",
-   "url": "https://open.spotify.com/track/2P3SLxeQHPqh8qKB6gtJY2",
-   "played_at": "2026-12-10T12:18:04.114Z"
+   "album": "$ome $exy $ongs 4 U",
+   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
+   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
+   "played_at": "2026-12-12T20:56:44.577Z"
   },
   {
-   "name": "Psycho (feat. Ty Dolla $ign)",
+   "name": "Chicago Freestyle (feat. Giveon)",
    "artists": [
-    "Post Malone",
-    "Ty Dolla $ign"
+    "Drake",
+    "GIVĒON"
    ],
-   "album": "beerbongs & bentleys",
-   "image": "https://i.scdn.co/image/ab67616d00004851b1c4b76e23414c9f20242268",
-   "url": "https://open.spotify.com/track/3swc6WTsr7rl9DqQKQA55C",
-   "played_at": "2026-12-10T11:20:55.164Z"
+   "album": "Dark Lane Demo Tapes",
+   "image": "https://i.scdn.co/image/ab67616d00004851bba7cfaf7c59ff0898acba1f",
+   "url": "https://open.spotify.com/track/4wVOKKEHUJxHCFFNUWDn0B",
+   "played_at": "2026-12-12T20:53:29.126Z"
   },
   {
-   "name": "The London (feat. J. Cole & Travis Scott)",
+   "name": "Workin On Me",
    "artists": [
-    "Young Thug",
-    "J. Cole",
-    "Travis Scott"
+    "Russ",
+    "6LACK"
    ],
-   "album": "So Much Fun",
-   "image": "https://i.scdn.co/image/ab67616d000048518da62aa4aa86bb58f67196e9",
-   "url": "https://open.spotify.com/track/3s4mrPrEFFPF0LmAfutW0n",
-   "played_at": "2026-12-10T11:17:27.511Z"
+   "album": "Workin On Me",
+   "image": "https://i.scdn.co/image/ab67616d00004851b09996c031ef740f1fe27e70",
+   "url": "https://open.spotify.com/track/4OLpvmygTruvZfH1uyj6sS",
+   "played_at": "2026-12-12T20:24:10.932Z"
   },
   {
-   "name": "No Pole",
+   "name": "one of wun",
    "artists": [
-    "Don Toliver"
+    "Gunna"
    ],
-   "album": "Love Sick (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d00004851307323fa550564b0201b1d76",
-   "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
-   "played_at": "2026-12-10T11:14:11.075Z"
+   "album": "One of Wun",
+   "image": "https://i.scdn.co/image/ab67616d000048519a0cbe7c93bc691f48f356ed",
+   "url": "https://open.spotify.com/track/4Na2HfNSr58chvfX69fy36",
+   "played_at": "2026-12-12T20:19:26.584Z"
   },
   {
    "name": "Levels",
@@ -92,18 +82,29 @@
    "album": "AMAR",
    "image": "https://i.scdn.co/image/ab67616d00004851ae3073d954bc1e018ae87a71",
    "url": "https://open.spotify.com/track/6vOeokRJNZjouabFGDLH1C",
-   "played_at": "2026-12-10T11:11:03.612Z"
+   "played_at": "2026-12-12T20:09:42.626Z"
   },
   {
-   "name": "Slime You Out (feat. SZA)",
+   "name": "WELCOME (feat. Eminem)",
    "artists": [
-    "Drake",
-    "SZA"
+    "IDK",
+    "Eminem",
+    "J Dilla"
    ],
-   "album": "For All The Dogs",
-   "image": "https://i.scdn.co/image/ab67616d000048517d384516b23347e92a587ed1",
-   "url": "https://open.spotify.com/track/0AYt6NMyyLd0rLuvr0UkMH",
-   "played_at": "2026-12-10T11:08:42.424Z"
+   "album": "WELCOME (feat. Eminem)",
+   "image": "https://i.scdn.co/image/ab67616d00004851281138c415d56cd82514bbb6",
+   "url": "https://open.spotify.com/track/5xYS6MQKWWdMYg63hrwIiM",
+   "played_at": "2026-12-12T20:07:21.435Z"
+  },
+  {
+   "name": "Pretty Girls Make Graves - 2011 Remaster",
+   "artists": [
+    "The Smiths"
+   ],
+   "album": "The Smiths",
+   "image": "https://i.scdn.co/image/ab67616d0000485146b017e0c96e4186e82df085",
+   "url": "https://open.spotify.com/track/3wUMcPzXcmaeW8QxTdyXQO",
+   "played_at": "2026-12-12T16:56:47.451Z"
   }
  ],
  "top_artists": [
@@ -416,5 +417,5 @@
    ]
   }
  },
- "updated_at": "2026-12-11T16:52:38+00:00"
+ "updated_at": "2026-12-13T00:52:21+00:00"
 }
