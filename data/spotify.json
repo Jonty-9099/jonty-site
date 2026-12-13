@@ -1,6 +1,46 @@
 {
  "recently_played": [
   {
+   "name": "Power",
+   "artists": [
+    "Sophia Stel"
+   ],
+   "album": "the greatest album of all time",
+   "image": "https://i.scdn.co/image/ab67616d00004851589220267516d7d4c8250d75",
+   "url": "https://open.spotify.com/track/1Dj0FZ4SVfiGFGBRBF32eb",
+   "played_at": "2026-12-13T12:37:02.213Z"
+  },
+  {
+   "name": "taste it",
+   "artists": [
+    "Ethan Low"
+   ],
+   "album": "taste it",
+   "image": "https://i.scdn.co/image/ab67616d00004851c9e858020e7e869b5773e7f7",
+   "url": "https://open.spotify.com/track/5h9RRknOb8NNowwPNgkpDn",
+   "played_at": "2026-12-13T12:33:07.918Z"
+  },
+  {
+   "name": "ATM",
+   "artists": [
+    "Don Toliver"
+   ],
+   "album": "OCTANE",
+   "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
+   "url": "https://open.spotify.com/track/03auLpFLdCv4HozP4pQseu",
+   "played_at": "2026-12-13T12:29:56.366Z"
+  },
+  {
+   "name": "Housewife",
+   "artists": [
+    "Tate McRae"
+   ],
+   "album": "Housewife",
+   "image": "https://i.scdn.co/image/ab67616d00004851f2d3185e46b03c243f60ce53",
+   "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
+   "played_at": "2026-12-13T02:00:24.050Z"
+  },
+  {
    "name": "Murder on My Mind",
    "artists": [
     "YNW Melly"
@@ -63,48 +103,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851b09996c031ef740f1fe27e70",
    "url": "https://open.spotify.com/track/4OLpvmygTruvZfH1uyj6sS",
    "played_at": "2026-12-12T20:24:10.932Z"
-  },
-  {
-   "name": "one of wun",
-   "artists": [
-    "Gunna"
-   ],
-   "album": "One of Wun",
-   "image": "https://i.scdn.co/image/ab67616d000048519a0cbe7c93bc691f48f356ed",
-   "url": "https://open.spotify.com/track/4Na2HfNSr58chvfX69fy36",
-   "played_at": "2026-12-12T20:19:26.584Z"
-  },
-  {
-   "name": "Levels",
-   "artists": [
-    "BigXthaPlug"
-   ],
-   "album": "AMAR",
-   "image": "https://i.scdn.co/image/ab67616d00004851ae3073d954bc1e018ae87a71",
-   "url": "https://open.spotify.com/track/6vOeokRJNZjouabFGDLH1C",
-   "played_at": "2026-12-12T20:09:42.626Z"
-  },
-  {
-   "name": "WELCOME (feat. Eminem)",
-   "artists": [
-    "IDK",
-    "Eminem",
-    "J Dilla"
-   ],
-   "album": "WELCOME (feat. Eminem)",
-   "image": "https://i.scdn.co/image/ab67616d00004851281138c415d56cd82514bbb6",
-   "url": "https://open.spotify.com/track/5xYS6MQKWWdMYg63hrwIiM",
-   "played_at": "2026-12-12T20:07:21.435Z"
-  },
-  {
-   "name": "Pretty Girls Make Graves - 2011 Remaster",
-   "artists": [
-    "The Smiths"
-   ],
-   "album": "The Smiths",
-   "image": "https://i.scdn.co/image/ab67616d0000485146b017e0c96e4186e82df085",
-   "url": "https://open.spotify.com/track/3wUMcPzXcmaeW8QxTdyXQO",
-   "played_at": "2026-12-12T16:56:47.451Z"
   }
  ],
  "top_artists": [
@@ -417,5 +415,5 @@
    ]
   }
  },
- "updated_at": "2026-12-13T00:52:21+00:00"
+ "updated_at": "2026-12-13T14:06:52+00:00"
 }
