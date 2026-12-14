@@ -1,109 +1,108 @@
 {
  "recently_played": [
   {
-   "name": "Feel Good Inc.",
+   "name": "Airbender",
    "artists": [
-    "Gorillaz",
-    "De La Soul"
+    "Anderson .Paak",
+    "Cordae"
    ],
-   "album": "Demon Days",
-   "image": "https://i.scdn.co/image/ab67616d00004851622aefd794f6fe4d8e714358",
-   "url": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT",
-   "played_at": "2026-12-13T16:53:52.162Z"
+   "album": "Heavy Is The Crown",
+   "image": "https://i.scdn.co/image/ab67616d00004851e9c1b191c7e4b2f85e6431e8",
+   "url": "https://open.spotify.com/track/4xBSR1MvDskoAGOwQERjX8",
+   "played_at": "2026-12-14T22:22:38.557Z"
   },
   {
-   "name": "Hate It Or Love It",
+   "name": "Sprinter",
    "artists": [
-    "The Game",
-    "50 Cent"
+    "Dave",
+    "Central Cee"
    ],
-   "album": "The Documentary",
-   "image": "https://i.scdn.co/image/ab67616d00004851b1d860ab1ba847e778b2796d",
-   "url": "https://open.spotify.com/track/2wGSgTmgSF3xjRrHkTc25R",
-   "played_at": "2026-12-13T16:50:24.271Z"
+   "album": "Sprinter",
+   "image": "https://i.scdn.co/image/ab67616d00004851dd9f1f94f2f9a10310a3d525",
+   "url": "https://open.spotify.com/track/6NYbDTmstd7JSUWl2hVBqR",
+   "played_at": "2026-12-14T22:20:16.159Z"
   },
   {
-   "name": "Let's Go",
+   "name": "Denver",
    "artists": [
-    "Key Glock"
+    "Jack Harlow"
    ],
-   "album": "Glockoma 2 (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d000048519c6589cb7500fa8e6f343990",
-   "url": "https://open.spotify.com/track/5GCU2LJWPzoP8Q6nexs61z",
-   "played_at": "2026-12-13T16:47:21.964Z"
+   "album": "Jackman.",
+   "image": "https://i.scdn.co/image/ab67616d00004851476513434478fcdd4a6b2f6e",
+   "url": "https://open.spotify.com/track/5r30gHLxvhp60XMc5TIIMh",
+   "played_at": "2026-12-14T22:16:34.064Z"
   },
   {
-   "name": "One Dance",
+   "name": "Dracula",
    "artists": [
-    "Drake",
-    "Wizkid",
-    "Kyla"
+    "Tame Impala"
    ],
-   "album": "Views",
-   "image": "https://i.scdn.co/image/ab67616d000048519416ed64daf84936d89e671c",
-   "url": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
-   "played_at": "2026-12-13T16:45:17.974Z"
+   "album": "Deadbeat",
+   "image": "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b",
+   "url": "https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA",
+   "played_at": "2026-12-14T22:14:00.428Z"
   },
   {
-   "name": "Be Free",
-   "artists": [
-    "BLOND:ISH",
-    "HAYLA"
-   ],
-   "album": "Be Free",
-   "image": "https://i.scdn.co/image/ab67616d0000485125569acefe488aaa7249451f",
-   "url": "https://open.spotify.com/track/2nffh9MtxLFN81121DFLbC",
-   "played_at": "2026-12-13T16:42:21.001Z"
-  },
-  {
-   "name": "Power",
-   "artists": [
-    "Sophia Stel"
-   ],
-   "album": "the greatest album of all time",
-   "image": "https://i.scdn.co/image/ab67616d00004851589220267516d7d4c8250d75",
-   "url": "https://open.spotify.com/track/1Dj0FZ4SVfiGFGBRBF32eb",
-   "played_at": "2026-12-13T12:37:02.213Z"
-  },
-  {
-   "name": "taste it",
-   "artists": [
-    "Ethan Low"
-   ],
-   "album": "taste it",
-   "image": "https://i.scdn.co/image/ab67616d00004851c9e858020e7e869b5773e7f7",
-   "url": "https://open.spotify.com/track/5h9RRknOb8NNowwPNgkpDn",
-   "played_at": "2026-12-13T12:33:07.918Z"
-  },
-  {
-   "name": "ATM",
-   "artists": [
-    "Don Toliver"
-   ],
-   "album": "OCTANE",
-   "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
-   "url": "https://open.spotify.com/track/03auLpFLdCv4HozP4pQseu",
-   "played_at": "2026-12-13T12:29:56.366Z"
-  },
-  {
-   "name": "Housewife",
+   "name": "run for the hills",
    "artists": [
     "Tate McRae"
    ],
-   "album": "Housewife",
-   "image": "https://i.scdn.co/image/ab67616d00004851f2d3185e46b03c243f60ce53",
-   "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
-   "played_at": "2026-12-13T02:00:24.050Z"
+   "album": "THINK LATER",
+   "image": "https://i.scdn.co/image/ab67616d00004851c4258b134ff5756932f9c46f",
+   "url": "https://open.spotify.com/track/51hyZpbJlIgZIaX3TtMxmu",
+   "played_at": "2026-12-14T12:06:40.801Z"
   },
   {
-   "name": "Murder on My Mind",
+   "name": "No Pole",
    "artists": [
-    "YNW Melly"
+    "Don Toliver"
    ],
-   "album": "I AM YOU",
-   "image": "https://i.scdn.co/image/ab67616d000048510f5397dc6aa91374897182e0",
-   "url": "https://open.spotify.com/track/7eBqSVxrzQZtK2mmgRG6lC",
-   "played_at": "2026-12-12T23:37:55.287Z"
+   "album": "Love Sick (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d00004851307323fa550564b0201b1d76",
+   "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
+   "played_at": "2026-12-14T12:04:27.905Z"
+  },
+  {
+   "name": "Toosie Slide",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Dark Lane Demo Tapes",
+   "image": "https://i.scdn.co/image/ab67616d00004851bba7cfaf7c59ff0898acba1f",
+   "url": "https://open.spotify.com/track/466cKvZn1j45IpxDdYZqdA",
+   "played_at": "2026-12-14T12:01:19.098Z"
+  },
+  {
+   "name": "River (feat. Ed Sheeran)",
+   "artists": [
+    "Eminem",
+    "Ed Sheeran"
+   ],
+   "album": "Revival",
+   "image": "https://i.scdn.co/image/ab67616d00004851dee6b58d35215322626b5701",
+   "url": "https://open.spotify.com/track/1cS0TgbR263ey9jn0MwD2s",
+   "played_at": "2026-12-14T11:57:23.760Z"
+  },
+  {
+   "name": "One Right Now (with The Weeknd)",
+   "artists": [
+    "Post Malone",
+    "The Weeknd"
+   ],
+   "album": "Twelve Carat Toothache",
+   "image": "https://i.scdn.co/image/ab67616d0000485134362676667a4322838ccc97",
+   "url": "https://open.spotify.com/track/1nltpRhEiXikwDlVn4UADk",
+   "played_at": "2026-12-14T11:53:45Z"
+  },
+  {
+   "name": "Love Me Not",
+   "artists": [
+    "Ravyn Lenae"
+   ],
+   "album": "Bird's Eye",
+   "image": "https://i.scdn.co/image/ab67616d000048510e62daaea2c7b94053e1c142",
+   "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
+   "played_at": "2026-12-14T11:51:06.704Z"
   }
  ],
  "top_artists": [
@@ -416,5 +415,5 @@
    ]
   }
  },
- "updated_at": "2026-12-14T05:12:43+00:00"
+ "updated_at": "2026-12-14T23:07:12+00:00"
 }
