@@ -1,6 +1,61 @@
 {
  "recently_played": [
   {
+   "name": "Feel Good Inc.",
+   "artists": [
+    "Gorillaz",
+    "De La Soul"
+   ],
+   "album": "Demon Days",
+   "image": "https://i.scdn.co/image/ab67616d00004851622aefd794f6fe4d8e714358",
+   "url": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT",
+   "played_at": "2026-12-13T16:53:52.162Z"
+  },
+  {
+   "name": "Hate It Or Love It",
+   "artists": [
+    "The Game",
+    "50 Cent"
+   ],
+   "album": "The Documentary",
+   "image": "https://i.scdn.co/image/ab67616d00004851b1d860ab1ba847e778b2796d",
+   "url": "https://open.spotify.com/track/2wGSgTmgSF3xjRrHkTc25R",
+   "played_at": "2026-12-13T16:50:24.271Z"
+  },
+  {
+   "name": "Let's Go",
+   "artists": [
+    "Key Glock"
+   ],
+   "album": "Glockoma 2 (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d000048519c6589cb7500fa8e6f343990",
+   "url": "https://open.spotify.com/track/5GCU2LJWPzoP8Q6nexs61z",
+   "played_at": "2026-12-13T16:47:21.964Z"
+  },
+  {
+   "name": "One Dance",
+   "artists": [
+    "Drake",
+    "Wizkid",
+    "Kyla"
+   ],
+   "album": "Views",
+   "image": "https://i.scdn.co/image/ab67616d000048519416ed64daf84936d89e671c",
+   "url": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
+   "played_at": "2026-12-13T16:45:17.974Z"
+  },
+  {
+   "name": "Be Free",
+   "artists": [
+    "BLOND:ISH",
+    "HAYLA"
+   ],
+   "album": "Be Free",
+   "image": "https://i.scdn.co/image/ab67616d0000485125569acefe488aaa7249451f",
+   "url": "https://open.spotify.com/track/2nffh9MtxLFN81121DFLbC",
+   "played_at": "2026-12-13T16:42:21.001Z"
+  },
+  {
    "name": "Power",
    "artists": [
     "Sophia Stel"
@@ -49,60 +104,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048510f5397dc6aa91374897182e0",
    "url": "https://open.spotify.com/track/7eBqSVxrzQZtK2mmgRG6lC",
    "played_at": "2026-12-12T23:37:55.287Z"
-  },
-  {
-   "name": "Quebec",
-   "artists": [
-    "Drake"
-   ],
-   "album": "HABIBTI (FOMO)",
-   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
-   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
-   "played_at": "2026-12-12T21:24:23.347Z"
-  },
-  {
-   "name": "American Girls",
-   "artists": [
-    "Harry Styles"
-   ],
-   "album": "Kiss All The Time. Disco, Occasionally.",
-   "image": "https://i.scdn.co/image/ab67616d0000485174959140f550b11049c18a38",
-   "url": "https://open.spotify.com/track/7gtG45ieyQzKtNKobfLd49",
-   "played_at": "2026-12-12T20:59:34.791Z"
-  },
-  {
-   "name": "DIE TRYING",
-   "artists": [
-    "PARTYNEXTDOOR",
-    "Drake",
-    "Yebba"
-   ],
-   "album": "$ome $exy $ongs 4 U",
-   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
-   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
-   "played_at": "2026-12-12T20:56:44.577Z"
-  },
-  {
-   "name": "Chicago Freestyle (feat. Giveon)",
-   "artists": [
-    "Drake",
-    "GIVĒON"
-   ],
-   "album": "Dark Lane Demo Tapes",
-   "image": "https://i.scdn.co/image/ab67616d00004851bba7cfaf7c59ff0898acba1f",
-   "url": "https://open.spotify.com/track/4wVOKKEHUJxHCFFNUWDn0B",
-   "played_at": "2026-12-12T20:53:29.126Z"
-  },
-  {
-   "name": "Workin On Me",
-   "artists": [
-    "Russ",
-    "6LACK"
-   ],
-   "album": "Workin On Me",
-   "image": "https://i.scdn.co/image/ab67616d00004851b09996c031ef740f1fe27e70",
-   "url": "https://open.spotify.com/track/4OLpvmygTruvZfH1uyj6sS",
-   "played_at": "2026-12-12T20:24:10.932Z"
   }
  ],
  "top_artists": [
@@ -415,5 +416,5 @@
    ]
   }
  },
- "updated_at": "2026-12-13T14:06:52+00:00"
+ "updated_at": "2026-12-14T05:12:43+00:00"
 }
