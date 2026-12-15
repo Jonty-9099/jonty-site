@@ -1,6 +1,97 @@
 {
  "recently_played": [
   {
+   "name": "Flight's Booked",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Honestly, Nevermind",
+   "image": "https://i.scdn.co/image/ab67616d0000485122dfcfcc0742f339986d20cb",
+   "url": "https://open.spotify.com/track/23Z3bbYcl1PdcPJemLa4zc",
+   "played_at": "2026-12-15T13:41:17.018Z"
+  },
+  {
+   "name": "back to friends",
+   "artists": [
+    "sombr"
+   ],
+   "album": "I Barely Know Her",
+   "image": "https://i.scdn.co/image/ab67616d000048514229702de91cb3d3a4383302",
+   "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
+   "played_at": "2026-12-15T13:33:54.577Z"
+  },
+  {
+   "name": "Mr. Know It All",
+   "artists": [
+    "Teddy Swims"
+   ],
+   "album": "Mr. Know It All",
+   "image": "https://i.scdn.co/image/ab67616d00004851ecf61285415fd9c2a3f7d384",
+   "url": "https://open.spotify.com/track/2g5kPQh1EexoG8kGZH2nOZ",
+   "played_at": "2026-12-15T13:26:58.487Z"
+  },
+  {
+   "name": "So Easy (To Fall In Love)",
+   "artists": [
+    "Olivia Dean"
+   ],
+   "album": "The Art of Loving",
+   "image": "https://i.scdn.co/image/ab67616d000048519a336bfb6d40bbd90a507417",
+   "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
+   "played_at": "2026-12-15T12:14:44.819Z"
+  },
+  {
+   "name": "Loser",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "Deadbeat",
+   "image": "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b",
+   "url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR",
+   "played_at": "2026-12-15T12:11:58.688Z"
+  },
+  {
+   "name": "Janice STFU",
+   "artists": [
+    "Drake"
+   ],
+   "album": "ICEMAN",
+   "image": "https://i.scdn.co/image/ab67616d00004851fe9d3ab9adb1d3b59835b81c",
+   "url": "https://open.spotify.com/track/514joG57v4yKTsfQmz7stz",
+   "played_at": "2026-12-15T12:06:24.397Z"
+  },
+  {
+   "name": "Ain't In LA",
+   "artists": [
+    "ADÉLA"
+   ],
+   "album": "PRIMA",
+   "image": "https://i.scdn.co/image/ab67616d00004851ac9d5d5263e9f03802d6864c",
+   "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
+   "played_at": "2026-12-15T12:02:28.129Z"
+  },
+  {
+   "name": "SaWaDiKa",
+   "artists": [
+    "LISA"
+   ],
+   "album": "SaWaDiKa",
+   "image": "https://i.scdn.co/image/ab67616d0000485173ae1df692b540f56d14617e",
+   "url": "https://open.spotify.com/track/1VWiDyYTrqQhhmnWANWkFa",
+   "played_at": "2026-12-15T11:59:42.359Z"
+  },
+  {
+   "name": "Drop The World",
+   "artists": [
+    "Lil Wayne",
+    "Eminem"
+   ],
+   "album": "Rebirth",
+   "image": "https://i.scdn.co/image/ab67616d00004851801cf8805673d07eb26da351",
+   "url": "https://open.spotify.com/track/3e21cX0CVwzkQXiHz7WUQZ",
+   "played_at": "2026-12-15T02:14:08.762Z"
+  },
+  {
    "name": "Airbender",
    "artists": [
     "Anderson .Paak",
@@ -10,99 +101,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851e9c1b191c7e4b2f85e6431e8",
    "url": "https://open.spotify.com/track/4xBSR1MvDskoAGOwQERjX8",
    "played_at": "2026-12-14T22:22:38.557Z"
-  },
-  {
-   "name": "Sprinter",
-   "artists": [
-    "Dave",
-    "Central Cee"
-   ],
-   "album": "Sprinter",
-   "image": "https://i.scdn.co/image/ab67616d00004851dd9f1f94f2f9a10310a3d525",
-   "url": "https://open.spotify.com/track/6NYbDTmstd7JSUWl2hVBqR",
-   "played_at": "2026-12-14T22:20:16.159Z"
-  },
-  {
-   "name": "Denver",
-   "artists": [
-    "Jack Harlow"
-   ],
-   "album": "Jackman.",
-   "image": "https://i.scdn.co/image/ab67616d00004851476513434478fcdd4a6b2f6e",
-   "url": "https://open.spotify.com/track/5r30gHLxvhp60XMc5TIIMh",
-   "played_at": "2026-12-14T22:16:34.064Z"
-  },
-  {
-   "name": "Dracula",
-   "artists": [
-    "Tame Impala"
-   ],
-   "album": "Deadbeat",
-   "image": "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b",
-   "url": "https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA",
-   "played_at": "2026-12-14T22:14:00.428Z"
-  },
-  {
-   "name": "run for the hills",
-   "artists": [
-    "Tate McRae"
-   ],
-   "album": "THINK LATER",
-   "image": "https://i.scdn.co/image/ab67616d00004851c4258b134ff5756932f9c46f",
-   "url": "https://open.spotify.com/track/51hyZpbJlIgZIaX3TtMxmu",
-   "played_at": "2026-12-14T12:06:40.801Z"
-  },
-  {
-   "name": "No Pole",
-   "artists": [
-    "Don Toliver"
-   ],
-   "album": "Love Sick (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d00004851307323fa550564b0201b1d76",
-   "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
-   "played_at": "2026-12-14T12:04:27.905Z"
-  },
-  {
-   "name": "Toosie Slide",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Dark Lane Demo Tapes",
-   "image": "https://i.scdn.co/image/ab67616d00004851bba7cfaf7c59ff0898acba1f",
-   "url": "https://open.spotify.com/track/466cKvZn1j45IpxDdYZqdA",
-   "played_at": "2026-12-14T12:01:19.098Z"
-  },
-  {
-   "name": "River (feat. Ed Sheeran)",
-   "artists": [
-    "Eminem",
-    "Ed Sheeran"
-   ],
-   "album": "Revival",
-   "image": "https://i.scdn.co/image/ab67616d00004851dee6b58d35215322626b5701",
-   "url": "https://open.spotify.com/track/1cS0TgbR263ey9jn0MwD2s",
-   "played_at": "2026-12-14T11:57:23.760Z"
-  },
-  {
-   "name": "One Right Now (with The Weeknd)",
-   "artists": [
-    "Post Malone",
-    "The Weeknd"
-   ],
-   "album": "Twelve Carat Toothache",
-   "image": "https://i.scdn.co/image/ab67616d0000485134362676667a4322838ccc97",
-   "url": "https://open.spotify.com/track/1nltpRhEiXikwDlVn4UADk",
-   "played_at": "2026-12-14T11:53:45Z"
-  },
-  {
-   "name": "Love Me Not",
-   "artists": [
-    "Ravyn Lenae"
-   ],
-   "album": "Bird's Eye",
-   "image": "https://i.scdn.co/image/ab67616d000048510e62daaea2c7b94053e1c142",
-   "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
-   "played_at": "2026-12-14T11:51:06.704Z"
   }
  ],
  "top_artists": [
@@ -122,9 +120,9 @@
    "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
   },
   {
-   "name": "Tate McRae",
-   "image": "https://i.scdn.co/image/ab6761610000f178eefdef74a162b2913094ad9c",
-   "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+   "name": "Tame Impala",
+   "image": "https://i.scdn.co/image/ab6761610000f178e412a782245eb20d9626c601",
+   "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
   },
   {
    "name": "Harry Styles",
@@ -162,15 +160,6 @@
    "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
   },
   {
-   "name": "Animal",
-   "artists": [
-    "KATSEYE"
-   ],
-   "album": "Animal",
-   "image": "https://i.scdn.co/image/ab67616d000048519e8d48f27391ce383862b8e8",
-   "url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX"
-  },
-  {
    "name": "Ain't In LA",
    "artists": [
     "ADÉLA"
@@ -178,6 +167,15 @@
    "album": "PRIMA",
    "image": "https://i.scdn.co/image/ab67616d00004851ac9d5d5263e9f03802d6864c",
    "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
+  },
+  {
+   "name": "Animal",
+   "artists": [
+    "KATSEYE"
+   ],
+   "album": "Animal",
+   "image": "https://i.scdn.co/image/ab67616d000048519e8d48f27391ce383862b8e8",
+   "url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX"
   }
  ],
  "now_playing": null,
@@ -200,9 +198,9 @@
      "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
     },
     {
-     "name": "Tate McRae",
-     "image": "https://i.scdn.co/image/ab6761610000f178eefdef74a162b2913094ad9c",
-     "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+     "name": "Tame Impala",
+     "image": "https://i.scdn.co/image/ab6761610000f178e412a782245eb20d9626c601",
+     "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
     },
     {
      "name": "Harry Styles",
@@ -240,15 +238,6 @@
      "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
     },
     {
-     "name": "Animal",
-     "artists": [
-      "KATSEYE"
-     ],
-     "album": "Animal",
-     "image": "https://i.scdn.co/image/ab67616d000048519e8d48f27391ce383862b8e8",
-     "url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX"
-    },
-    {
      "name": "Ain't In LA",
      "artists": [
       "ADÉLA"
@@ -256,6 +245,15 @@
      "album": "PRIMA",
      "image": "https://i.scdn.co/image/ab67616d00004851ac9d5d5263e9f03802d6864c",
      "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
+    },
+    {
+     "name": "Animal",
+     "artists": [
+      "KATSEYE"
+     ],
+     "album": "Animal",
+     "image": "https://i.scdn.co/image/ab67616d000048519e8d48f27391ce383862b8e8",
+     "url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX"
     }
    ]
   },
@@ -272,14 +270,14 @@
      "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
     },
     {
-     "name": "Olivia Rodrigo",
-     "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
-     "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-    },
-    {
      "name": "J. Cole",
      "image": "https://i.scdn.co/image/ab6761610000f178c401ea77e86ee984b1ba9fc2",
      "url": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
+    },
+    {
+     "name": "Olivia Rodrigo",
+     "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
+     "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
     },
     {
      "name": "Kendrick Lamar",
@@ -325,13 +323,15 @@
      "url": "https://open.spotify.com/track/1yfKakY4rvI17lk20ekuRA"
     },
     {
-     "name": "Texas Tea",
+     "name": "Pal Pal (with Talwiinder)",
      "artists": [
-      "Post Malone"
+      "Afusic",
+      "Talwiinder",
+      "AliSoomroMusic"
      ],
-     "album": "AUSTIN",
-     "image": "https://i.scdn.co/image/ab67616d0000485171cae34ad5a39bdab78af13e",
-     "url": "https://open.spotify.com/track/0cuNKdwaFrDJ4G1hYxI6aI"
+     "album": "Pal Pal (with Talwiinder)",
+     "image": "https://i.scdn.co/image/ab67616d00004851236d0c72c9c3cbbfa15dd208",
+     "url": "https://open.spotify.com/track/75OSVIdR2KPpEmViMt8MX2"
     }
    ]
   },
@@ -415,5 +415,5 @@
    ]
   }
  },
- "updated_at": "2026-12-14T23:07:12+00:00"
+ "updated_at": "2026-12-15T16:55:09+00:00"
 }
