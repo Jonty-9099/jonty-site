@@ -1,6 +1,46 @@
 {
  "recently_played": [
   {
+   "name": "vampire",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "album": "GUTS",
+   "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
+   "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS",
+   "played_at": "2026-12-15T22:19:16.388Z"
+  },
+  {
+   "name": "Better",
+   "artists": [
+    "Khalid"
+   ],
+   "album": "Suncity",
+   "image": "https://i.scdn.co/image/ab67616d00004851c243500e164150d229750c91",
+   "url": "https://open.spotify.com/track/2OpBganfGk2GVdSlRdxzaX",
+   "played_at": "2026-12-15T22:12:23.551Z"
+  },
+  {
+   "name": "WHITE KEYS",
+   "artists": [
+    "Dominic Fike"
+   ],
+   "album": "HOW TO QUIT SMOKING",
+   "image": "https://i.scdn.co/image/ab67616d000048517a5456ace4c059df03b973ee",
+   "url": "https://open.spotify.com/track/5I7hxYIBby10JBSN0kWhXl",
+   "played_at": "2026-12-15T22:09:27.188Z"
+  },
+  {
+   "name": "WHITE KEYS",
+   "artists": [
+    "Dominic Fike"
+   ],
+   "album": "HOW TO QUIT SMOKING",
+   "image": "https://i.scdn.co/image/ab67616d000048517a5456ace4c059df03b973ee",
+   "url": "https://open.spotify.com/track/5I7hxYIBby10JBSN0kWhXl",
+   "played_at": "2026-12-15T13:41:42.023Z"
+  },
+  {
    "name": "Flight's Booked",
    "artists": [
     "Drake"
@@ -59,48 +99,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851fe9d3ab9adb1d3b59835b81c",
    "url": "https://open.spotify.com/track/514joG57v4yKTsfQmz7stz",
    "played_at": "2026-12-15T12:06:24.397Z"
-  },
-  {
-   "name": "Ain't In LA",
-   "artists": [
-    "ADÉLA"
-   ],
-   "album": "PRIMA",
-   "image": "https://i.scdn.co/image/ab67616d00004851ac9d5d5263e9f03802d6864c",
-   "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
-   "played_at": "2026-12-15T12:02:28.129Z"
-  },
-  {
-   "name": "SaWaDiKa",
-   "artists": [
-    "LISA"
-   ],
-   "album": "SaWaDiKa",
-   "image": "https://i.scdn.co/image/ab67616d0000485173ae1df692b540f56d14617e",
-   "url": "https://open.spotify.com/track/1VWiDyYTrqQhhmnWANWkFa",
-   "played_at": "2026-12-15T11:59:42.359Z"
-  },
-  {
-   "name": "Drop The World",
-   "artists": [
-    "Lil Wayne",
-    "Eminem"
-   ],
-   "album": "Rebirth",
-   "image": "https://i.scdn.co/image/ab67616d00004851801cf8805673d07eb26da351",
-   "url": "https://open.spotify.com/track/3e21cX0CVwzkQXiHz7WUQZ",
-   "played_at": "2026-12-15T02:14:08.762Z"
-  },
-  {
-   "name": "Airbender",
-   "artists": [
-    "Anderson .Paak",
-    "Cordae"
-   ],
-   "album": "Heavy Is The Crown",
-   "image": "https://i.scdn.co/image/ab67616d00004851e9c1b191c7e4b2f85e6431e8",
-   "url": "https://open.spotify.com/track/4xBSR1MvDskoAGOwQERjX8",
-   "played_at": "2026-12-14T22:22:38.557Z"
   }
  ],
  "top_artists": [
@@ -142,6 +140,15 @@
    "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
   },
   {
+   "name": "vampire",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "album": "GUTS",
+   "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
+   "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS"
+  },
+  {
    "name": "Last Night",
    "artists": [
     "Morgan Wallen"
@@ -151,6 +158,15 @@
    "url": "https://open.spotify.com/track/583dMdiUquLMenarTp7PQm"
   },
   {
+   "name": "God's Plan",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Scorpion",
+   "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
+   "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"
+  },
+  {
    "name": "hate that i made you love me",
    "artists": [
     "Ariana Grande"
@@ -158,24 +174,6 @@
    "album": "petal",
    "image": "https://i.scdn.co/image/ab67616d000048518baf677ee2d8dda6cc9fcbd7",
    "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
-  },
-  {
-   "name": "Ain't In LA",
-   "artists": [
-    "ADÉLA"
-   ],
-   "album": "PRIMA",
-   "image": "https://i.scdn.co/image/ab67616d00004851ac9d5d5263e9f03802d6864c",
-   "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
-  },
-  {
-   "name": "Animal",
-   "artists": [
-    "KATSEYE"
-   ],
-   "album": "Animal",
-   "image": "https://i.scdn.co/image/ab67616d000048519e8d48f27391ce383862b8e8",
-   "url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX"
   }
  ],
  "now_playing": null,
@@ -220,6 +218,15 @@
      "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
     },
     {
+     "name": "vampire",
+     "artists": [
+      "Olivia Rodrigo"
+     ],
+     "album": "GUTS",
+     "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
+     "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS"
+    },
+    {
      "name": "Last Night",
      "artists": [
       "Morgan Wallen"
@@ -229,6 +236,15 @@
      "url": "https://open.spotify.com/track/583dMdiUquLMenarTp7PQm"
     },
     {
+     "name": "God's Plan",
+     "artists": [
+      "Drake"
+     ],
+     "album": "Scorpion",
+     "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
+     "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"
+    },
+    {
      "name": "hate that i made you love me",
      "artists": [
       "Ariana Grande"
@@ -236,24 +252,6 @@
      "album": "petal",
      "image": "https://i.scdn.co/image/ab67616d000048518baf677ee2d8dda6cc9fcbd7",
      "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
-    },
-    {
-     "name": "Ain't In LA",
-     "artists": [
-      "ADÉLA"
-     ],
-     "album": "PRIMA",
-     "image": "https://i.scdn.co/image/ab67616d00004851ac9d5d5263e9f03802d6864c",
-     "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
-    },
-    {
-     "name": "Animal",
-     "artists": [
-      "KATSEYE"
-     ],
-     "album": "Animal",
-     "image": "https://i.scdn.co/image/ab67616d000048519e8d48f27391ce383862b8e8",
-     "url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX"
     }
    ]
   },
@@ -270,14 +268,14 @@
      "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
     },
     {
-     "name": "J. Cole",
-     "image": "https://i.scdn.co/image/ab6761610000f178c401ea77e86ee984b1ba9fc2",
-     "url": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
-    },
-    {
      "name": "Olivia Rodrigo",
      "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
      "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+    },
+    {
+     "name": "J. Cole",
+     "image": "https://i.scdn.co/image/ab6761610000f178c401ea77e86ee984b1ba9fc2",
+     "url": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
     },
     {
      "name": "Kendrick Lamar",
@@ -358,9 +356,9 @@
      "url": "https://open.spotify.com/artist/6fOMl44jA4Sp5b9PpYCkzz"
     },
     {
-     "name": "Taylor Swift",
-     "image": "https://i.scdn.co/image/ab6761610000f17812184bdd29403de54cb9d9c7",
-     "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+     "name": "Russ",
+     "image": "https://i.scdn.co/image/ab6761610000f178d155a3a187977765ffd9e07a",
+     "url": "https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS"
     }
    ],
    "top_tracks": [
@@ -415,5 +413,5 @@
    ]
   }
  },
- "updated_at": "2026-12-15T16:55:09+00:00"
+ "updated_at": "2026-12-16T07:51:13+00:00"
 }
