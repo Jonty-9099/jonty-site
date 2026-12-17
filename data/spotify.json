@@ -1,6 +1,49 @@
 {
  "recently_played": [
   {
+   "name": "Do You Mind - Remix",
+   "artists": [
+    "Kyla",
+    "DJ Paleface",
+    "Crazy Cousinz"
+   ],
+   "album": "Do You Mind (Remix)",
+   "image": "https://i.scdn.co/image/ab67616d000048511bfd13d9594dfbf61031d72b",
+   "url": "https://open.spotify.com/track/69UOKg0ctcOcYNfyH0BKt9",
+   "played_at": "2026-12-17T22:27:57.855Z"
+  },
+  {
+   "name": "Work",
+   "artists": [
+    "Rihanna",
+    "Drake"
+   ],
+   "album": "ANTI (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d000048516be9bac15995f089579074de",
+   "url": "https://open.spotify.com/track/72TFWvU3wUYdUuxejTTIzt",
+   "played_at": "2026-12-17T22:24:45.051Z"
+  },
+  {
+   "name": "12 to 12",
+   "artists": [
+    "sombr"
+   ],
+   "album": "I Barely Know Her",
+   "image": "https://i.scdn.co/image/ab67616d000048514229702de91cb3d3a4383302",
+   "url": "https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W",
+   "played_at": "2026-12-17T22:19:54.038Z"
+  },
+  {
+   "name": "12 to 12",
+   "artists": [
+    "sombr"
+   ],
+   "album": "I Barely Know Her",
+   "image": "https://i.scdn.co/image/ab67616d000048514229702de91cb3d3a4383302",
+   "url": "https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W",
+   "played_at": "2026-12-17T13:47:36.628Z"
+  },
+  {
    "name": "Right Now (Na Na Na)",
    "artists": [
     "Akon"
@@ -59,48 +102,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048515b8ef3c9b30d307df5245bfa",
    "url": "https://open.spotify.com/track/2RdEC8Ff83WkX7kDVCHseE",
    "played_at": "2026-12-17T12:44:11.056Z"
-  },
-  {
-   "name": "American Girls",
-   "artists": [
-    "Harry Styles"
-   ],
-   "album": "Kiss All The Time. Disco, Occasionally.",
-   "image": "https://i.scdn.co/image/ab67616d0000485174959140f550b11049c18a38",
-   "url": "https://open.spotify.com/track/7gtG45ieyQzKtNKobfLd49",
-   "played_at": "2026-12-17T12:39:57.337Z"
-  },
-  {
-   "name": "2 Hard 4 The Radio",
-   "artists": [
-    "Drake"
-   ],
-   "album": "ICEMAN",
-   "image": "https://i.scdn.co/image/ab67616d00004851fe9d3ab9adb1d3b59835b81c",
-   "url": "https://open.spotify.com/track/7COiiObIVJIdBcW3J43Iy2",
-   "played_at": "2026-12-17T12:37:07.034Z"
-  },
-  {
-   "name": "SaWaDiKa",
-   "artists": [
-    "LISA"
-   ],
-   "album": "SaWaDiKa",
-   "image": "https://i.scdn.co/image/ab67616d0000485173ae1df692b540f56d14617e",
-   "url": "https://open.spotify.com/track/1VWiDyYTrqQhhmnWANWkFa",
-   "played_at": "2026-12-17T11:54:39.522Z"
-  },
-  {
-   "name": "DIE TRYING",
-   "artists": [
-    "PARTYNEXTDOOR",
-    "Drake",
-    "Yebba"
-   ],
-   "album": "$ome $exy $ongs 4 U",
-   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
-   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
-   "played_at": "2026-12-17T11:51:35.347Z"
   }
  ],
  "top_artists": [
@@ -415,5 +416,5 @@
    ]
   }
  },
- "updated_at": "2026-12-17T13:58:00+00:00"
+ "updated_at": "2026-12-17T22:39:20+00:00"
 }
