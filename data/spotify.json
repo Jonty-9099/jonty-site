@@ -1,6 +1,87 @@
 {
  "recently_played": [
   {
+   "name": "SaWaDiKa",
+   "artists": [
+    "LISA"
+   ],
+   "album": "SaWaDiKa",
+   "image": "https://i.scdn.co/image/ab67616d0000485173ae1df692b540f56d14617e",
+   "url": "https://open.spotify.com/track/1VWiDyYTrqQhhmnWANWkFa",
+   "played_at": "2026-12-19T12:49:15.085Z"
+  },
+  {
+   "name": "Dracula",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "Deadbeat",
+   "image": "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b",
+   "url": "https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA",
+   "played_at": "2026-12-19T12:46:21.577Z"
+  },
+  {
+   "name": "Psycho (feat. Ty Dolla $ign)",
+   "artists": [
+    "Post Malone",
+    "Ty Dolla $ign"
+   ],
+   "album": "beerbongs & bentleys",
+   "image": "https://i.scdn.co/image/ab67616d00004851b1c4b76e23414c9f20242268",
+   "url": "https://open.spotify.com/track/3swc6WTsr7rl9DqQKQA55C",
+   "played_at": "2026-12-19T12:42:57.973Z"
+  },
+  {
+   "name": "run for the hills",
+   "artists": [
+    "Tate McRae"
+   ],
+   "album": "THINK LATER",
+   "image": "https://i.scdn.co/image/ab67616d00004851c4258b134ff5756932f9c46f",
+   "url": "https://open.spotify.com/track/51hyZpbJlIgZIaX3TtMxmu",
+   "played_at": "2026-12-19T12:39:30.370Z"
+  },
+  {
+   "name": "Losin Control",
+   "artists": [
+    "Russ"
+   ],
+   "album": "There's Really A Wolf",
+   "image": "https://i.scdn.co/image/ab67616d00004851cb045e684adce8d49ada4045",
+   "url": "https://open.spotify.com/track/4cxMGhkinTocPSVVKWIw0d",
+   "played_at": "2026-12-19T12:37:17.578Z"
+  },
+  {
+   "name": "Young Dumb & Broke",
+   "artists": [
+    "Khalid"
+   ],
+   "album": "American Teen",
+   "image": "https://i.scdn.co/image/ab67616d000048514ac041e0d889d3a2608210d5",
+   "url": "https://open.spotify.com/track/5Z3GHaZ6ec9bsiI5BenrbY",
+   "played_at": "2026-12-19T12:33:54.747Z"
+  },
+  {
+   "name": "0 To 100 / The Catch Up",
+   "artists": [
+    "Drake"
+   ],
+   "album": "0 To 100 / The Catch Up",
+   "image": "https://i.scdn.co/image/ab67616d000048512b83df1b3ca78269f49fa89f",
+   "url": "https://open.spotify.com/track/4jtyUzZm9WLc2AdaJ1dso7",
+   "played_at": "2026-12-19T12:30:52.478Z"
+  },
+  {
+   "name": "NEW DROP",
+   "artists": [
+    "Don Toliver"
+   ],
+   "album": "HARDSTONE PSYCHO",
+   "image": "https://i.scdn.co/image/ab67616d00004851b5050e0d58c704da6bb519e1",
+   "url": "https://open.spotify.com/track/2c7z5oRcPBbqRaBY2mLWcf",
+   "played_at": "2026-12-18T23:20:41.686Z"
+  },
+  {
    "name": "So Good (feat. Kendrick Lamar)",
    "artists": [
     "Jhené Aiko",
@@ -20,89 +101,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048514d87da4d821ab59f9ab48919",
    "url": "https://open.spotify.com/track/4xVmPboqdKG78mkqZ0sn1m",
    "played_at": "2026-12-18T23:12:35.954Z"
-  },
-  {
-   "name": "Can't Feel My Face",
-   "artists": [
-    "The Weeknd"
-   ],
-   "album": "Beauty Behind The Madness",
-   "image": "https://i.scdn.co/image/ab67616d000048517fcead687e99583072cc217b",
-   "url": "https://open.spotify.com/track/22VdIZQfgXJea34mQxlt81",
-   "played_at": "2026-12-18T14:01:15.158Z"
-  },
-  {
-   "name": "TOO SOON (feat. Babyface)",
-   "artists": [
-    "Jack Harlow",
-    "Babyface"
-   ],
-   "album": "TOO SOON (feat. Babyface)",
-   "image": "https://i.scdn.co/image/ab67616d00004851ef8ff7f32bc8da67754ab9b0",
-   "url": "https://open.spotify.com/track/55L3FIAs21pUNwCUMQ0wpJ",
-   "played_at": "2026-12-18T13:58:58.599Z"
-  },
-  {
-   "name": "God's Plan",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Scorpion",
-   "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
-   "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn",
-   "played_at": "2026-12-18T13:56:36.782Z"
-  },
-  {
-   "name": "Beauty And A Beat",
-   "artists": [
-    "Justin Bieber",
-    "Nicki Minaj"
-   ],
-   "album": "Believe",
-   "image": "https://i.scdn.co/image/ab67616d00004851f1d02a6cec967f8b6b78f76e",
-   "url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7",
-   "played_at": "2026-12-18T13:51:35.864Z"
-  },
-  {
-   "name": "Come and Get Your Love - Single Version",
-   "artists": [
-    "Redbone"
-   ],
-   "album": "Come and Get Your Love",
-   "image": "https://i.scdn.co/image/ab67616d0000485146814e1b44e54d806753801e",
-   "url": "https://open.spotify.com/track/7GVUmCP00eSsqc4tzj1sDD",
-   "played_at": "2026-12-18T13:47:55.355Z"
-  },
-  {
-   "name": "Loser",
-   "artists": [
-    "Tame Impala"
-   ],
-   "album": "Deadbeat",
-   "image": "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b",
-   "url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR",
-   "played_at": "2026-12-18T13:43:40.181Z"
-  },
-  {
-   "name": "Unforgettable",
-   "artists": [
-    "French Montana",
-    "Swae Lee"
-   ],
-   "album": "Jungle Rules",
-   "image": "https://i.scdn.co/image/ab67616d000048518a31195a371b2233456f6c07",
-   "url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
-   "played_at": "2026-12-18T13:30:10.961Z"
-  },
-  {
-   "name": "Housewife",
-   "artists": [
-    "Tate McRae"
-   ],
-   "album": "Housewife",
-   "image": "https://i.scdn.co/image/ab67616d00004851f2d3185e46b03c243f60ce53",
-   "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
-   "played_at": "2026-12-18T13:26:35.417Z"
   }
  ],
  "top_artists": [
@@ -112,14 +110,14 @@
    "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
   },
   {
-   "name": "Jelly Roll",
-   "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
-   "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
-  },
-  {
    "name": "Post Malone",
    "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
    "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+  },
+  {
+   "name": "Jelly Roll",
+   "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
+   "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
   },
   {
    "name": "Tame Impala",
@@ -180,7 +178,16 @@
    "url": "https://open.spotify.com/track/2MYGio2KwVWsM3G2b2EQ0s"
   }
  ],
- "now_playing": null,
+ "now_playing": {
+  "name": "The Days - NOTION Remix",
+  "artists": [
+   "Chrystal",
+   "NOTION"
+  ],
+  "album": "The Days (NOTION Remix)",
+  "image": "https://i.scdn.co/image/ab67616d000048519041b9965925059507fb44af",
+  "url": "https://open.spotify.com/track/2FAZskT9yRjp2Oow9szJD8"
+ },
  "time_ranges": {
   "short_term": {
    "top_artists": [
@@ -190,14 +197,14 @@
      "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
-     "name": "Jelly Roll",
-     "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
-     "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
-    },
-    {
      "name": "Post Malone",
      "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
      "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+    },
+    {
+     "name": "Jelly Roll",
+     "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
+     "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
     },
     {
      "name": "Tame Impala",
@@ -417,5 +424,5 @@
    ]
   }
  },
- "updated_at": "2026-12-19T01:58:18+00:00"
+ "updated_at": "2026-12-19T13:50:14+00:00"
 }
