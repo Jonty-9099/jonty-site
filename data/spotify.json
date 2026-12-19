@@ -1,6 +1,37 @@
 {
  "recently_played": [
   {
+   "name": "So Good (feat. Kendrick Lamar)",
+   "artists": [
+    "Jhené Aiko",
+    "Kendrick Lamar"
+   ],
+   "album": "Westside Whimsy",
+   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+   "played_at": "2026-12-18T23:16:27.666Z"
+  },
+  {
+   "name": "What You Know Bout Love",
+   "artists": [
+    "Pop Smoke"
+   ],
+   "album": "Shoot For The Stars Aim For The Moon",
+   "image": "https://i.scdn.co/image/ab67616d000048514d87da4d821ab59f9ab48919",
+   "url": "https://open.spotify.com/track/4xVmPboqdKG78mkqZ0sn1m",
+   "played_at": "2026-12-18T23:12:35.954Z"
+  },
+  {
+   "name": "Can't Feel My Face",
+   "artists": [
+    "The Weeknd"
+   ],
+   "album": "Beauty Behind The Madness",
+   "image": "https://i.scdn.co/image/ab67616d000048517fcead687e99583072cc217b",
+   "url": "https://open.spotify.com/track/22VdIZQfgXJea34mQxlt81",
+   "played_at": "2026-12-18T14:01:15.158Z"
+  },
+  {
    "name": "TOO SOON (feat. Babyface)",
    "artists": [
     "Jack Harlow",
@@ -72,38 +103,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851f2d3185e46b03c243f60ce53",
    "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
    "played_at": "2026-12-18T13:26:35.417Z"
-  },
-  {
-   "name": "Victory Lap",
-   "artists": [
-    "Fred again..",
-    "Skepta",
-    "PlaqueBoyMax"
-   ],
-   "album": "Victory Lap",
-   "image": "https://i.scdn.co/image/ab67616d00004851bf705b821b031cefe91d7b90",
-   "url": "https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP",
-   "played_at": "2026-12-18T13:23:15.039Z"
-  },
-  {
-   "name": "Quebec",
-   "artists": [
-    "Drake"
-   ],
-   "album": "HABIBTI (FOMO)",
-   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
-   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
-   "played_at": "2026-12-18T13:20:29.202Z"
-  },
-  {
-   "name": "Disparate Youth",
-   "artists": [
-    "Santigold"
-   ],
-   "album": "Master of My Make-Believe",
-   "image": "https://i.scdn.co/image/ab67616d000048511df652eb00ae939358d8f3b1",
-   "url": "https://open.spotify.com/track/0t2QiRkpag0fAgs9zuCPlH",
-   "played_at": "2026-12-17T22:31:20.529Z"
   }
  ],
  "top_artists": [
@@ -418,5 +417,5 @@
    ]
   }
  },
- "updated_at": "2026-12-18T14:39:36+00:00"
+ "updated_at": "2026-12-19T01:58:18+00:00"
 }
