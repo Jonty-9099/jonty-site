@@ -1,6 +1,107 @@
 {
  "recently_played": [
   {
+   "name": "Ambarsariya",
+   "artists": [
+    "Sona Mohapatra",
+    "Ram Sampath",
+    "Munna Dhiman"
+   ],
+   "album": "Fukrey",
+   "image": "https://i.scdn.co/image/ab67616d000048519701faf1c34cc355fd3cd3c0",
+   "url": "https://open.spotify.com/track/4qRcjFkFqSpLBzcbLDt7HL",
+   "played_at": "2026-12-20T21:47:14.512Z"
+  },
+  {
+   "name": "Dhan Te Nan (From \"Kaminey\")",
+   "artists": [
+    "Sukhwinder Singh",
+    "Vishal Dadlani",
+    "Robert Bob Omulo"
+   ],
+   "album": "Vishal Dadlani All Time Hits",
+   "image": "https://i.scdn.co/image/ab67616d00004851723ec3c4b6035f1f9837e10e",
+   "url": "https://open.spotify.com/track/2y93lAN52CaTCABaJWV5i2",
+   "played_at": "2026-12-20T21:42:27.615Z"
+  },
+  {
+   "name": "Wait for Me",
+   "artists": [
+    "Kings of Leon"
+   ],
+   "album": "Mechanical Bull (Expanded Edition)",
+   "image": "https://i.scdn.co/image/ab67616d000048517516b0140ce03ef97600fb03",
+   "url": "https://open.spotify.com/track/2nO1DYEg1X5GHi8SSuNJQj",
+   "played_at": "2026-12-20T21:26:40.255Z"
+  },
+  {
+   "name": "Robbers",
+   "artists": [
+    "The 1975"
+   ],
+   "album": "The 1975 (Deluxe Version)",
+   "image": "https://i.scdn.co/image/ab67616d00004851ebcc3ef64dbef8acb47e2960",
+   "url": "https://open.spotify.com/track/06cCziAHtDg6pcsidZHu03",
+   "played_at": "2026-12-20T21:23:28.355Z"
+  },
+  {
+   "name": "Rein Me In (with Olivia Dean)",
+   "artists": [
+    "Sam Fender",
+    "Olivia Dean"
+   ],
+   "album": "People Watching (Deluxe Edition)",
+   "image": "https://i.scdn.co/image/ab67616d0000485170722c52a53ef4a56f0c2eb0",
+   "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
+   "played_at": "2026-12-20T21:19:42.355Z"
+  },
+  {
+   "name": "Kangni",
+   "artists": [
+    "Himmat Sandhu",
+    "Desi Crew",
+    "Mandeep Maavi"
+   ],
+   "album": "Kangni",
+   "image": "https://i.scdn.co/image/ab67616d00004851b900cbbe82d0b6e4f432dffe",
+   "url": "https://open.spotify.com/track/1dcKwzZXeFL9PdUmKR2uwH",
+   "played_at": "2026-12-20T21:08:46.687Z"
+  },
+  {
+   "name": "Cinderella (feat. Ty Dolla $ign)",
+   "artists": [
+    "Mac Miller",
+    "Ty Dolla $ign"
+   ],
+   "album": "The Divine Feminine",
+   "image": "https://i.scdn.co/image/ab67616d000048512e92f776279eaf45d14a33fd",
+   "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
+   "played_at": "2026-12-20T20:22:46.696Z"
+  },
+  {
+   "name": "Dreams, Fairytales, Fantasies (feat. Brent Faiyaz & Salaam Remi)",
+   "artists": [
+    "A$AP Ferg",
+    "Brent Faiyaz",
+    "Salaam Remi"
+   ],
+   "album": "Floor Seats",
+   "image": "https://i.scdn.co/image/ab67616d000048511be99f274f2046dcb080a20f",
+   "url": "https://open.spotify.com/track/5oady7OSE7dH7LHiqmb3Cr",
+   "played_at": "2026-12-20T20:21:45.468Z"
+  },
+  {
+   "name": "Slime You Out (feat. SZA)",
+   "artists": [
+    "Drake",
+    "SZA"
+   ],
+   "album": "For All The Dogs",
+   "image": "https://i.scdn.co/image/ab67616d000048517d384516b23347e92a587ed1",
+   "url": "https://open.spotify.com/track/0AYt6NMyyLd0rLuvr0UkMH",
+   "played_at": "2026-12-20T14:36:23.487Z"
+  },
+  {
    "name": "Secondhand (feat. Rema)",
    "artists": [
     "Don Toliver",
@@ -10,112 +111,6 @@
    "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
    "url": "https://open.spotify.com/track/4Z5KKoBGxpJo8YbDcGQXd5",
    "played_at": "2026-12-20T01:25:37.021Z"
-  },
-  {
-   "name": "The Motion",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Nothing Was The Same (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d00004851adfb5909ec66db5fbb4d06c8",
-   "url": "https://open.spotify.com/track/3t8pnImpBpOwxdtYBpKvA9",
-   "played_at": "2026-12-20T01:22:45.825Z"
-  },
-  {
-   "name": "Tauba Tauba (From \"Bad Newz\")",
-   "artists": [
-    "Karan Aujla"
-   ],
-   "album": "Tauba Tauba (From \"Bad Newz\")",
-   "image": "https://i.scdn.co/image/ab67616d000048516531b74a25be3ba1e2359130",
-   "url": "https://open.spotify.com/track/16kiQQ4BoLHDyj5W2fkfNK",
-   "played_at": "2026-12-20T01:11:01.324Z"
-  },
-  {
-   "name": "Choli Ke Peeche (From \"Crew\")",
-   "artists": [
-    "Diljit Dosanjh",
-    "Alka Yagnik",
-    "Ila Arun",
-    "IP Singh",
-    "Akshay & IP"
-   ],
-   "album": "Crew (Original Motion Picture Soundtrack)",
-   "image": "https://i.scdn.co/image/ab67616d0000485141c65a444363bccf04493471",
-   "url": "https://open.spotify.com/track/2eHiFzf71eHNiVdNJNSpGf",
-   "played_at": "2026-12-20T01:07:44.820Z"
-  },
-  {
-   "name": "She Move It Like",
-   "artists": [
-    "Badshah"
-   ],
-   "album": "ONE (Original Never Ends)",
-   "image": "https://i.scdn.co/image/ab67616d000048517b8d8ca1a8e14506c8f35233",
-   "url": "https://open.spotify.com/track/39vrbjCMTRXEdiIr2IsBgd",
-   "played_at": "2026-12-20T01:05:14.424Z"
-  },
-  {
-   "name": "Not Ramaiya Vastavaiya",
-   "artists": [
-    "Anirudh Ravichander",
-    "Vishal Dadlani",
-    "Shilpa Rao",
-    "Kumaar"
-   ],
-   "album": "Jawan",
-   "image": "https://i.scdn.co/image/ab67616d00004851e452a6e11147f3e56aee6f5b",
-   "url": "https://open.spotify.com/track/5inzjqKe05zP1eInEO8O1i",
-   "played_at": "2026-12-20T01:02:43.509Z"
-  },
-  {
-   "name": "The Jawaani Song (Student Of The Year 2)",
-   "artists": [
-    "Payal Dev",
-    "Vishal-Shekhar",
-    "Kishore Kumar",
-    "Vishal Dadlani"
-   ],
-   "album": "Student of the Year 2 (Original Motion Picture Soundtrack)",
-   "image": "https://i.scdn.co/image/ab67616d000048511500ba98cfa8ee9dd2d4c7de",
-   "url": "https://open.spotify.com/track/0NzQOPYBXpJEbwrr8Esa29",
-   "played_at": "2026-12-20T00:58:23.067Z"
-  },
-  {
-   "name": "Banger",
-   "artists": [
-    "Badshah",
-    "Hiten",
-    "Sharvi Yadav"
-   ],
-   "album": "Banger",
-   "image": "https://i.scdn.co/image/ab67616d000048513cc4a50a33dddc3e86984df9",
-   "url": "https://open.spotify.com/track/0Wm64vrNZTUxpo762vW1Ck",
-   "played_at": "2026-12-20T00:54:14.684Z"
-  },
-  {
-   "name": "Main Aur Tu",
-   "artists": [
-    "Shashwat Sachdev",
-    "Jasmine Sandlas",
-    "Reble"
-   ],
-   "album": "Dhurandhar The Revenge",
-   "image": "https://i.scdn.co/image/ab67616d000048514c3eeb98521e02693a46d6db",
-   "url": "https://open.spotify.com/track/5icrEfubHCXlHEue9YUT3q",
-   "played_at": "2026-12-20T00:51:51.451Z"
-  },
-  {
-   "name": "Bang Bang",
-   "artists": [
-    "Benny Dayal",
-    "Neeti Mohan",
-    "Vishal-Shekhar"
-   ],
-   "album": "Bang Bang (Original Motion Picture Soundtrack)",
-   "image": "https://i.scdn.co/image/ab67616d00004851058494835ee23ad6104f81f2",
-   "url": "https://open.spotify.com/track/464gxyow4GJ7Wuz3cHrdBB",
-   "played_at": "2026-12-20T00:48:37.140Z"
   }
  ],
  "top_artists": [
@@ -140,9 +135,9 @@
    "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
   },
   {
-   "name": "Red Hot Chili Peppers",
-   "image": "https://i.scdn.co/image/ab6761610000f178c33cc15260b767ddec982ce8",
-   "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+   "name": "Tate McRae",
+   "image": "https://i.scdn.co/image/ab6761610000f178eefdef74a162b2913094ad9c",
+   "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
   }
  ],
  "top_tracks": [
@@ -218,9 +213,9 @@
      "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
     },
     {
-     "name": "Red Hot Chili Peppers",
-     "image": "https://i.scdn.co/image/ab6761610000f178c33cc15260b767ddec982ce8",
-     "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+     "name": "Tate McRae",
+     "image": "https://i.scdn.co/image/ab6761610000f178eefdef74a162b2913094ad9c",
+     "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
     }
    ],
    "top_tracks": [
@@ -430,5 +425,5 @@
    ]
   }
  },
- "updated_at": "2026-12-20T16:16:28+00:00"
+ "updated_at": "2026-12-20T23:45:11+00:00"
 }
