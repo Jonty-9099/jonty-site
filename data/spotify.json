@@ -1,112 +1,124 @@
 {
  "recently_played": [
   {
-   "name": "Run Down The City - Monica",
+   "name": "The Motion",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Nothing Was The Same (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d00004851adfb5909ec66db5fbb4d06c8",
+   "url": "https://open.spotify.com/track/3t8pnImpBpOwxdtYBpKvA9",
+   "played_at": "2026-12-20T01:22:45.825Z"
+  },
+  {
+   "name": "Tauba Tauba (From \"Bad Newz\")",
+   "artists": [
+    "Karan Aujla"
+   ],
+   "album": "Tauba Tauba (From \"Bad Newz\")",
+   "image": "https://i.scdn.co/image/ab67616d000048516531b74a25be3ba1e2359130",
+   "url": "https://open.spotify.com/track/16kiQQ4BoLHDyj5W2fkfNK",
+   "played_at": "2026-12-20T01:11:01.324Z"
+  },
+  {
+   "name": "Choli Ke Peeche (From \"Crew\")",
+   "artists": [
+    "Diljit Dosanjh",
+    "Alka Yagnik",
+    "Ila Arun",
+    "IP Singh",
+    "Akshay & IP"
+   ],
+   "album": "Crew (Original Motion Picture Soundtrack)",
+   "image": "https://i.scdn.co/image/ab67616d0000485141c65a444363bccf04493471",
+   "url": "https://open.spotify.com/track/2eHiFzf71eHNiVdNJNSpGf",
+   "played_at": "2026-12-20T01:07:44.820Z"
+  },
+  {
+   "name": "She Move It Like",
+   "artists": [
+    "Badshah"
+   ],
+   "album": "ONE (Original Never Ends)",
+   "image": "https://i.scdn.co/image/ab67616d000048517b8d8ca1a8e14506c8f35233",
+   "url": "https://open.spotify.com/track/39vrbjCMTRXEdiIr2IsBgd",
+   "played_at": "2026-12-20T01:05:14.424Z"
+  },
+  {
+   "name": "Not Ramaiya Vastavaiya",
+   "artists": [
+    "Anirudh Ravichander",
+    "Vishal Dadlani",
+    "Shilpa Rao",
+    "Kumaar"
+   ],
+   "album": "Jawan",
+   "image": "https://i.scdn.co/image/ab67616d00004851e452a6e11147f3e56aee6f5b",
+   "url": "https://open.spotify.com/track/5inzjqKe05zP1eInEO8O1i",
+   "played_at": "2026-12-20T01:02:43.509Z"
+  },
+  {
+   "name": "The Jawaani Song (Student Of The Year 2)",
+   "artists": [
+    "Payal Dev",
+    "Vishal-Shekhar",
+    "Kishore Kumar",
+    "Vishal Dadlani"
+   ],
+   "album": "Student of the Year 2 (Original Motion Picture Soundtrack)",
+   "image": "https://i.scdn.co/image/ab67616d000048511500ba98cfa8ee9dd2d4c7de",
+   "url": "https://open.spotify.com/track/0NzQOPYBXpJEbwrr8Esa29",
+   "played_at": "2026-12-20T00:58:23.067Z"
+  },
+  {
+   "name": "Banger",
+   "artists": [
+    "Badshah",
+    "Hiten",
+    "Sharvi Yadav"
+   ],
+   "album": "Banger",
+   "image": "https://i.scdn.co/image/ab67616d000048513cc4a50a33dddc3e86984df9",
+   "url": "https://open.spotify.com/track/0Wm64vrNZTUxpo762vW1Ck",
+   "played_at": "2026-12-20T00:54:14.684Z"
+  },
+  {
+   "name": "Main Aur Tu",
    "artists": [
     "Shashwat Sachdev",
-    "Reble",
-    "Asha Bhosle",
-    "R. D. Burman",
-    "Majrooh Sultanpuri"
+    "Jasmine Sandlas",
+    "Reble"
    ],
-   "album": "Dhurandhar",
-   "image": "https://i.scdn.co/image/ab67616d00004851ce21daa535d4c25bdbde68e7",
-   "url": "https://open.spotify.com/track/5NK3IhIeIXQmOKK5EiSRra",
-   "played_at": "2026-12-19T23:51:13.280Z"
+   "album": "Dhurandhar The Revenge",
+   "image": "https://i.scdn.co/image/ab67616d000048514c3eeb98521e02693a46d6db",
+   "url": "https://open.spotify.com/track/5icrEfubHCXlHEue9YUT3q",
+   "played_at": "2026-12-20T00:51:51.451Z"
   },
   {
-   "name": "Hai Jawani Toh Ishq Hona Hai (Title Track)",
+   "name": "Bang Bang",
    "artists": [
-    "Varun Dhawan",
-    "Anu Malik",
-    "Javed-Mohsin",
-    "Shankar Mahadevan"
+    "Benny Dayal",
+    "Neeti Mohan",
+    "Vishal-Shekhar"
    ],
-   "album": "Hai Jawani Toh Ishq Hona Hai (Title Track)",
-   "image": "https://i.scdn.co/image/ab67616d00004851756fbe806dcd7e3995c4a68d",
-   "url": "https://open.spotify.com/track/4hzZCaJh4u0r4qxdtcy0Nz",
-   "played_at": "2026-12-19T23:44:08.255Z"
+   "album": "Bang Bang (Original Motion Picture Soundtrack)",
+   "image": "https://i.scdn.co/image/ab67616d00004851058494835ee23ad6104f81f2",
+   "url": "https://open.spotify.com/track/464gxyow4GJ7Wuz3cHrdBB",
+   "played_at": "2026-12-20T00:48:37.140Z"
   },
   {
-   "name": "Lover",
+   "name": "Gallan Goodiyaan",
    "artists": [
-    "Diljit Dosanjh"
+    "Yashita Sharma",
+    "Manish Kumar Tipu",
+    "Farhan Akhtar",
+    "Shankar Mahadevan",
+    "Sukhwinder Singh"
    ],
-   "album": "MoonChild Era",
-   "image": "https://i.scdn.co/image/ab67616d00004851ef759d4ae310020a06939e99",
-   "url": "https://open.spotify.com/track/0XwRlvv3KlOu4HWlOH34XG",
-   "played_at": "2026-12-19T23:37:00.866Z"
-  },
-  {
-   "name": "Dangerous",
-   "artists": [
-    "Kardinal Offishall",
-    "Akon"
-   ],
-   "album": "Not 4 Sale",
-   "image": "https://i.scdn.co/image/ab67616d00004851cedc24abc2e757d13b386d1e",
-   "url": "https://open.spotify.com/track/4NOZ35Dhucr6UlVyLOtktd",
-   "played_at": "2026-12-19T21:01:13.204Z"
-  },
-  {
-   "name": "Lady (Hear Me Tonight)",
-   "artists": [
-    "Modjo"
-   ],
-   "album": "Modjo (Remastered)",
-   "image": "https://i.scdn.co/image/ab67616d00004851f74c5a565d9496f12b2a9a3c",
-   "url": "https://open.spotify.com/track/49X0LAl6faAusYq02PRAY6",
-   "played_at": "2026-12-19T20:55:03.946Z"
-  },
-  {
-   "name": "Easy",
-   "artists": [
-    "Commodores"
-   ],
-   "album": "Commodores",
-   "image": "https://i.scdn.co/image/ab67616d000048519d52169c3b609d4630e04433",
-   "url": "https://open.spotify.com/track/1JQ6Xm1JrvHfvAqhl5pwaA",
-   "played_at": "2026-12-19T20:53:02.785Z"
-  },
-  {
-   "name": "Let's Get It Started",
-   "artists": [
-    "Black Eyed Peas"
-   ],
-   "album": "Sport",
-   "image": "https://i.scdn.co/image/ab67616d00004851b65edde89b9516b2214fb2c2",
-   "url": "https://open.spotify.com/track/37LEkmNdegFwoS55DdL6Ov",
-   "played_at": "2026-12-19T20:48:46.338Z"
-  },
-  {
-   "name": "I'll Be",
-   "artists": [
-    "Edwin McCain"
-   ],
-   "album": "Misguided Roses",
-   "image": "https://i.scdn.co/image/ab67616d00004851e1076bcd33dbf8d74f88e4a9",
-   "url": "https://open.spotify.com/track/5K7AMlpc4796JRWXb26nCV",
-   "played_at": "2026-12-19T20:45:07.343Z"
-  },
-  {
-   "name": "Holiday",
-   "artists": [
-    "Green Day"
-   ],
-   "album": "American Idiot (20th Anniversary Deluxe Edition)",
-   "image": "https://i.scdn.co/image/ab67616d000048510436e7b2f1dc434862bb8354",
-   "url": "https://open.spotify.com/track/0lvhEsN1zkMzfp2M1o17yy",
-   "played_at": "2026-12-19T20:40:40.879Z"
-  },
-  {
-   "name": "Hey Ya!",
-   "artists": [
-    "Outkast"
-   ],
-   "album": "Speakerboxxx/The Love Below",
-   "image": "https://i.scdn.co/image/ab67616d000048516e88eb6508fd94cd1b745ce2",
-   "url": "https://open.spotify.com/track/2PpruBYCo4H7WOBJ7Q2EwM",
-   "played_at": "2026-12-19T20:36:47.970Z"
+   "album": "Dil Dhadakne Do",
+   "image": "https://i.scdn.co/image/ab67616d00004851cff978906e5901b8efacc904",
+   "url": "https://open.spotify.com/track/7hNYvX0qAKrxtVr1jGDmvR",
+   "played_at": "2026-12-20T00:43:39.165Z"
   }
  ],
  "top_artists": [
@@ -421,5 +433,5 @@
    ]
   }
  },
- "updated_at": "2026-12-20T00:27:33+00:00"
+ "updated_at": "2026-12-20T05:30:08+00:00"
 }
