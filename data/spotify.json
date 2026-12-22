@@ -1,6 +1,16 @@
 {
  "recently_played": [
   {
+   "name": "Loser",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "Deadbeat",
+   "image": "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b",
+   "url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR",
+   "played_at": "2026-12-21T22:21:03.276Z"
+  },
+  {
    "name": "Massive",
    "artists": [
     "Drake"
@@ -94,16 +104,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048517516b0140ce03ef97600fb03",
    "url": "https://open.spotify.com/track/2nO1DYEg1X5GHi8SSuNJQj",
    "played_at": "2026-12-20T21:26:40.255Z"
-  },
-  {
-   "name": "Robbers",
-   "artists": [
-    "The 1975"
-   ],
-   "album": "The 1975 (Deluxe Version)",
-   "image": "https://i.scdn.co/image/ab67616d00004851ebcc3ef64dbef8acb47e2960",
-   "url": "https://open.spotify.com/track/06cCziAHtDg6pcsidZHu03",
-   "played_at": "2026-12-20T21:23:28.355Z"
   }
  ],
  "top_artists": [
@@ -418,5 +418,5 @@
    ]
   }
  },
- "updated_at": "2026-12-21T20:46:44+00:00"
+ "updated_at": "2026-12-22T02:32:31+00:00"
 }
