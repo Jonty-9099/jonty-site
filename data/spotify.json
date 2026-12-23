@@ -1,6 +1,37 @@
 {
  "recently_played": [
   {
+   "name": "Need A Favor",
+   "artists": [
+    "Jelly Roll"
+   ],
+   "album": "Whitsitt Chapel",
+   "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
+   "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy",
+   "played_at": "2026-12-22T22:34:45.951Z"
+  },
+  {
+   "name": "Bloodline",
+   "artists": [
+    "Alex Warren",
+    "Jelly Roll"
+   ],
+   "album": "You'll Be Alright, Kid",
+   "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
+   "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd",
+   "played_at": "2026-12-22T22:28:06.582Z"
+  },
+  {
+   "name": "What You Know Bout Love",
+   "artists": [
+    "Pop Smoke"
+   ],
+   "album": "Shoot For The Stars Aim For The Moon",
+   "image": "https://i.scdn.co/image/ab67616d000048514d87da4d821ab59f9ab48919",
+   "url": "https://open.spotify.com/track/4xVmPboqdKG78mkqZ0sn1m",
+   "played_at": "2026-12-22T22:22:51.377Z"
+  },
+  {
    "name": "Circadian Rhythm",
    "artists": [
     "Drake"
@@ -70,36 +101,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851fe9d3ab9adb1d3b59835b81c",
    "url": "https://open.spotify.com/track/7COiiObIVJIdBcW3J43Iy2",
    "played_at": "2026-12-22T13:48:49.015Z"
-  },
-  {
-   "name": "American Girls",
-   "artists": [
-    "Harry Styles"
-   ],
-   "album": "Kiss All The Time. Disco, Occasionally.",
-   "image": "https://i.scdn.co/image/ab67616d0000485174959140f550b11049c18a38",
-   "url": "https://open.spotify.com/track/7gtG45ieyQzKtNKobfLd49",
-   "played_at": "2026-12-22T13:46:05.819Z"
-  },
-  {
-   "name": "American Girls",
-   "artists": [
-    "Harry Styles"
-   ],
-   "album": "Kiss All The Time. Disco, Occasionally.",
-   "image": "https://i.scdn.co/image/ab67616d0000485174959140f550b11049c18a38",
-   "url": "https://open.spotify.com/track/7gtG45ieyQzKtNKobfLd49",
-   "played_at": "2026-12-21T22:28:18.017Z"
-  },
-  {
-   "name": "Loser",
-   "artists": [
-    "Tame Impala"
-   ],
-   "album": "Deadbeat",
-   "image": "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b",
-   "url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR",
-   "played_at": "2026-12-21T22:21:03.276Z"
   }
  ],
  "top_artists": [
@@ -141,6 +142,15 @@
    "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
   },
   {
+   "name": "Need A Favor",
+   "artists": [
+    "Jelly Roll"
+   ],
+   "album": "Whitsitt Chapel",
+   "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
+   "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
+  },
+  {
    "name": "vampire",
    "artists": [
     "Olivia Rodrigo"
@@ -166,15 +176,6 @@
    "album": "Scorpion",
    "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
    "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"
-  },
-  {
-   "name": "Rain Sound in the Rainy Season White Noise",
-   "artists": [
-    "White Noise"
-   ],
-   "album": "White Noise 119 (Rain Sounds, Bonfire Sound, Baby Sleep, Deep Sleep)",
-   "image": "https://i.scdn.co/image/ab67616d000048515283e3998731e6de9202e489",
-   "url": "https://open.spotify.com/track/2MYGio2KwVWsM3G2b2EQ0s"
   }
  ],
  "now_playing": null,
@@ -219,6 +220,15 @@
      "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
     },
     {
+     "name": "Need A Favor",
+     "artists": [
+      "Jelly Roll"
+     ],
+     "album": "Whitsitt Chapel",
+     "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
+     "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
+    },
+    {
      "name": "vampire",
      "artists": [
       "Olivia Rodrigo"
@@ -244,15 +254,6 @@
      "album": "Scorpion",
      "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
      "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"
-    },
-    {
-     "name": "Rain Sound in the Rainy Season White Noise",
-     "artists": [
-      "White Noise"
-     ],
-     "album": "White Noise 119 (Rain Sounds, Bonfire Sound, Baby Sleep, Deep Sleep)",
-     "image": "https://i.scdn.co/image/ab67616d000048515283e3998731e6de9202e489",
-     "url": "https://open.spotify.com/track/2MYGio2KwVWsM3G2b2EQ0s"
     }
    ]
   },
@@ -322,15 +323,14 @@
      "url": "https://open.spotify.com/track/1yfKakY4rvI17lk20ekuRA"
     },
     {
-     "name": "Pal Pal (with Talwiinder)",
+     "name": "Bloodline",
      "artists": [
-      "Afusic",
-      "Talwiinder",
-      "AliSoomroMusic"
+      "Alex Warren",
+      "Jelly Roll"
      ],
-     "album": "Pal Pal (with Talwiinder)",
-     "image": "https://i.scdn.co/image/ab67616d00004851236d0c72c9c3cbbfa15dd208",
-     "url": "https://open.spotify.com/track/75OSVIdR2KPpEmViMt8MX2"
+     "album": "You'll Be Alright, Kid",
+     "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
+     "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
     }
    ]
   },
@@ -414,5 +414,5 @@
    ]
   }
  },
- "updated_at": "2026-12-22T22:16:56+00:00"
+ "updated_at": "2026-12-23T09:33:07+00:00"
 }
