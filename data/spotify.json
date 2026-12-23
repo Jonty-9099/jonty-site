@@ -1,108 +1,111 @@
 {
  "recently_played": [
   {
-   "name": "Feel Good Inc.",
+   "name": "2 hands",
    "artists": [
-    "Gorillaz",
-    "De La Soul"
+    "Tate McRae"
    ],
-   "album": "Demon Days",
-   "image": "https://i.scdn.co/image/ab67616d00004851622aefd794f6fe4d8e714358",
-   "url": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT",
-   "played_at": "2026-12-23T13:41:05.917Z"
+   "album": "So Close To What",
+   "image": "https://i.scdn.co/image/ab67616d0000485130420759f1a2cd4923c5c65b",
+   "url": "https://open.spotify.com/track/0B7tnohfi83RQquo2JRHrL",
+   "played_at": "2026-12-23T20:41:29.800Z"
   },
   {
-   "name": "Love On The Brain",
+   "name": "Remember The Name (feat. Eminem & 50 Cent)",
    "artists": [
-    "Rihanna"
+    "Ed Sheeran",
+    "Eminem",
+    "50 Cent"
    ],
-   "album": "ANTI (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d000048516be9bac15995f089579074de",
-   "url": "https://open.spotify.com/track/5oO3drDxtziYU2H1X23ZIp",
-   "played_at": "2026-12-23T13:36:25.087Z"
+   "album": "No.6 Collaborations Project",
+   "image": "https://i.scdn.co/image/ab67616d00004851f528fc2d5d8b26e4e3413715",
+   "url": "https://open.spotify.com/track/0AtP8EkGPn6SwxKDaUuXec",
+   "played_at": "2026-12-23T20:38:41.367Z"
   },
   {
-   "name": "Diet Pepsi",
-   "artists": [
-    "Addison Rae"
-   ],
-   "album": "Addison",
-   "image": "https://i.scdn.co/image/ab67616d00004851089511953028cbfeb095c593",
-   "url": "https://open.spotify.com/track/6ouhsRJ7gExB7LCYjITk4Y",
-   "played_at": "2026-12-23T13:31:14.041Z"
-  },
-  {
-   "name": "Janice STFU",
-   "artists": [
-    "Drake"
-   ],
-   "album": "ICEMAN",
-   "image": "https://i.scdn.co/image/ab67616d00004851fe9d3ab9adb1d3b59835b81c",
-   "url": "https://open.spotify.com/track/514joG57v4yKTsfQmz7stz",
-   "played_at": "2026-12-23T12:15:39.543Z"
-  },
-  {
-   "name": "MIDDLE CHILD",
-   "artists": [
-    "J. Cole"
-   ],
-   "album": "MIDDLE CHILD",
-   "image": "https://i.scdn.co/image/ab67616d000048517f37a4001ae7d8be430bd91b",
-   "url": "https://open.spotify.com/track/2JvzF1RMd7lE3KmFlsyZD8",
-   "played_at": "2026-12-23T12:13:28.180Z"
-  },
-  {
-   "name": "drop dead",
+   "name": "drivers license",
    "artists": [
     "Olivia Rodrigo"
    ],
-   "album": "drop dead",
-   "image": "https://i.scdn.co/image/ab67616d00004851c25b53f0a34aa1bb4f77cb3e",
-   "url": "https://open.spotify.com/track/6gkbtMtioHgtyGjrMel6ei",
-   "played_at": "2026-12-23T12:10:14.640Z"
+   "album": "SOUR",
+   "image": "https://i.scdn.co/image/ab67616d00004851a91c10fe9472d9bd89802e5a",
+   "url": "https://open.spotify.com/track/5wANPM4fQCJwkGd4rN57mH",
+   "played_at": "2026-12-23T20:35:16.864Z"
   },
   {
-   "name": "ATM",
+   "name": "Love Me Not (feat. Rex Orange County)",
    "artists": [
-    "Don Toliver"
+    "Ravyn Lenae",
+    "Rex Orange County"
    ],
-   "album": "OCTANE",
-   "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
-   "url": "https://open.spotify.com/track/03auLpFLdCv4HozP4pQseu",
-   "played_at": "2026-12-23T12:06:32.372Z"
+   "album": "Love Me Not (feat. Rex Orange County)",
+   "image": "https://i.scdn.co/image/ab67616d00004851084cd39fc4059e42cd19d61b",
+   "url": "https://open.spotify.com/track/3ld1FzyNgpZwGn4h9cOXrq",
+   "played_at": "2026-12-23T20:31:22.767Z"
   },
   {
-   "name": "DIE TRYING",
+   "name": "Superstar (feat. Matthew Santos)",
    "artists": [
-    "PARTYNEXTDOOR",
+    "Lupe Fiasco",
+    "Matthew Santos"
+   ],
+   "album": "Lupe Fiasco's The Cool",
+   "image": "https://i.scdn.co/image/ab67616d0000485192ca0c93a0fb7b281e5184d7",
+   "url": "https://open.spotify.com/track/7dltD9eEX7X1zk8JJ9BS0e",
+   "played_at": "2026-12-23T20:28:42.809Z"
+  },
+  {
+   "name": "Rein Me In (with Olivia Dean)",
+   "artists": [
+    "Sam Fender",
+    "Olivia Dean"
+   ],
+   "album": "People Watching (Deluxe Edition)",
+   "image": "https://i.scdn.co/image/ab67616d0000485170722c52a53ef4a56f0c2eb0",
+   "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
+   "played_at": "2026-12-23T20:24:40.360Z"
+  },
+  {
+   "name": "Lemon Pepper Freestyle (feat. Rick Ross)",
+   "artists": [
     "Drake",
-    "Yebba"
+    "Rick Ross"
    ],
-   "album": "$ome $exy $ongs 4 U",
-   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
-   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
-   "played_at": "2026-12-23T12:03:54.337Z"
+   "album": "Scary Hours 2",
+   "image": "https://i.scdn.co/image/ab67616d000048518b20e4631fa15d3953528bbc",
+   "url": "https://open.spotify.com/track/4FRW5Nza1Ym91BGV4nFWXI",
+   "played_at": "2026-12-23T20:20:01.568Z"
   },
   {
-   "name": "TOO SOON (feat. Babyface)",
+   "name": "Sprinter",
    "artists": [
-    "Jack Harlow",
-    "Babyface"
+    "Dave",
+    "Central Cee"
    ],
-   "album": "TOO SOON (feat. Babyface)",
-   "image": "https://i.scdn.co/image/ab67616d00004851ef8ff7f32bc8da67754ab9b0",
-   "url": "https://open.spotify.com/track/55L3FIAs21pUNwCUMQ0wpJ",
-   "played_at": "2026-12-23T12:00:43.435Z"
+   "album": "Sprinter",
+   "image": "https://i.scdn.co/image/ab67616d00004851dd9f1f94f2f9a10310a3d525",
+   "url": "https://open.spotify.com/track/6NYbDTmstd7JSUWl2hVBqR",
+   "played_at": "2026-12-23T20:13:56.165Z"
   },
   {
-   "name": "Quebec",
+   "name": "12 to 12",
    "artists": [
-    "Drake"
+    "sombr"
    ],
-   "album": "HABIBTI (FOMO)",
-   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
-   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
-   "played_at": "2026-12-23T11:58:21.635Z"
+   "album": "I Barely Know Her",
+   "image": "https://i.scdn.co/image/ab67616d000048514229702de91cb3d3a4383302",
+   "url": "https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W",
+   "played_at": "2026-12-23T20:10:14.068Z"
+  },
+  {
+   "name": "Wonderwall - Remastered",
+   "artists": [
+    "Oasis"
+   ],
+   "album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+   "image": "https://i.scdn.co/image/ab67616d000048517a4c8c59851c88f6794c3cbf",
+   "url": "https://open.spotify.com/track/7ygpwy2qP3NbrxVkHvUhXY",
+   "played_at": "2026-12-23T20:06:37.372Z"
   }
  ],
  "top_artists": [
@@ -416,5 +419,5 @@
    ]
   }
  },
- "updated_at": "2026-12-23T17:00:03+00:00"
+ "updated_at": "2026-12-23T21:53:01+00:00"
 }
