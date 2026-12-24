@@ -1,6 +1,78 @@
 {
  "recently_played": [
   {
+   "name": "Moth To A Flame (with The Weeknd)",
+   "artists": [
+    "Swedish House Mafia",
+    "The Weeknd"
+   ],
+   "album": "Paradise Again",
+   "image": "https://i.scdn.co/image/ab67616d00004851bd6f8ac82dc5fe1028c14f7d",
+   "url": "https://open.spotify.com/track/0VO8gYVDSwM1Qdd2GsMoYK",
+   "played_at": "2026-12-24T12:30:56.546Z"
+  },
+  {
+   "name": "hate that i made you love me",
+   "artists": [
+    "Ariana Grande"
+   ],
+   "album": "petal",
+   "image": "https://i.scdn.co/image/ab67616d000048518baf677ee2d8dda6cc9fcbd7",
+   "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
+   "played_at": "2026-12-24T12:28:07.763Z"
+  },
+  {
+   "name": "The Chain - 2004 Remaster",
+   "artists": [
+    "Fleetwood Mac"
+   ],
+   "album": "Rumours (Super Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d00004851e52a59a28efa4773dd2bfe1b",
+   "url": "https://open.spotify.com/track/5e9TFTbltYBg2xThimr0rU",
+   "played_at": "2026-12-24T12:24:52.415Z"
+  },
+  {
+   "name": "Bring Me To Life",
+   "artists": [
+    "Evanescence"
+   ],
+   "album": "Fallen",
+   "image": "https://i.scdn.co/image/ab67616d0000485125f49ab23f0ec6332efef432",
+   "url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
+   "played_at": "2026-12-24T12:20:36.462Z"
+  },
+  {
+   "name": "Boulevard of Broken Dreams",
+   "artists": [
+    "Green Day"
+   ],
+   "album": "American Idiot (20th Anniversary Deluxe Edition)",
+   "image": "https://i.scdn.co/image/ab67616d000048510436e7b2f1dc434862bb8354",
+   "url": "https://open.spotify.com/track/0U87auHx1iZTEFcq9KVdmO",
+   "played_at": "2026-12-24T12:16:57.856Z"
+  },
+  {
+   "name": "What I've Done",
+   "artists": [
+    "Linkin Park"
+   ],
+   "album": "Minutes to Midnight",
+   "image": "https://i.scdn.co/image/ab67616d000048516e996745f2c7b8036abef213",
+   "url": "https://open.spotify.com/track/18lR4BzEs7e3qzc0KVkTpU",
+   "played_at": "2026-12-24T12:12:51.957Z"
+  },
+  {
+   "name": "Escapism.",
+   "artists": [
+    "RAYE",
+    "070 Shake"
+   ],
+   "album": "My 21st Century Blues",
+   "image": "https://i.scdn.co/image/ab67616d0000485194e5237ce925531dbb38e75f",
+   "url": "https://open.spotify.com/track/5mHdCZtVyb4DcJw8799hZp",
+   "played_at": "2026-12-23T22:37:54.528Z"
+  },
+  {
    "name": "Robbers",
    "artists": [
     "The 1975"
@@ -31,83 +103,6 @@
    "image": "https://i.scdn.co/image/ab67616d0000485130420759f1a2cd4923c5c65b",
    "url": "https://open.spotify.com/track/0B7tnohfi83RQquo2JRHrL",
    "played_at": "2026-12-23T20:41:29.800Z"
-  },
-  {
-   "name": "Remember The Name (feat. Eminem & 50 Cent)",
-   "artists": [
-    "Ed Sheeran",
-    "Eminem",
-    "50 Cent"
-   ],
-   "album": "No.6 Collaborations Project",
-   "image": "https://i.scdn.co/image/ab67616d00004851f528fc2d5d8b26e4e3413715",
-   "url": "https://open.spotify.com/track/0AtP8EkGPn6SwxKDaUuXec",
-   "played_at": "2026-12-23T20:38:41.367Z"
-  },
-  {
-   "name": "drivers license",
-   "artists": [
-    "Olivia Rodrigo"
-   ],
-   "album": "SOUR",
-   "image": "https://i.scdn.co/image/ab67616d00004851a91c10fe9472d9bd89802e5a",
-   "url": "https://open.spotify.com/track/5wANPM4fQCJwkGd4rN57mH",
-   "played_at": "2026-12-23T20:35:16.864Z"
-  },
-  {
-   "name": "Love Me Not (feat. Rex Orange County)",
-   "artists": [
-    "Ravyn Lenae",
-    "Rex Orange County"
-   ],
-   "album": "Love Me Not (feat. Rex Orange County)",
-   "image": "https://i.scdn.co/image/ab67616d00004851084cd39fc4059e42cd19d61b",
-   "url": "https://open.spotify.com/track/3ld1FzyNgpZwGn4h9cOXrq",
-   "played_at": "2026-12-23T20:31:22.767Z"
-  },
-  {
-   "name": "Superstar (feat. Matthew Santos)",
-   "artists": [
-    "Lupe Fiasco",
-    "Matthew Santos"
-   ],
-   "album": "Lupe Fiasco's The Cool",
-   "image": "https://i.scdn.co/image/ab67616d0000485192ca0c93a0fb7b281e5184d7",
-   "url": "https://open.spotify.com/track/7dltD9eEX7X1zk8JJ9BS0e",
-   "played_at": "2026-12-23T20:28:42.809Z"
-  },
-  {
-   "name": "Rein Me In (with Olivia Dean)",
-   "artists": [
-    "Sam Fender",
-    "Olivia Dean"
-   ],
-   "album": "People Watching (Deluxe Edition)",
-   "image": "https://i.scdn.co/image/ab67616d0000485170722c52a53ef4a56f0c2eb0",
-   "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
-   "played_at": "2026-12-23T20:24:40.360Z"
-  },
-  {
-   "name": "Lemon Pepper Freestyle (feat. Rick Ross)",
-   "artists": [
-    "Drake",
-    "Rick Ross"
-   ],
-   "album": "Scary Hours 2",
-   "image": "https://i.scdn.co/image/ab67616d000048518b20e4631fa15d3953528bbc",
-   "url": "https://open.spotify.com/track/4FRW5Nza1Ym91BGV4nFWXI",
-   "played_at": "2026-12-23T20:20:01.568Z"
-  },
-  {
-   "name": "Sprinter",
-   "artists": [
-    "Dave",
-    "Central Cee"
-   ],
-   "album": "Sprinter",
-   "image": "https://i.scdn.co/image/ab67616d00004851dd9f1f94f2f9a10310a3d525",
-   "url": "https://open.spotify.com/track/6NYbDTmstd7JSUWl2hVBqR",
-   "played_at": "2026-12-23T20:13:56.165Z"
   }
  ],
  "top_artists": [
@@ -408,18 +403,16 @@
      "url": "https://open.spotify.com/track/4h7qcXBtaOJnmrapxoWxGf"
     },
     {
-     "name": "Victory Anthem",
+     "name": "The Search",
      "artists": [
-      "Khushi TDT",
-      "Lash curry",
-      "Audiocrackerr"
+      "NF"
      ],
-     "album": "Victory Anthem",
-     "image": "https://i.scdn.co/image/ab67616d000048510a58ce522ade54c1bc4b48a4",
-     "url": "https://open.spotify.com/track/1UEbsf5kGEIcSMiWexOkrZ"
+     "album": "The Search",
+     "image": "https://i.scdn.co/image/ab67616d00004851942a0c9ac8f1def7c8805044",
+     "url": "https://open.spotify.com/track/3oLe5ZILASG8vU5dxIMfLY"
     }
    ]
   }
  },
- "updated_at": "2026-12-24T02:14:07+00:00"
+ "updated_at": "2026-12-24T16:43:34+00:00"
 }
