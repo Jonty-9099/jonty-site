@@ -1,6 +1,28 @@
 {
  "recently_played": [
   {
+   "name": "One Of The Girls (with JENNIE, Lily Rose Depp)",
+   "artists": [
+    "The Weeknd",
+    "JENNIE",
+    "Lily-Rose Depp"
+   ],
+   "album": "The Idol Episode 4 (Music from the HBO Original Series)",
+   "image": "https://i.scdn.co/image/ab67616d00004851b0dd6a5cd1dec96c4119c262",
+   "url": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW",
+   "played_at": "2026-12-24T21:46:41.184Z"
+  },
+  {
+   "name": "Poor Thang",
+   "artists": [
+    "J. Cole"
+   ],
+   "album": "The Fall-Off",
+   "image": "https://i.scdn.co/image/ab67616d0000485180788f104c780412212e97e3",
+   "url": "https://open.spotify.com/track/1nhNz1tWU8p5WvFAAgFW2h",
+   "played_at": "2026-12-24T21:42:42.589Z"
+  },
+  {
    "name": "Moth To A Flame (with The Weeknd)",
    "artists": [
     "Swedish House Mafia",
@@ -9,7 +31,7 @@
    "album": "Paradise Again",
    "image": "https://i.scdn.co/image/ab67616d00004851bd6f8ac82dc5fe1028c14f7d",
    "url": "https://open.spotify.com/track/0VO8gYVDSwM1Qdd2GsMoYK",
-   "played_at": "2026-12-24T12:30:56.546Z"
+   "played_at": "2026-12-24T21:07:02.210Z"
   },
   {
    "name": "hate that i made you love me",
@@ -19,90 +41,68 @@
    "album": "petal",
    "image": "https://i.scdn.co/image/ab67616d000048518baf677ee2d8dda6cc9fcbd7",
    "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
-   "played_at": "2026-12-24T12:28:07.763Z"
+   "played_at": "2026-12-24T21:05:11.447Z"
   },
   {
-   "name": "The Chain - 2004 Remaster",
+   "name": "All I Want for Christmas Is You",
    "artists": [
-    "Fleetwood Mac"
+    "Mariah Carey"
    ],
-   "album": "Rumours (Super Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d00004851e52a59a28efa4773dd2bfe1b",
-   "url": "https://open.spotify.com/track/5e9TFTbltYBg2xThimr0rU",
-   "played_at": "2026-12-24T12:24:52.415Z"
+   "album": "Merry Christmas",
+   "image": "https://i.scdn.co/image/ab67616d00004851c0862332847213b151ffab31",
+   "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+   "played_at": "2026-12-24T20:44:20.630Z"
   },
   {
-   "name": "Bring Me To Life",
+   "name": "Last Christmas",
    "artists": [
-    "Evanescence"
+    "Remi Wolf"
    ],
-   "album": "Fallen",
-   "image": "https://i.scdn.co/image/ab67616d0000485125f49ab23f0ec6332efef432",
-   "url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
-   "played_at": "2026-12-24T12:20:36.462Z"
+   "album": "Last Christmas / Winter Wonderland",
+   "image": "https://i.scdn.co/image/ab67616d000048517dfe3f5630ef1fff1c76ec2a",
+   "url": "https://open.spotify.com/track/4uR2dgTCiFQUfL9iIM4YQa",
+   "played_at": "2026-12-24T20:40:18.548Z"
   },
   {
-   "name": "Boulevard of Broken Dreams",
+   "name": "take me home (4 christmas)",
    "artists": [
-    "Green Day"
+    "Olivia Rodrigo"
    ],
-   "album": "American Idiot (20th Anniversary Deluxe Edition)",
-   "image": "https://i.scdn.co/image/ab67616d000048510436e7b2f1dc434862bb8354",
-   "url": "https://open.spotify.com/track/0U87auHx1iZTEFcq9KVdmO",
-   "played_at": "2026-12-24T12:16:57.856Z"
+   "album": "take me home (4 christmas)",
+   "image": "https://i.scdn.co/image/ab67616d00004851046e076b1fba2bac0770f65f",
+   "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
+   "played_at": "2026-12-24T20:36:12.166Z"
   },
   {
-   "name": "What I've Done",
+   "name": "Winter Wonderland - Spotify Singles Holiday",
    "artists": [
-    "Linkin Park"
+    "Laufey"
    ],
-   "album": "Minutes to Midnight",
-   "image": "https://i.scdn.co/image/ab67616d000048516e996745f2c7b8036abef213",
-   "url": "https://open.spotify.com/track/18lR4BzEs7e3qzc0KVkTpU",
-   "played_at": "2026-12-24T12:12:51.957Z"
+   "album": "Spotify Singles Holiday",
+   "image": "https://i.scdn.co/image/ab67616d00004851d16831527ee5c1edd9327b78",
+   "url": "https://open.spotify.com/track/1LmkdWSxjCV7wKTPsCvYWN",
+   "played_at": "2026-12-24T20:33:14.027Z"
   },
   {
-   "name": "Escapism.",
+   "name": "You Make It Feel Like Christmas (with Blake Shelton)",
    "artists": [
-    "RAYE",
-    "070 Shake"
+    "Gwen Stefani",
+    "Blake Shelton"
    ],
-   "album": "My 21st Century Blues",
-   "image": "https://i.scdn.co/image/ab67616d0000485194e5237ce925531dbb38e75f",
-   "url": "https://open.spotify.com/track/5mHdCZtVyb4DcJw8799hZp",
-   "played_at": "2026-12-23T22:37:54.528Z"
+   "album": "You Make It Feel Like Christmas (Deluxe Edition - 2020)",
+   "image": "https://i.scdn.co/image/ab67616d000048517b66011c60568cca5a2da9f5",
+   "url": "https://open.spotify.com/track/3SjaE7SExrVnRZi45KXT3O",
+   "played_at": "2026-12-24T20:31:00.663Z"
   },
   {
-   "name": "Robbers",
+   "name": "Mistletoe",
    "artists": [
-    "The 1975"
+    "Justin Bieber"
    ],
-   "album": "The 1975 (Deluxe Version)",
-   "image": "https://i.scdn.co/image/ab67616d00004851ebcc3ef64dbef8acb47e2960",
-   "url": "https://open.spotify.com/track/06cCziAHtDg6pcsidZHu03",
-   "played_at": "2026-12-23T22:30:57.025Z"
-  },
-  {
-   "name": "Run This Town",
-   "artists": [
-    "JAŸ-Z",
-    "Rihanna",
-    "Kanye West"
-   ],
-   "album": "The Blueprint 3",
-   "image": "https://i.scdn.co/image/ab67616d00004851fec1b815bb3c50a64a90fd10",
-   "url": "https://open.spotify.com/track/7LR85XLWw2yXqKBSI5brbG",
-   "played_at": "2026-12-23T22:27:10.906Z"
-  },
-  {
-   "name": "2 hands",
-   "artists": [
-    "Tate McRae"
-   ],
-   "album": "So Close To What",
-   "image": "https://i.scdn.co/image/ab67616d0000485130420759f1a2cd4923c5c65b",
-   "url": "https://open.spotify.com/track/0B7tnohfi83RQquo2JRHrL",
-   "played_at": "2026-12-23T20:41:29.800Z"
+   "album": "Under The Mistletoe (Deluxe Edition)",
+   "image": "https://i.scdn.co/image/ab67616d00004851af0aff7f601df9ed6d2d531d",
+   "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
+   "played_at": "2026-12-24T20:28:23.412Z"
   }
  ],
  "top_artists": [
@@ -414,5 +414,5 @@
    ]
   }
  },
- "updated_at": "2026-12-24T16:43:34+00:00"
+ "updated_at": "2026-12-24T21:49:15+00:00"
 }
