@@ -1,6 +1,38 @@
 {
  "recently_played": [
   {
+   "name": "Tauba Tauba",
+   "artists": [
+    "Karan Aujla"
+   ],
+   "album": "Bad Newz",
+   "image": "https://i.scdn.co/image/ab67616d00004851b2f5a9e16c9bffab61b53d04",
+   "url": "https://open.spotify.com/track/25Nxyrng0Z3jC5Q0hAibpw",
+   "played_at": "2026-12-25T00:27:42.901Z"
+  },
+  {
+   "name": "Aa Toh Sahi",
+   "artists": [
+    "Meet Bros.",
+    "Neha Kakkar",
+    "Roach Killa"
+   ],
+   "album": "Judwaa 2",
+   "image": "https://i.scdn.co/image/ab67616d00004851c0bf5a04d33a302c2eada1d6",
+   "url": "https://open.spotify.com/track/1f3GOFy8WQ3ab4GP7c26QR",
+   "played_at": "2026-12-25T00:24:26.163Z"
+  },
+  {
+   "name": "Bad Dreams",
+   "artists": [
+    "Teddy Swims"
+   ],
+   "album": "I've Tried Everything But Therapy (Part 2)",
+   "image": "https://i.scdn.co/image/ab67616d000048519164809630ef23eab60abaf0",
+   "url": "https://open.spotify.com/track/3BntzKsnLf2pc0dsvE3Zav",
+   "played_at": "2026-12-24T21:47:12.260Z"
+  },
+  {
    "name": "One Of The Girls (with JENNIE, Lily Rose Depp)",
    "artists": [
     "The Weeknd",
@@ -72,37 +104,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851046e076b1fba2bac0770f65f",
    "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
    "played_at": "2026-12-24T20:36:12.166Z"
-  },
-  {
-   "name": "Winter Wonderland - Spotify Singles Holiday",
-   "artists": [
-    "Laufey"
-   ],
-   "album": "Spotify Singles Holiday",
-   "image": "https://i.scdn.co/image/ab67616d00004851d16831527ee5c1edd9327b78",
-   "url": "https://open.spotify.com/track/1LmkdWSxjCV7wKTPsCvYWN",
-   "played_at": "2026-12-24T20:33:14.027Z"
-  },
-  {
-   "name": "You Make It Feel Like Christmas (with Blake Shelton)",
-   "artists": [
-    "Gwen Stefani",
-    "Blake Shelton"
-   ],
-   "album": "You Make It Feel Like Christmas (Deluxe Edition - 2020)",
-   "image": "https://i.scdn.co/image/ab67616d000048517b66011c60568cca5a2da9f5",
-   "url": "https://open.spotify.com/track/3SjaE7SExrVnRZi45KXT3O",
-   "played_at": "2026-12-24T20:31:00.663Z"
-  },
-  {
-   "name": "Mistletoe",
-   "artists": [
-    "Justin Bieber"
-   ],
-   "album": "Under The Mistletoe (Deluxe Edition)",
-   "image": "https://i.scdn.co/image/ab67616d00004851af0aff7f601df9ed6d2d531d",
-   "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
-   "played_at": "2026-12-24T20:28:23.412Z"
   }
  ],
  "top_artists": [
@@ -414,5 +415,5 @@
    ]
   }
  },
- "updated_at": "2026-12-24T21:49:15+00:00"
+ "updated_at": "2026-12-25T02:09:26+00:00"
 }
