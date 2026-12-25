@@ -1,6 +1,101 @@
 {
  "recently_played": [
   {
+   "name": "The Largest",
+   "artists": [
+    "BigXthaPlug"
+   ],
+   "album": "TAKE CARE",
+   "image": "https://i.scdn.co/image/ab67616d00004851070cb0c8bdcafaff35355ae5",
+   "url": "https://open.spotify.com/track/3neOwym9kfYsM1QWaR77C1",
+   "played_at": "2026-12-25T16:42:56.075Z"
+  },
+  {
+   "name": "Going Bad (feat. Drake)",
+   "artists": [
+    "Meek Mill",
+    "Drake"
+   ],
+   "album": "Championships",
+   "image": "https://i.scdn.co/image/ab67616d00004851cd63c5962050729d260077d6",
+   "url": "https://open.spotify.com/track/2IRZnDFmlqMuOrYOLnZZyc",
+   "played_at": "2026-12-25T16:40:43.451Z"
+  },
+  {
+   "name": "WELCOME (feat. Eminem)",
+   "artists": [
+    "IDK",
+    "Eminem",
+    "J Dilla"
+   ],
+   "album": "WELCOME (feat. Eminem)",
+   "image": "https://i.scdn.co/image/ab67616d00004851281138c415d56cd82514bbb6",
+   "url": "https://open.spotify.com/track/5xYS6MQKWWdMYg63hrwIiM",
+   "played_at": "2026-12-25T16:37:30.873Z"
+  },
+  {
+   "name": "Go Flex",
+   "artists": [
+    "Post Malone"
+   ],
+   "album": "Stoney (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d0000485155404f712deb84d0650a4b41",
+   "url": "https://open.spotify.com/track/5yuShbu70mtHXY0yLzCQLQ",
+   "played_at": "2026-12-25T16:34:47.975Z"
+  },
+  {
+   "name": "Unforgettable",
+   "artists": [
+    "French Montana",
+    "Swae Lee"
+   ],
+   "album": "Jungle Rules",
+   "image": "https://i.scdn.co/image/ab67616d000048518a31195a371b2233456f6c07",
+   "url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
+   "played_at": "2026-12-25T16:31:47.873Z"
+  },
+  {
+   "name": "God's Plan",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Scorpion",
+   "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
+   "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn",
+   "played_at": "2026-12-25T16:27:53.396Z"
+  },
+  {
+   "name": "So Good (feat. Kendrick Lamar)",
+   "artists": [
+    "Jhené Aiko",
+    "Kendrick Lamar"
+   ],
+   "album": "Westside Whimsy",
+   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+   "played_at": "2026-12-25T16:24:13.372Z"
+  },
+  {
+   "name": "Quebec",
+   "artists": [
+    "Drake"
+   ],
+   "album": "HABIBTI (FOMO)",
+   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
+   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
+   "played_at": "2026-12-25T16:20:33.974Z"
+  },
+  {
+   "name": "Kabhi Kabhi Aditi",
+   "artists": [
+    "Rashid Ali"
+   ],
+   "album": "Jaane Tu... Ya Jaane Na",
+   "image": "https://i.scdn.co/image/ab67616d00004851abf91851997179d195afab5f",
+   "url": "https://open.spotify.com/track/3APdIdF8H0jsxSuGOqXedS",
+   "played_at": "2026-12-25T00:29:15.608Z"
+  },
+  {
    "name": "Tauba Tauba",
    "artists": [
     "Karan Aujla"
@@ -9,101 +104,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851b2f5a9e16c9bffab61b53d04",
    "url": "https://open.spotify.com/track/25Nxyrng0Z3jC5Q0hAibpw",
    "played_at": "2026-12-25T00:27:42.901Z"
-  },
-  {
-   "name": "Aa Toh Sahi",
-   "artists": [
-    "Meet Bros.",
-    "Neha Kakkar",
-    "Roach Killa"
-   ],
-   "album": "Judwaa 2",
-   "image": "https://i.scdn.co/image/ab67616d00004851c0bf5a04d33a302c2eada1d6",
-   "url": "https://open.spotify.com/track/1f3GOFy8WQ3ab4GP7c26QR",
-   "played_at": "2026-12-25T00:24:26.163Z"
-  },
-  {
-   "name": "Bad Dreams",
-   "artists": [
-    "Teddy Swims"
-   ],
-   "album": "I've Tried Everything But Therapy (Part 2)",
-   "image": "https://i.scdn.co/image/ab67616d000048519164809630ef23eab60abaf0",
-   "url": "https://open.spotify.com/track/3BntzKsnLf2pc0dsvE3Zav",
-   "played_at": "2026-12-24T21:47:12.260Z"
-  },
-  {
-   "name": "One Of The Girls (with JENNIE, Lily Rose Depp)",
-   "artists": [
-    "The Weeknd",
-    "JENNIE",
-    "Lily-Rose Depp"
-   ],
-   "album": "The Idol Episode 4 (Music from the HBO Original Series)",
-   "image": "https://i.scdn.co/image/ab67616d00004851b0dd6a5cd1dec96c4119c262",
-   "url": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW",
-   "played_at": "2026-12-24T21:46:41.184Z"
-  },
-  {
-   "name": "Poor Thang",
-   "artists": [
-    "J. Cole"
-   ],
-   "album": "The Fall-Off",
-   "image": "https://i.scdn.co/image/ab67616d0000485180788f104c780412212e97e3",
-   "url": "https://open.spotify.com/track/1nhNz1tWU8p5WvFAAgFW2h",
-   "played_at": "2026-12-24T21:42:42.589Z"
-  },
-  {
-   "name": "Moth To A Flame (with The Weeknd)",
-   "artists": [
-    "Swedish House Mafia",
-    "The Weeknd"
-   ],
-   "album": "Paradise Again",
-   "image": "https://i.scdn.co/image/ab67616d00004851bd6f8ac82dc5fe1028c14f7d",
-   "url": "https://open.spotify.com/track/0VO8gYVDSwM1Qdd2GsMoYK",
-   "played_at": "2026-12-24T21:07:02.210Z"
-  },
-  {
-   "name": "hate that i made you love me",
-   "artists": [
-    "Ariana Grande"
-   ],
-   "album": "petal",
-   "image": "https://i.scdn.co/image/ab67616d000048518baf677ee2d8dda6cc9fcbd7",
-   "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
-   "played_at": "2026-12-24T21:05:11.447Z"
-  },
-  {
-   "name": "All I Want for Christmas Is You",
-   "artists": [
-    "Mariah Carey"
-   ],
-   "album": "Merry Christmas",
-   "image": "https://i.scdn.co/image/ab67616d00004851c0862332847213b151ffab31",
-   "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-   "played_at": "2026-12-24T20:44:20.630Z"
-  },
-  {
-   "name": "Last Christmas",
-   "artists": [
-    "Remi Wolf"
-   ],
-   "album": "Last Christmas / Winter Wonderland",
-   "image": "https://i.scdn.co/image/ab67616d000048517dfe3f5630ef1fff1c76ec2a",
-   "url": "https://open.spotify.com/track/4uR2dgTCiFQUfL9iIM4YQa",
-   "played_at": "2026-12-24T20:40:18.548Z"
-  },
-  {
-   "name": "take me home (4 christmas)",
-   "artists": [
-    "Olivia Rodrigo"
-   ],
-   "album": "take me home (4 christmas)",
-   "image": "https://i.scdn.co/image/ab67616d00004851046e076b1fba2bac0770f65f",
-   "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
-   "played_at": "2026-12-24T20:36:12.166Z"
   }
  ],
  "top_artists": [
@@ -181,7 +181,15 @@
    "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"
   }
  ],
- "now_playing": null,
+ "now_playing": {
+  "name": "3:15 (Breathe)",
+  "artists": [
+   "Russ"
+  ],
+  "album": "3:15 (Breathe)",
+  "image": "https://i.scdn.co/image/ab67616d0000485147912996054fec2a1ef78035",
+  "url": "https://open.spotify.com/track/0dGqP4VickYjtIaB5VOt4H"
+ },
  "time_ranges": {
   "short_term": {
    "top_artists": [
@@ -415,5 +423,5 @@
    ]
   }
  },
- "updated_at": "2026-12-25T02:09:26+00:00"
+ "updated_at": "2026-12-25T16:44:18+00:00"
 }
