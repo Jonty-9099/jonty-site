@@ -1,6 +1,36 @@
 {
  "recently_played": [
   {
+   "name": "MIDDLE CHILD",
+   "artists": [
+    "J. Cole"
+   ],
+   "album": "MIDDLE CHILD",
+   "image": "https://i.scdn.co/image/ab67616d000048517f37a4001ae7d8be430bd91b",
+   "url": "https://open.spotify.com/track/2JvzF1RMd7lE3KmFlsyZD8",
+   "played_at": "2026-12-25T18:49:07.154Z"
+  },
+  {
+   "name": "The Box",
+   "artists": [
+    "Roddy Ricch"
+   ],
+   "album": "Please Excuse Me for Being Antisocial",
+   "image": "https://i.scdn.co/image/ab67616d00004851820b43679aab8d3b47001f9c",
+   "url": "https://open.spotify.com/track/0nbXyq5TXYPCO7pr3N8S4I",
+   "played_at": "2026-12-25T18:45:33.100Z"
+  },
+  {
+   "name": "3:15 (Breathe)",
+   "artists": [
+    "Russ"
+   ],
+   "album": "3:15 (Breathe)",
+   "image": "https://i.scdn.co/image/ab67616d0000485147912996054fec2a1ef78035",
+   "url": "https://open.spotify.com/track/0dGqP4VickYjtIaB5VOt4H",
+   "played_at": "2026-12-25T16:46:00.598Z"
+  },
+  {
    "name": "The Largest",
    "artists": [
     "BigXthaPlug"
@@ -74,36 +104,6 @@
    "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
    "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
    "played_at": "2026-12-25T16:24:13.372Z"
-  },
-  {
-   "name": "Quebec",
-   "artists": [
-    "Drake"
-   ],
-   "album": "HABIBTI (FOMO)",
-   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
-   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
-   "played_at": "2026-12-25T16:20:33.974Z"
-  },
-  {
-   "name": "Kabhi Kabhi Aditi",
-   "artists": [
-    "Rashid Ali"
-   ],
-   "album": "Jaane Tu... Ya Jaane Na",
-   "image": "https://i.scdn.co/image/ab67616d00004851abf91851997179d195afab5f",
-   "url": "https://open.spotify.com/track/3APdIdF8H0jsxSuGOqXedS",
-   "played_at": "2026-12-25T00:29:15.608Z"
-  },
-  {
-   "name": "Tauba Tauba",
-   "artists": [
-    "Karan Aujla"
-   ],
-   "album": "Bad Newz",
-   "image": "https://i.scdn.co/image/ab67616d00004851b2f5a9e16c9bffab61b53d04",
-   "url": "https://open.spotify.com/track/25Nxyrng0Z3jC5Q0hAibpw",
-   "played_at": "2026-12-25T00:27:42.901Z"
   }
  ],
  "top_artists": [
@@ -113,14 +113,14 @@
    "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
   },
   {
-   "name": "Jelly Roll",
-   "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
-   "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
-  },
-  {
    "name": "Post Malone",
    "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
    "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+  },
+  {
+   "name": "Jelly Roll",
+   "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
+   "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
   },
   {
    "name": "Tame Impala",
@@ -128,9 +128,9 @@
    "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
   },
   {
-   "name": "Olivia Rodrigo",
-   "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
-   "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+   "name": "Russ",
+   "image": "https://i.scdn.co/image/ab6761610000f178d155a3a187977765ffd9e07a",
+   "url": "https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS"
   }
  ],
  "top_tracks": [
@@ -143,6 +143,25 @@
    "album": "You'll Be Alright, Kid",
    "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
    "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
+  },
+  {
+   "name": "God's Plan",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Scorpion",
+   "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
+   "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"
+  },
+  {
+   "name": "Going Bad (feat. Drake)",
+   "artists": [
+    "Meek Mill",
+    "Drake"
+   ],
+   "album": "Championships",
+   "image": "https://i.scdn.co/image/ab67616d00004851cd63c5962050729d260077d6",
+   "url": "https://open.spotify.com/track/2IRZnDFmlqMuOrYOLnZZyc"
   },
   {
    "name": "Need A Favor",
@@ -161,35 +180,9 @@
    "album": "GUTS",
    "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
    "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS"
-  },
-  {
-   "name": "Last Night",
-   "artists": [
-    "Morgan Wallen"
-   ],
-   "album": "One Thing At A Time",
-   "image": "https://i.scdn.co/image/ab67616d00004851c37a94d92b0a874ba2419ed7",
-   "url": "https://open.spotify.com/track/583dMdiUquLMenarTp7PQm"
-  },
-  {
-   "name": "God's Plan",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Scorpion",
-   "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
-   "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"
   }
  ],
- "now_playing": {
-  "name": "3:15 (Breathe)",
-  "artists": [
-   "Russ"
-  ],
-  "album": "3:15 (Breathe)",
-  "image": "https://i.scdn.co/image/ab67616d0000485147912996054fec2a1ef78035",
-  "url": "https://open.spotify.com/track/0dGqP4VickYjtIaB5VOt4H"
- },
+ "now_playing": null,
  "time_ranges": {
   "short_term": {
    "top_artists": [
@@ -199,14 +192,14 @@
      "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
-     "name": "Jelly Roll",
-     "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
-     "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
-    },
-    {
      "name": "Post Malone",
      "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
      "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+    },
+    {
+     "name": "Jelly Roll",
+     "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
+     "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
     },
     {
      "name": "Tame Impala",
@@ -214,9 +207,9 @@
      "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
     },
     {
-     "name": "Olivia Rodrigo",
-     "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
-     "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+     "name": "Russ",
+     "image": "https://i.scdn.co/image/ab6761610000f178d155a3a187977765ffd9e07a",
+     "url": "https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS"
     }
    ],
    "top_tracks": [
@@ -229,6 +222,25 @@
      "album": "You'll Be Alright, Kid",
      "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
      "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
+    },
+    {
+     "name": "God's Plan",
+     "artists": [
+      "Drake"
+     ],
+     "album": "Scorpion",
+     "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
+     "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"
+    },
+    {
+     "name": "Going Bad (feat. Drake)",
+     "artists": [
+      "Meek Mill",
+      "Drake"
+     ],
+     "album": "Championships",
+     "image": "https://i.scdn.co/image/ab67616d00004851cd63c5962050729d260077d6",
+     "url": "https://open.spotify.com/track/2IRZnDFmlqMuOrYOLnZZyc"
     },
     {
      "name": "Need A Favor",
@@ -247,24 +259,6 @@
      "album": "GUTS",
      "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
      "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS"
-    },
-    {
-     "name": "Last Night",
-     "artists": [
-      "Morgan Wallen"
-     ],
-     "album": "One Thing At A Time",
-     "image": "https://i.scdn.co/image/ab67616d00004851c37a94d92b0a874ba2419ed7",
-     "url": "https://open.spotify.com/track/583dMdiUquLMenarTp7PQm"
-    },
-    {
-     "name": "God's Plan",
-     "artists": [
-      "Drake"
-     ],
-     "album": "Scorpion",
-     "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
-     "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"
     }
    ]
   },
@@ -423,5 +417,5 @@
    ]
   }
  },
- "updated_at": "2026-12-25T16:44:18+00:00"
+ "updated_at": "2026-12-25T21:48:39+00:00"
 }
