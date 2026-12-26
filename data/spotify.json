@@ -1,6 +1,27 @@
 {
  "recently_played": [
   {
+   "name": "Snooze",
+   "artists": [
+    "SZA"
+   ],
+   "album": "SOS",
+   "image": "https://i.scdn.co/image/ab67616d00004851bc18bdade69ec5ef0bb25b17",
+   "url": "https://open.spotify.com/track/4iZ4pt7kvcaH6Yo8UoZ4s2",
+   "played_at": "2026-12-25T22:15:51.330Z"
+  },
+  {
+   "name": "So Good (feat. Kendrick Lamar)",
+   "artists": [
+    "Jhené Aiko",
+    "Kendrick Lamar"
+   ],
+   "album": "Westside Whimsy",
+   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+   "played_at": "2026-12-25T22:11:47.464Z"
+  },
+  {
    "name": "MIDDLE CHILD",
    "artists": [
     "J. Cole"
@@ -83,27 +104,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048518a31195a371b2233456f6c07",
    "url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
    "played_at": "2026-12-25T16:31:47.873Z"
-  },
-  {
-   "name": "God's Plan",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Scorpion",
-   "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
-   "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn",
-   "played_at": "2026-12-25T16:27:53.396Z"
-  },
-  {
-   "name": "So Good (feat. Kendrick Lamar)",
-   "artists": [
-    "Jhené Aiko",
-    "Kendrick Lamar"
-   ],
-   "album": "Westside Whimsy",
-   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
-   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
-   "played_at": "2026-12-25T16:24:13.372Z"
   }
  ],
  "top_artists": [
@@ -164,6 +164,16 @@
    "url": "https://open.spotify.com/track/2IRZnDFmlqMuOrYOLnZZyc"
   },
   {
+   "name": "So Good (feat. Kendrick Lamar)",
+   "artists": [
+    "Jhené Aiko",
+    "Kendrick Lamar"
+   ],
+   "album": "Westside Whimsy",
+   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT"
+  },
+  {
    "name": "Need A Favor",
    "artists": [
     "Jelly Roll"
@@ -171,15 +181,6 @@
    "album": "Whitsitt Chapel",
    "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
    "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
-  },
-  {
-   "name": "vampire",
-   "artists": [
-    "Olivia Rodrigo"
-   ],
-   "album": "GUTS",
-   "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
-   "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS"
   }
  ],
  "now_playing": null,
@@ -243,6 +244,16 @@
      "url": "https://open.spotify.com/track/2IRZnDFmlqMuOrYOLnZZyc"
     },
     {
+     "name": "So Good (feat. Kendrick Lamar)",
+     "artists": [
+      "Jhené Aiko",
+      "Kendrick Lamar"
+     ],
+     "album": "Westside Whimsy",
+     "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+     "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT"
+    },
+    {
      "name": "Need A Favor",
      "artists": [
       "Jelly Roll"
@@ -250,15 +261,6 @@
      "album": "Whitsitt Chapel",
      "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
      "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
-    },
-    {
-     "name": "vampire",
-     "artists": [
-      "Olivia Rodrigo"
-     ],
-     "album": "GUTS",
-     "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
-     "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS"
     }
    ]
   },
@@ -417,5 +419,5 @@
    ]
   }
  },
- "updated_at": "2026-12-25T21:48:39+00:00"
+ "updated_at": "2026-12-26T02:01:26+00:00"
 }
