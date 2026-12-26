@@ -1,6 +1,50 @@
 {
  "recently_played": [
   {
+   "name": "Somebody Save Me",
+   "artists": [
+    "Eminem",
+    "Jelly Roll"
+   ],
+   "album": "The Death of Slim Shady (Coup De Grâce)",
+   "image": "https://i.scdn.co/image/ab67616d000048511633c43b5695735f7de36487",
+   "url": "https://open.spotify.com/track/4HMUrFl8y6rQCzEbaGEkcj",
+   "played_at": "2026-12-26T20:56:18.913Z"
+  },
+  {
+   "name": "One Right Now (with The Weeknd)",
+   "artists": [
+    "Post Malone",
+    "The Weeknd"
+   ],
+   "album": "Twelve Carat Toothache",
+   "image": "https://i.scdn.co/image/ab67616d0000485134362676667a4322838ccc97",
+   "url": "https://open.spotify.com/track/1nltpRhEiXikwDlVn4UADk",
+   "played_at": "2026-12-26T20:27:21.416Z"
+  },
+  {
+   "name": "Me, Myself & I",
+   "artists": [
+    "G-Eazy",
+    "Bebe Rexha"
+   ],
+   "album": "When It's Dark Out",
+   "image": "https://i.scdn.co/image/ab67616d00004851bf34660a2cc3f4d83966b1e7",
+   "url": "https://open.spotify.com/track/40YcuQysJ0KlGQTeGUosTC",
+   "played_at": "2026-12-26T20:21:41.990Z"
+  },
+  {
+   "name": "Me, Myself & I",
+   "artists": [
+    "G-Eazy",
+    "Bebe Rexha"
+   ],
+   "album": "When It's Dark Out",
+   "image": "https://i.scdn.co/image/ab67616d00004851bf34660a2cc3f4d83966b1e7",
+   "url": "https://open.spotify.com/track/40YcuQysJ0KlGQTeGUosTC",
+   "played_at": "2026-12-26T14:46:45.674Z"
+  },
+  {
    "name": "Adore You",
    "artists": [
     "Harry Styles"
@@ -63,49 +107,6 @@
    "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
    "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
    "played_at": "2026-12-26T13:46:35.964Z"
-  },
-  {
-   "name": "drop dead",
-   "artists": [
-    "Olivia Rodrigo"
-   ],
-   "album": "drop dead",
-   "image": "https://i.scdn.co/image/ab67616d00004851c25b53f0a34aa1bb4f77cb3e",
-   "url": "https://open.spotify.com/track/6gkbtMtioHgtyGjrMel6ei",
-   "played_at": "2026-12-26T13:30:59.886Z"
-  },
-  {
-   "name": "One Dance",
-   "artists": [
-    "Drake",
-    "Wizkid",
-    "Kyla"
-   ],
-   "album": "Views",
-   "image": "https://i.scdn.co/image/ab67616d000048519416ed64daf84936d89e671c",
-   "url": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
-   "played_at": "2026-12-26T13:27:35.291Z"
-  },
-  {
-   "name": "Pray For Me",
-   "artists": [
-    "The Weeknd",
-    "Kendrick Lamar"
-   ],
-   "album": "The Highlights",
-   "image": "https://i.scdn.co/image/ab67616d0000485112a76d1b13ef07188f7dfbc9",
-   "url": "https://open.spotify.com/track/6huNf4dutXRjJyGn7f5BPS",
-   "played_at": "2026-12-25T22:26:20.470Z"
-  },
-  {
-   "name": "Snooze",
-   "artists": [
-    "SZA"
-   ],
-   "album": "SOS",
-   "image": "https://i.scdn.co/image/ab67616d00004851bc18bdade69ec5ef0bb25b17",
-   "url": "https://open.spotify.com/track/4iZ4pt7kvcaH6Yo8UoZ4s2",
-   "played_at": "2026-12-25T22:15:51.330Z"
   }
  ],
  "top_artists": [
@@ -421,5 +422,5 @@
    ]
   }
  },
- "updated_at": "2026-12-26T15:30:45+00:00"
+ "updated_at": "2026-12-26T23:23:00+00:00"
 }
