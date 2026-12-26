@@ -1,6 +1,103 @@
 {
  "recently_played": [
   {
+   "name": "Adore You",
+   "artists": [
+    "Harry Styles"
+   ],
+   "album": "Fine Line",
+   "image": "https://i.scdn.co/image/ab67616d0000485125180571abce9472f61bd722",
+   "url": "https://open.spotify.com/track/3jjujdWJ72nww5eGnfs2E7",
+   "played_at": "2026-12-26T14:42:13.768Z"
+  },
+  {
+   "name": "Secondhand (feat. Rema)",
+   "artists": [
+    "Don Toliver",
+    "Rema"
+   ],
+   "album": "OCTANE",
+   "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
+   "url": "https://open.spotify.com/track/4Z5KKoBGxpJo8YbDcGQXd5",
+   "played_at": "2026-12-26T14:13:03.803Z"
+  },
+  {
+   "name": "River (feat. Ed Sheeran)",
+   "artists": [
+    "Eminem",
+    "Ed Sheeran"
+   ],
+   "album": "Revival",
+   "image": "https://i.scdn.co/image/ab67616d00004851dee6b58d35215322626b5701",
+   "url": "https://open.spotify.com/track/1cS0TgbR263ey9jn0MwD2s",
+   "played_at": "2026-12-26T13:57:10.836Z"
+  },
+  {
+   "name": "Love Me Not",
+   "artists": [
+    "Ravyn Lenae"
+   ],
+   "album": "Bird's Eye",
+   "image": "https://i.scdn.co/image/ab67616d000048510e62daaea2c7b94053e1c142",
+   "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
+   "played_at": "2026-12-26T13:52:51.365Z"
+  },
+  {
+   "name": "BABY I'M BACK",
+   "artists": [
+    "The Kid LAROI"
+   ],
+   "album": "THE FIRST TIME (DELUXE VERSION)",
+   "image": "https://i.scdn.co/image/ab67616d000048519454d875c64ae0376b4b59bb",
+   "url": "https://open.spotify.com/track/1KZfsdxhCqX3SJnRjRPJiD",
+   "played_at": "2026-12-26T13:49:26.111Z"
+  },
+  {
+   "name": "DIE TRYING",
+   "artists": [
+    "PARTYNEXTDOOR",
+    "Drake",
+    "Yebba"
+   ],
+   "album": "$ome $exy $ongs 4 U",
+   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
+   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
+   "played_at": "2026-12-26T13:46:35.964Z"
+  },
+  {
+   "name": "drop dead",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "album": "drop dead",
+   "image": "https://i.scdn.co/image/ab67616d00004851c25b53f0a34aa1bb4f77cb3e",
+   "url": "https://open.spotify.com/track/6gkbtMtioHgtyGjrMel6ei",
+   "played_at": "2026-12-26T13:30:59.886Z"
+  },
+  {
+   "name": "One Dance",
+   "artists": [
+    "Drake",
+    "Wizkid",
+    "Kyla"
+   ],
+   "album": "Views",
+   "image": "https://i.scdn.co/image/ab67616d000048519416ed64daf84936d89e671c",
+   "url": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
+   "played_at": "2026-12-26T13:27:35.291Z"
+  },
+  {
+   "name": "Pray For Me",
+   "artists": [
+    "The Weeknd",
+    "Kendrick Lamar"
+   ],
+   "album": "The Highlights",
+   "image": "https://i.scdn.co/image/ab67616d0000485112a76d1b13ef07188f7dfbc9",
+   "url": "https://open.spotify.com/track/6huNf4dutXRjJyGn7f5BPS",
+   "played_at": "2026-12-25T22:26:20.470Z"
+  },
+  {
    "name": "Snooze",
    "artists": [
     "SZA"
@@ -9,101 +106,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851bc18bdade69ec5ef0bb25b17",
    "url": "https://open.spotify.com/track/4iZ4pt7kvcaH6Yo8UoZ4s2",
    "played_at": "2026-12-25T22:15:51.330Z"
-  },
-  {
-   "name": "So Good (feat. Kendrick Lamar)",
-   "artists": [
-    "Jhené Aiko",
-    "Kendrick Lamar"
-   ],
-   "album": "Westside Whimsy",
-   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
-   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
-   "played_at": "2026-12-25T22:11:47.464Z"
-  },
-  {
-   "name": "MIDDLE CHILD",
-   "artists": [
-    "J. Cole"
-   ],
-   "album": "MIDDLE CHILD",
-   "image": "https://i.scdn.co/image/ab67616d000048517f37a4001ae7d8be430bd91b",
-   "url": "https://open.spotify.com/track/2JvzF1RMd7lE3KmFlsyZD8",
-   "played_at": "2026-12-25T18:49:07.154Z"
-  },
-  {
-   "name": "The Box",
-   "artists": [
-    "Roddy Ricch"
-   ],
-   "album": "Please Excuse Me for Being Antisocial",
-   "image": "https://i.scdn.co/image/ab67616d00004851820b43679aab8d3b47001f9c",
-   "url": "https://open.spotify.com/track/0nbXyq5TXYPCO7pr3N8S4I",
-   "played_at": "2026-12-25T18:45:33.100Z"
-  },
-  {
-   "name": "3:15 (Breathe)",
-   "artists": [
-    "Russ"
-   ],
-   "album": "3:15 (Breathe)",
-   "image": "https://i.scdn.co/image/ab67616d0000485147912996054fec2a1ef78035",
-   "url": "https://open.spotify.com/track/0dGqP4VickYjtIaB5VOt4H",
-   "played_at": "2026-12-25T16:46:00.598Z"
-  },
-  {
-   "name": "The Largest",
-   "artists": [
-    "BigXthaPlug"
-   ],
-   "album": "TAKE CARE",
-   "image": "https://i.scdn.co/image/ab67616d00004851070cb0c8bdcafaff35355ae5",
-   "url": "https://open.spotify.com/track/3neOwym9kfYsM1QWaR77C1",
-   "played_at": "2026-12-25T16:42:56.075Z"
-  },
-  {
-   "name": "Going Bad (feat. Drake)",
-   "artists": [
-    "Meek Mill",
-    "Drake"
-   ],
-   "album": "Championships",
-   "image": "https://i.scdn.co/image/ab67616d00004851cd63c5962050729d260077d6",
-   "url": "https://open.spotify.com/track/2IRZnDFmlqMuOrYOLnZZyc",
-   "played_at": "2026-12-25T16:40:43.451Z"
-  },
-  {
-   "name": "WELCOME (feat. Eminem)",
-   "artists": [
-    "IDK",
-    "Eminem",
-    "J Dilla"
-   ],
-   "album": "WELCOME (feat. Eminem)",
-   "image": "https://i.scdn.co/image/ab67616d00004851281138c415d56cd82514bbb6",
-   "url": "https://open.spotify.com/track/5xYS6MQKWWdMYg63hrwIiM",
-   "played_at": "2026-12-25T16:37:30.873Z"
-  },
-  {
-   "name": "Go Flex",
-   "artists": [
-    "Post Malone"
-   ],
-   "album": "Stoney (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d0000485155404f712deb84d0650a4b41",
-   "url": "https://open.spotify.com/track/5yuShbu70mtHXY0yLzCQLQ",
-   "played_at": "2026-12-25T16:34:47.975Z"
-  },
-  {
-   "name": "Unforgettable",
-   "artists": [
-    "French Montana",
-    "Swae Lee"
-   ],
-   "album": "Jungle Rules",
-   "image": "https://i.scdn.co/image/ab67616d000048518a31195a371b2233456f6c07",
-   "url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
-   "played_at": "2026-12-25T16:31:47.873Z"
   }
  ],
  "top_artists": [
@@ -419,5 +421,5 @@
    ]
   }
  },
- "updated_at": "2026-12-26T02:01:26+00:00"
+ "updated_at": "2026-12-26T15:30:45+00:00"
 }
