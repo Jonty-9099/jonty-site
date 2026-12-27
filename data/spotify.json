@@ -1,112 +1,107 @@
 {
  "recently_played": [
   {
-   "name": "Somebody Save Me",
+   "name": "Cheek To Cheek",
    "artists": [
-    "Eminem",
-    "Jelly Roll"
+    "Ella Fitzgerald",
+    "Louis Armstrong"
    ],
-   "album": "The Death of Slim Shady (Coup De Grâce)",
-   "image": "https://i.scdn.co/image/ab67616d000048511633c43b5695735f7de36487",
-   "url": "https://open.spotify.com/track/4HMUrFl8y6rQCzEbaGEkcj",
-   "played_at": "2026-12-26T20:56:18.913Z"
+   "album": "The Complete Ella And Louis On Verve",
+   "image": "https://i.scdn.co/image/ab67616d00004851a0b669c5273f36ffefcf1ebc",
+   "url": "https://open.spotify.com/track/33jt3kYWjQzqn3xyYQ5ZEh",
+   "played_at": "2026-12-27T16:07:35.726Z"
   },
   {
-   "name": "One Right Now (with The Weeknd)",
+   "name": "In A Sentimental Mood",
    "artists": [
-    "Post Malone",
-    "The Weeknd"
+    "Duke Ellington",
+    "John Coltrane"
    ],
-   "album": "Twelve Carat Toothache",
-   "image": "https://i.scdn.co/image/ab67616d0000485134362676667a4322838ccc97",
-   "url": "https://open.spotify.com/track/1nltpRhEiXikwDlVn4UADk",
-   "played_at": "2026-12-26T20:27:21.416Z"
+   "album": "Duke Ellington & John Coltrane",
+   "image": "https://i.scdn.co/image/ab67616d000048512def9ef3f6a82c8d6fd8c143",
+   "url": "https://open.spotify.com/track/0E8q2Fx2XuzXCO2NSAppkR",
+   "played_at": "2026-12-27T16:06:02.411Z"
   },
   {
-   "name": "Me, Myself & I",
+   "name": "Unforgettable",
    "artists": [
-    "G-Eazy",
-    "Bebe Rexha"
+    "Nat King Cole"
    ],
-   "album": "When It's Dark Out",
-   "image": "https://i.scdn.co/image/ab67616d00004851bf34660a2cc3f4d83966b1e7",
-   "url": "https://open.spotify.com/track/40YcuQysJ0KlGQTeGUosTC",
-   "played_at": "2026-12-26T20:21:41.990Z"
+   "album": "Unforgettable",
+   "image": "https://i.scdn.co/image/ab67616d00004851fdd261528e3590ac36bb85f0",
+   "url": "https://open.spotify.com/track/648TTtYB0bH0P8Hfy0FmkL",
+   "played_at": "2026-12-27T16:01:47.190Z"
   },
   {
-   "name": "Me, Myself & I",
+   "name": "I Fall In Love Too Easily",
    "artists": [
-    "G-Eazy",
-    "Bebe Rexha"
+    "Chet Baker"
    ],
-   "album": "When It's Dark Out",
-   "image": "https://i.scdn.co/image/ab67616d00004851bf34660a2cc3f4d83966b1e7",
-   "url": "https://open.spotify.com/track/40YcuQysJ0KlGQTeGUosTC",
-   "played_at": "2026-12-26T14:46:45.674Z"
+   "album": "Chet Baker Sings",
+   "image": "https://i.scdn.co/image/ab67616d00004851f12f8e33e377ba119ecbd26b",
+   "url": "https://open.spotify.com/track/0F845nujLVqCb0XMZCh5Pc",
+   "played_at": "2026-12-27T15:58:35.426Z"
   },
   {
-   "name": "Adore You",
+   "name": "I'll Be Seeing You",
    "artists": [
-    "Harry Styles"
+    "Billie Holiday"
    ],
-   "album": "Fine Line",
-   "image": "https://i.scdn.co/image/ab67616d0000485125180571abce9472f61bd722",
-   "url": "https://open.spotify.com/track/3jjujdWJ72nww5eGnfs2E7",
-   "played_at": "2026-12-26T14:42:13.768Z"
+   "album": "Billie Holiday",
+   "image": "https://i.scdn.co/image/ab67616d00004851f8743d2c7812763f7f66e83b",
+   "url": "https://open.spotify.com/track/4smkJW6uzoHxGReZqqwHS5",
+   "played_at": "2026-12-27T15:55:13.763Z"
   },
   {
-   "name": "Secondhand (feat. Rema)",
+   "name": "La vie en rose",
    "artists": [
-    "Don Toliver",
-    "Rema"
+    "Louis Armstrong"
    ],
-   "album": "OCTANE",
-   "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
-   "url": "https://open.spotify.com/track/4Z5KKoBGxpJo8YbDcGQXd5",
-   "played_at": "2026-12-26T14:13:03.803Z"
+   "album": "BD Music Presents Louis Armstrong",
+   "image": "https://i.scdn.co/image/ab67616d0000485114d3e87edcee8ca6d1029cd0",
+   "url": "https://open.spotify.com/track/1dEpbFXDk6sm3vhBQzAgdR",
+   "played_at": "2026-12-27T15:51:42.206Z"
   },
   {
-   "name": "River (feat. Ed Sheeran)",
+   "name": "Stormy Weather",
    "artists": [
-    "Eminem",
-    "Ed Sheeran"
+    "Etta James"
    ],
-   "album": "Revival",
-   "image": "https://i.scdn.co/image/ab67616d00004851dee6b58d35215322626b5701",
-   "url": "https://open.spotify.com/track/1cS0TgbR263ey9jn0MwD2s",
-   "played_at": "2026-12-26T13:57:10.836Z"
+   "album": "At Last!",
+   "image": "https://i.scdn.co/image/ab67616d00004851b2229a8fdf377abaf3652624",
+   "url": "https://open.spotify.com/track/2IdwQxhJn9ZE4zIotcCefR",
+   "played_at": "2026-12-27T15:48:10.180Z"
   },
   {
-   "name": "Love Me Not",
+   "name": "Dream A Little Dream Of Me - Single Version",
    "artists": [
-    "Ravyn Lenae"
+    "Ella Fitzgerald",
+    "Louis Armstrong"
    ],
-   "album": "Bird's Eye",
-   "image": "https://i.scdn.co/image/ab67616d000048510e62daaea2c7b94053e1c142",
-   "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
-   "played_at": "2026-12-26T13:52:51.365Z"
+   "album": "Love, Ella",
+   "image": "https://i.scdn.co/image/ab67616d0000485188ab39d88260598e95ebf5f4",
+   "url": "https://open.spotify.com/track/78MI7mu1LV1k4IA2HzKmHe",
+   "played_at": "2026-12-27T15:45:02.564Z"
   },
   {
-   "name": "BABY I'M BACK",
+   "name": "Take Five",
    "artists": [
-    "The Kid LAROI"
+    "The Dave Brubeck Quartet"
    ],
-   "album": "THE FIRST TIME (DELUXE VERSION)",
-   "image": "https://i.scdn.co/image/ab67616d000048519454d875c64ae0376b4b59bb",
-   "url": "https://open.spotify.com/track/1KZfsdxhCqX3SJnRjRPJiD",
-   "played_at": "2026-12-26T13:49:26.111Z"
+   "album": "Time Out",
+   "image": "https://i.scdn.co/image/ab67616d00004851b6bd44cf06bf8f4d5ce1e080",
+   "url": "https://open.spotify.com/track/1YQWosTIljIvxAgHWTp7KP",
+   "played_at": "2026-12-27T15:39:14.711Z"
   },
   {
-   "name": "DIE TRYING",
+   "name": "Solitude",
    "artists": [
-    "PARTYNEXTDOOR",
-    "Drake",
-    "Yebba"
+    "Billie Holiday"
    ],
-   "album": "$ome $exy $ongs 4 U",
-   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
-   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
-   "played_at": "2026-12-26T13:46:35.964Z"
+   "album": "Solitude",
+   "image": "https://i.scdn.co/image/ab67616d0000485134708df3636189370a12e6c1",
+   "url": "https://open.spotify.com/track/30QD4VRP9yEneOh0eGTrtJ",
+   "played_at": "2026-12-27T15:33:45.854Z"
   }
  ],
  "top_artists": [
@@ -121,14 +116,14 @@
    "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
   },
   {
-   "name": "Jelly Roll",
-   "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
-   "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
-  },
-  {
    "name": "Tame Impala",
    "image": "https://i.scdn.co/image/ab6761610000f178e412a782245eb20d9626c601",
    "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+  },
+  {
+   "name": "Olivia Rodrigo",
+   "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
+   "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
   },
   {
    "name": "Russ",
@@ -138,14 +133,14 @@
  ],
  "top_tracks": [
   {
-   "name": "Bloodline",
+   "name": "So Good (feat. Kendrick Lamar)",
    "artists": [
-    "Alex Warren",
-    "Jelly Roll"
+    "Jhené Aiko",
+    "Kendrick Lamar"
    ],
-   "album": "You'll Be Alright, Kid",
-   "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
-   "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
+   "album": "Westside Whimsy",
+   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT"
   },
   {
    "name": "God's Plan",
@@ -167,23 +162,23 @@
    "url": "https://open.spotify.com/track/2IRZnDFmlqMuOrYOLnZZyc"
   },
   {
-   "name": "So Good (feat. Kendrick Lamar)",
+   "name": "Bloodline",
    "artists": [
-    "Jhené Aiko",
-    "Kendrick Lamar"
-   ],
-   "album": "Westside Whimsy",
-   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
-   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT"
-  },
-  {
-   "name": "Need A Favor",
-   "artists": [
+    "Alex Warren",
     "Jelly Roll"
    ],
-   "album": "Whitsitt Chapel",
-   "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
-   "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
+   "album": "You'll Be Alright, Kid",
+   "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
+   "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
+  },
+  {
+   "name": "vampire",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "album": "GUTS",
+   "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
+   "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS"
   }
  ],
  "now_playing": null,
@@ -201,14 +196,14 @@
      "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
     },
     {
-     "name": "Jelly Roll",
-     "image": "https://i.scdn.co/image/ab6761610000f17842541adf960bdf295dc0cd98",
-     "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs"
-    },
-    {
      "name": "Tame Impala",
      "image": "https://i.scdn.co/image/ab6761610000f178e412a782245eb20d9626c601",
      "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+    },
+    {
+     "name": "Olivia Rodrigo",
+     "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
+     "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
     },
     {
      "name": "Russ",
@@ -218,14 +213,14 @@
    ],
    "top_tracks": [
     {
-     "name": "Bloodline",
+     "name": "So Good (feat. Kendrick Lamar)",
      "artists": [
-      "Alex Warren",
-      "Jelly Roll"
+      "Jhené Aiko",
+      "Kendrick Lamar"
      ],
-     "album": "You'll Be Alright, Kid",
-     "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
-     "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
+     "album": "Westside Whimsy",
+     "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+     "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT"
     },
     {
      "name": "God's Plan",
@@ -247,23 +242,23 @@
      "url": "https://open.spotify.com/track/2IRZnDFmlqMuOrYOLnZZyc"
     },
     {
-     "name": "So Good (feat. Kendrick Lamar)",
+     "name": "Bloodline",
      "artists": [
-      "Jhené Aiko",
-      "Kendrick Lamar"
-     ],
-     "album": "Westside Whimsy",
-     "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
-     "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT"
-    },
-    {
-     "name": "Need A Favor",
-     "artists": [
+      "Alex Warren",
       "Jelly Roll"
      ],
-     "album": "Whitsitt Chapel",
-     "image": "https://i.scdn.co/image/ab67616d00004851026adcf853fad0af470a9fbb",
-     "url": "https://open.spotify.com/track/07on0OB2cdPt79IFsgdRUy"
+     "album": "You'll Be Alright, Kid",
+     "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
+     "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
+    },
+    {
+     "name": "vampire",
+     "artists": [
+      "Olivia Rodrigo"
+     ],
+     "album": "GUTS",
+     "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
+     "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS"
     }
    ]
   },
@@ -422,5 +417,5 @@
    ]
   }
  },
- "updated_at": "2026-12-26T23:23:00+00:00"
+ "updated_at": "2026-12-27T16:46:52+00:00"
 }
