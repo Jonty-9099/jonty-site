@@ -1,6 +1,26 @@
 {
  "recently_played": [
   {
+   "name": "one of wun",
+   "artists": [
+    "Gunna"
+   ],
+   "album": "One of Wun",
+   "image": "https://i.scdn.co/image/ab67616d000048519a0cbe7c93bc691f48f356ed",
+   "url": "https://open.spotify.com/track/4Na2HfNSr58chvfX69fy36",
+   "played_at": "2026-12-27T20:41:51.999Z"
+  },
+  {
+   "name": "2 Hard 4 The Radio",
+   "artists": [
+    "Drake"
+   ],
+   "album": "ICEMAN",
+   "image": "https://i.scdn.co/image/ab67616d00004851fe9d3ab9adb1d3b59835b81c",
+   "url": "https://open.spotify.com/track/7COiiObIVJIdBcW3J43Iy2",
+   "played_at": "2026-12-27T20:13:58.866Z"
+  },
+  {
    "name": "Cheek To Cheek",
    "artists": [
     "Ella Fitzgerald",
@@ -82,26 +102,6 @@
    "image": "https://i.scdn.co/image/ab67616d0000485188ab39d88260598e95ebf5f4",
    "url": "https://open.spotify.com/track/78MI7mu1LV1k4IA2HzKmHe",
    "played_at": "2026-12-27T15:45:02.564Z"
-  },
-  {
-   "name": "Take Five",
-   "artists": [
-    "The Dave Brubeck Quartet"
-   ],
-   "album": "Time Out",
-   "image": "https://i.scdn.co/image/ab67616d00004851b6bd44cf06bf8f4d5ce1e080",
-   "url": "https://open.spotify.com/track/1YQWosTIljIvxAgHWTp7KP",
-   "played_at": "2026-12-27T15:39:14.711Z"
-  },
-  {
-   "name": "Solitude",
-   "artists": [
-    "Billie Holiday"
-   ],
-   "album": "Solitude",
-   "image": "https://i.scdn.co/image/ab67616d0000485134708df3636189370a12e6c1",
-   "url": "https://open.spotify.com/track/30QD4VRP9yEneOh0eGTrtJ",
-   "played_at": "2026-12-27T15:33:45.854Z"
   }
  ],
  "top_artists": [
@@ -116,11 +116,6 @@
    "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
   },
   {
-   "name": "Tame Impala",
-   "image": "https://i.scdn.co/image/ab6761610000f178e412a782245eb20d9626c601",
-   "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-  },
-  {
    "name": "Olivia Rodrigo",
    "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
    "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
@@ -129,6 +124,11 @@
    "name": "Russ",
    "image": "https://i.scdn.co/image/ab6761610000f178d155a3a187977765ffd9e07a",
    "url": "https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS"
+  },
+  {
+   "name": "Tame Impala",
+   "image": "https://i.scdn.co/image/ab6761610000f178e412a782245eb20d9626c601",
+   "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
   }
  ],
  "top_tracks": [
@@ -196,11 +196,6 @@
      "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
     },
     {
-     "name": "Tame Impala",
-     "image": "https://i.scdn.co/image/ab6761610000f178e412a782245eb20d9626c601",
-     "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-    },
-    {
      "name": "Olivia Rodrigo",
      "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
      "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
@@ -209,6 +204,11 @@
      "name": "Russ",
      "image": "https://i.scdn.co/image/ab6761610000f178d155a3a187977765ffd9e07a",
      "url": "https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS"
+    },
+    {
+     "name": "Tame Impala",
+     "image": "https://i.scdn.co/image/ab6761610000f178e412a782245eb20d9626c601",
+     "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
     }
    ],
    "top_tracks": [
@@ -417,5 +417,5 @@
    ]
   }
  },
- "updated_at": "2026-12-27T16:46:52+00:00"
+ "updated_at": "2026-12-27T21:14:39+00:00"
 }
