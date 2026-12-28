@@ -1,6 +1,67 @@
 {
  "recently_played": [
   {
+   "name": "So Good (feat. Kendrick Lamar)",
+   "artists": [
+    "Jhené Aiko",
+    "Kendrick Lamar"
+   ],
+   "album": "Westside Whimsy",
+   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+   "played_at": "2026-12-27T23:58:15.984Z"
+  },
+  {
+   "name": "the cure",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "album": "you seem pretty sad for a girl so in love",
+   "image": "https://i.scdn.co/image/ab67616d000048515cf234eeb7a2edf44bf64a46",
+   "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H",
+   "played_at": "2026-12-27T23:52:31.487Z"
+  },
+  {
+   "name": "Snooze",
+   "artists": [
+    "SZA"
+   ],
+   "album": "SOS",
+   "image": "https://i.scdn.co/image/ab67616d00004851bc18bdade69ec5ef0bb25b17",
+   "url": "https://open.spotify.com/track/4iZ4pt7kvcaH6Yo8UoZ4s2",
+   "played_at": "2026-12-27T23:47:25.013Z"
+  },
+  {
+   "name": "Snooze",
+   "artists": [
+    "SZA"
+   ],
+   "album": "SOS",
+   "image": "https://i.scdn.co/image/ab67616d00004851bc18bdade69ec5ef0bb25b17",
+   "url": "https://open.spotify.com/track/4iZ4pt7kvcaH6Yo8UoZ4s2",
+   "played_at": "2026-12-27T22:26:46.801Z"
+  },
+  {
+   "name": "No Pole",
+   "artists": [
+    "Don Toliver"
+   ],
+   "album": "Love Sick (Deluxe)",
+   "image": "https://i.scdn.co/image/ab67616d00004851307323fa550564b0201b1d76",
+   "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
+   "played_at": "2026-12-27T22:24:21.202Z"
+  },
+  {
+   "name": "Use Somebody",
+   "artists": [
+    "Kings of Leon"
+   ],
+   "album": "Only By The Night",
+   "image": "https://i.scdn.co/image/ab67616d000048512519d01c0cca06f134eeadd8",
+   "url": "https://open.spotify.com/track/5VGlqQANWDKJFl0MBG3sg2",
+   "played_at": "2026-12-27T22:21:13.787Z"
+  },
+  {
    "name": "one of wun",
    "artists": [
     "Gunna"
@@ -41,67 +102,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048512def9ef3f6a82c8d6fd8c143",
    "url": "https://open.spotify.com/track/0E8q2Fx2XuzXCO2NSAppkR",
    "played_at": "2026-12-27T16:06:02.411Z"
-  },
-  {
-   "name": "Unforgettable",
-   "artists": [
-    "Nat King Cole"
-   ],
-   "album": "Unforgettable",
-   "image": "https://i.scdn.co/image/ab67616d00004851fdd261528e3590ac36bb85f0",
-   "url": "https://open.spotify.com/track/648TTtYB0bH0P8Hfy0FmkL",
-   "played_at": "2026-12-27T16:01:47.190Z"
-  },
-  {
-   "name": "I Fall In Love Too Easily",
-   "artists": [
-    "Chet Baker"
-   ],
-   "album": "Chet Baker Sings",
-   "image": "https://i.scdn.co/image/ab67616d00004851f12f8e33e377ba119ecbd26b",
-   "url": "https://open.spotify.com/track/0F845nujLVqCb0XMZCh5Pc",
-   "played_at": "2026-12-27T15:58:35.426Z"
-  },
-  {
-   "name": "I'll Be Seeing You",
-   "artists": [
-    "Billie Holiday"
-   ],
-   "album": "Billie Holiday",
-   "image": "https://i.scdn.co/image/ab67616d00004851f8743d2c7812763f7f66e83b",
-   "url": "https://open.spotify.com/track/4smkJW6uzoHxGReZqqwHS5",
-   "played_at": "2026-12-27T15:55:13.763Z"
-  },
-  {
-   "name": "La vie en rose",
-   "artists": [
-    "Louis Armstrong"
-   ],
-   "album": "BD Music Presents Louis Armstrong",
-   "image": "https://i.scdn.co/image/ab67616d0000485114d3e87edcee8ca6d1029cd0",
-   "url": "https://open.spotify.com/track/1dEpbFXDk6sm3vhBQzAgdR",
-   "played_at": "2026-12-27T15:51:42.206Z"
-  },
-  {
-   "name": "Stormy Weather",
-   "artists": [
-    "Etta James"
-   ],
-   "album": "At Last!",
-   "image": "https://i.scdn.co/image/ab67616d00004851b2229a8fdf377abaf3652624",
-   "url": "https://open.spotify.com/track/2IdwQxhJn9ZE4zIotcCefR",
-   "played_at": "2026-12-27T15:48:10.180Z"
-  },
-  {
-   "name": "Dream A Little Dream Of Me - Single Version",
-   "artists": [
-    "Ella Fitzgerald",
-    "Louis Armstrong"
-   ],
-   "album": "Love, Ella",
-   "image": "https://i.scdn.co/image/ab67616d0000485188ab39d88260598e95ebf5f4",
-   "url": "https://open.spotify.com/track/78MI7mu1LV1k4IA2HzKmHe",
-   "played_at": "2026-12-27T15:45:02.564Z"
   }
  ],
  "top_artists": [
@@ -328,14 +328,14 @@
      "url": "https://open.spotify.com/track/1yfKakY4rvI17lk20ekuRA"
     },
     {
-     "name": "Bloodline",
+     "name": "So Good (feat. Kendrick Lamar)",
      "artists": [
-      "Alex Warren",
-      "Jelly Roll"
+      "Jhené Aiko",
+      "Kendrick Lamar"
      ],
-     "album": "You'll Be Alright, Kid",
-     "image": "https://i.scdn.co/image/ab67616d00004851d6371b93dc556ff52b4cd945",
-     "url": "https://open.spotify.com/track/2qPQcfUgizNDOIv1orkTAd"
+     "album": "Westside Whimsy",
+     "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+     "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT"
     }
    ]
   },
@@ -417,5 +417,5 @@
    ]
   }
  },
- "updated_at": "2026-12-27T21:14:39+00:00"
+ "updated_at": "2026-12-28T01:28:10+00:00"
 }
