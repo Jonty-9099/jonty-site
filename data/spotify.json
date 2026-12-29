@@ -1,6 +1,89 @@
 {
  "recently_played": [
   {
+   "name": "Save Your Tears",
+   "artists": [
+    "The Weeknd"
+   ],
+   "album": "After Hours",
+   "image": "https://i.scdn.co/image/ab67616d000048518863bc11d2aa12b54f5aeb36",
+   "url": "https://open.spotify.com/track/5QO79kh1waicV47BqGRL3g",
+   "played_at": "2026-12-29T13:31:14.794Z"
+  },
+  {
+   "name": "Sweater Weather",
+   "artists": [
+    "The Neighbourhood"
+   ],
+   "album": "I Love You.",
+   "image": "https://i.scdn.co/image/ab67616d000048518265a736a1eb838ad5a0b921",
+   "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
+   "played_at": "2026-12-29T13:27:38.695Z"
+  },
+  {
+   "name": "BABY I'M BACK",
+   "artists": [
+    "The Kid LAROI"
+   ],
+   "album": "THE FIRST TIME (DELUXE VERSION)",
+   "image": "https://i.scdn.co/image/ab67616d000048519454d875c64ae0376b4b59bb",
+   "url": "https://open.spotify.com/track/1KZfsdxhCqX3SJnRjRPJiD",
+   "played_at": "2026-12-29T13:23:37.753Z"
+  },
+  {
+   "name": "Mourning",
+   "artists": [
+    "Post Malone"
+   ],
+   "album": "AUSTIN",
+   "image": "https://i.scdn.co/image/ab67616d0000485171cae34ad5a39bdab78af13e",
+   "url": "https://open.spotify.com/track/3pI3nzi2Y0Iyj1nATDOeQV",
+   "played_at": "2026-12-29T12:18:37.997Z"
+  },
+  {
+   "name": "Get It Together",
+   "artists": [
+    "Drake",
+    "Black Coffee",
+    "Jorja Smith"
+   ],
+   "album": "More Life",
+   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
+   "url": "https://open.spotify.com/track/7y6c07pgjZvtHI9kuMVqk1",
+   "played_at": "2026-12-29T12:16:09.650Z"
+  },
+  {
+   "name": "TOO SOON (feat. Babyface)",
+   "artists": [
+    "Jack Harlow",
+    "Babyface"
+   ],
+   "album": "TOO SOON (feat. Babyface)",
+   "image": "https://i.scdn.co/image/ab67616d00004851ef8ff7f32bc8da67754ab9b0",
+   "url": "https://open.spotify.com/track/55L3FIAs21pUNwCUMQ0wpJ",
+   "played_at": "2026-12-29T12:11:58.797Z"
+  },
+  {
+   "name": "Adore You",
+   "artists": [
+    "Harry Styles"
+   ],
+   "album": "Fine Line",
+   "image": "https://i.scdn.co/image/ab67616d0000485125180571abce9472f61bd722",
+   "url": "https://open.spotify.com/track/3jjujdWJ72nww5eGnfs2E7",
+   "played_at": "2026-12-29T12:09:36.493Z"
+  },
+  {
+   "name": "YUKON",
+   "artists": [
+    "Justin Bieber"
+   ],
+   "album": "SWAG LIVE FROM COACHELLA (Weekend I)",
+   "image": "https://i.scdn.co/image/ab67616d00004851cd94f516227c9a79df614af3",
+   "url": "https://open.spotify.com/track/3P4G1M7uC60ukJlT63pqCu",
+   "played_at": "2026-12-29T12:06:08.896Z"
+  },
+  {
    "name": "Unforgettable",
    "artists": [
     "French Montana",
@@ -21,89 +104,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048519416ed64daf84936d89e671c",
    "url": "https://open.spotify.com/track/3BtuIIrQlkujKPuWF2B85z",
    "played_at": "2026-12-28T23:37:01.932Z"
-  },
-  {
-   "name": "drop dead",
-   "artists": [
-    "Olivia Rodrigo"
-   ],
-   "album": "you seem pretty sad for a girl so in love",
-   "image": "https://i.scdn.co/image/ab67616d000048516949b83f85d782b21ce70583",
-   "url": "https://open.spotify.com/track/3fRCAPMMZ8l8P9YKI6OCzD",
-   "played_at": "2026-12-28T13:47:10.168Z"
-  },
-  {
-   "name": "The End Of The World - From “Avengers: Doomsday”",
-   "artists": [
-    "SIENNA SPIRO"
-   ],
-   "album": "The End Of The World (From “Avengers: Doomsday”)",
-   "image": "https://i.scdn.co/image/ab67616d0000485130f4e9f1df826d5d2da6af34",
-   "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-   "played_at": "2026-12-28T13:46:41.916Z"
-  },
-  {
-   "name": "deja vu",
-   "artists": [
-    "Olivia Rodrigo"
-   ],
-   "album": "SOUR",
-   "image": "https://i.scdn.co/image/ab67616d00004851a91c10fe9472d9bd89802e5a",
-   "url": "https://open.spotify.com/track/6HU7h9RYOaPRFeh0R3UeAr",
-   "played_at": "2026-12-28T13:43:50.717Z"
-  },
-  {
-   "name": "vampire",
-   "artists": [
-    "Olivia Rodrigo"
-   ],
-   "album": "GUTS",
-   "image": "https://i.scdn.co/image/ab67616d00004851e85259a1cae29a8d91f2093d",
-   "url": "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS",
-   "played_at": "2026-12-28T13:40:14.719Z"
-  },
-  {
-   "name": "I Cannot Be (A Sadder Song) (with Gunna)",
-   "artists": [
-    "Post Malone",
-    "Gunna"
-   ],
-   "album": "Twelve Carat Toothache",
-   "image": "https://i.scdn.co/image/ab67616d0000485134362676667a4322838ccc97",
-   "url": "https://open.spotify.com/track/4IxeKzzxUSEgivgtbSbyIK",
-   "played_at": "2026-12-28T12:35:12.822Z"
-  },
-  {
-   "name": "Unforgettable",
-   "artists": [
-    "French Montana",
-    "Swae Lee"
-   ],
-   "album": "Jungle Rules",
-   "image": "https://i.scdn.co/image/ab67616d000048518a31195a371b2233456f6c07",
-   "url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
-   "played_at": "2026-12-28T12:32:22.222Z"
-  },
-  {
-   "name": "LOYAL (feat. Drake)",
-   "artists": [
-    "PARTYNEXTDOOR",
-    "Drake"
-   ],
-   "album": "PARTYMOBILE",
-   "image": "https://i.scdn.co/image/ab67616d0000485162dd320f00cdc4c247d2998b",
-   "url": "https://open.spotify.com/track/6wTOQUNs8XNeTsVAPYubFg",
-   "played_at": "2026-12-28T12:28:38.123Z"
-  },
-  {
-   "name": "Love On The Brain",
-   "artists": [
-    "Rihanna"
-   ],
-   "album": "ANTI (Deluxe)",
-   "image": "https://i.scdn.co/image/ab67616d000048516be9bac15995f089579074de",
-   "url": "https://open.spotify.com/track/5oO3drDxtziYU2H1X23ZIp",
-   "played_at": "2026-12-28T12:25:53.517Z"
   }
  ],
  "top_artists": [
@@ -419,5 +419,5 @@
    ]
   }
  },
- "updated_at": "2026-12-29T02:44:59+00:00"
+ "updated_at": "2026-12-29T18:13:00+00:00"
 }
