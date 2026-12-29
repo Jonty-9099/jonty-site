@@ -1,6 +1,38 @@
 {
  "recently_played": [
   {
+   "name": "Unforgettable",
+   "artists": [
+    "French Montana",
+    "Swae Lee"
+   ],
+   "album": "Jungle Rules",
+   "image": "https://i.scdn.co/image/ab67616d000048518a31195a371b2233456f6c07",
+   "url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
+   "played_at": "2026-12-28T23:42:17.433Z"
+  },
+  {
+   "name": "Too Good",
+   "artists": [
+    "Drake",
+    "Rihanna"
+   ],
+   "album": "Views",
+   "image": "https://i.scdn.co/image/ab67616d000048519416ed64daf84936d89e671c",
+   "url": "https://open.spotify.com/track/3BtuIIrQlkujKPuWF2B85z",
+   "played_at": "2026-12-28T23:37:01.932Z"
+  },
+  {
+   "name": "drop dead",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "album": "you seem pretty sad for a girl so in love",
+   "image": "https://i.scdn.co/image/ab67616d000048516949b83f85d782b21ce70583",
+   "url": "https://open.spotify.com/track/3fRCAPMMZ8l8P9YKI6OCzD",
+   "played_at": "2026-12-28T13:47:10.168Z"
+  },
+  {
    "name": "The End Of The World - From “Avengers: Doomsday”",
    "artists": [
     "SIENNA SPIRO"
@@ -72,36 +104,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048516be9bac15995f089579074de",
    "url": "https://open.spotify.com/track/5oO3drDxtziYU2H1X23ZIp",
    "played_at": "2026-12-28T12:25:53.517Z"
-  },
-  {
-   "name": "NEW DROP",
-   "artists": [
-    "Don Toliver"
-   ],
-   "album": "HARDSTONE PSYCHO",
-   "image": "https://i.scdn.co/image/ab67616d00004851b5050e0d58c704da6bb519e1",
-   "url": "https://open.spotify.com/track/2c7z5oRcPBbqRaBY2mLWcf",
-   "played_at": "2026-12-28T12:22:11.692Z"
-  },
-  {
-   "name": "Do Not Disturb",
-   "artists": [
-    "Drake"
-   ],
-   "album": "More Life",
-   "image": "https://i.scdn.co/image/ab67616d000048514f0fd9dad63977146e685700",
-   "url": "https://open.spotify.com/track/2KvHC9z14GSl4YpkNMX384",
-   "played_at": "2026-12-28T12:18:43.651Z"
-  },
-  {
-   "name": "Folded",
-   "artists": [
-    "Kehlani"
-   ],
-   "album": "Kehlani",
-   "image": "https://i.scdn.co/image/ab67616d00004851d9233d03f5434d9dd46c9fd6",
-   "url": "https://open.spotify.com/track/6sTlzpJaFGkFQ4BNccmbW9",
-   "played_at": "2026-12-27T23:59:24.131Z"
   }
  ],
  "top_artists": [
@@ -270,14 +272,14 @@
      "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
-     "name": "Post Malone",
-     "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
-     "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
-    },
-    {
      "name": "Olivia Rodrigo",
      "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
      "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+    },
+    {
+     "name": "Post Malone",
+     "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
+     "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
     },
     {
      "name": "J. Cole",
@@ -417,5 +419,5 @@
    ]
   }
  },
- "updated_at": "2026-12-28T19:44:15+00:00"
+ "updated_at": "2026-12-29T02:44:59+00:00"
 }
