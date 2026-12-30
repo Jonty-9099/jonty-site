@@ -1,6 +1,87 @@
 {
  "recently_played": [
   {
+   "name": "Airbender",
+   "artists": [
+    "Anderson .Paak",
+    "Cordae"
+   ],
+   "album": "Heavy Is The Crown",
+   "image": "https://i.scdn.co/image/ab67616d00004851e9c1b191c7e4b2f85e6431e8",
+   "url": "https://open.spotify.com/track/4xBSR1MvDskoAGOwQERjX8",
+   "played_at": "2026-12-30T11:07:34.083Z"
+  },
+  {
+   "name": "The Less I Know The Better",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "Currents",
+   "image": "https://i.scdn.co/image/ab67616d000048519e1cfc756886ac782e363d79",
+   "url": "https://open.spotify.com/track/6K4t31amVTZDgR3sKmwUJJ",
+   "played_at": "2026-12-30T11:06:12.870Z"
+  },
+  {
+   "name": "Diet Pepsi",
+   "artists": [
+    "Addison Rae"
+   ],
+   "album": "Addison",
+   "image": "https://i.scdn.co/image/ab67616d00004851089511953028cbfeb095c593",
+   "url": "https://open.spotify.com/track/6ouhsRJ7gExB7LCYjITk4Y",
+   "played_at": "2026-12-30T11:02:36.671Z"
+  },
+  {
+   "name": "drop dead",
+   "artists": [
+    "Olivia Rodrigo"
+   ],
+   "album": "drop dead",
+   "image": "https://i.scdn.co/image/ab67616d00004851c25b53f0a34aa1bb4f77cb3e",
+   "url": "https://open.spotify.com/track/6gkbtMtioHgtyGjrMel6ei",
+   "played_at": "2026-12-30T10:59:53.568Z"
+  },
+  {
+   "name": "I Like Me Better",
+   "artists": [
+    "Lauv"
+   ],
+   "album": "I met you when I was 18. (the playlist)",
+   "image": "https://i.scdn.co/image/ab67616d000048519ed5fcf212f05d55b1e61eae",
+   "url": "https://open.spotify.com/track/4MagTPnkPiDuIa4P8GtW1b",
+   "played_at": "2026-12-30T10:56:28.971Z"
+  },
+  {
+   "name": "God's Plan",
+   "artists": [
+    "Drake"
+   ],
+   "album": "Scorpion",
+   "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
+   "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn",
+   "played_at": "2026-12-30T10:53:18.481Z"
+  },
+  {
+   "name": "Lover",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "album": "Lover",
+   "image": "https://i.scdn.co/image/ab67616d00004851e787cffec20aa2a396a61647",
+   "url": "https://open.spotify.com/track/1dGr1c8CrMLDpV6mPbImSI",
+   "played_at": "2026-12-30T10:50:24.431Z"
+  },
+  {
+   "name": "Somebody Else",
+   "artists": [
+    "The 1975"
+   ],
+   "album": "I like it when you sleep, for you are so beautiful yet so unaware of it",
+   "image": "https://i.scdn.co/image/ab67616d00004851d3de03550f715df1ea7e0c08",
+   "url": "https://open.spotify.com/track/5hc71nKsUgtwQ3z52KEKQk",
+   "played_at": "2026-12-29T22:31:16.998Z"
+  },
+  {
    "name": "drivers license",
    "artists": [
     "Olivia Rodrigo"
@@ -19,91 +100,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851e787cffec20aa2a396a61647",
    "url": "https://open.spotify.com/track/1dGr1c8CrMLDpV6mPbImSI",
    "played_at": "2026-12-29T22:25:25.705Z"
-  },
-  {
-   "name": "Massive",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Honestly, Nevermind",
-   "image": "https://i.scdn.co/image/ab67616d0000485122dfcfcc0742f339986d20cb",
-   "url": "https://open.spotify.com/track/0oiv4E896TUTTeQU0cmIui",
-   "played_at": "2026-12-29T22:20:39.271Z"
-  },
-  {
-   "name": "Pray For Me",
-   "artists": [
-    "The Weeknd",
-    "Kendrick Lamar"
-   ],
-   "album": "The Highlights",
-   "image": "https://i.scdn.co/image/ab67616d0000485112a76d1b13ef07188f7dfbc9",
-   "url": "https://open.spotify.com/track/6huNf4dutXRjJyGn7f5BPS",
-   "played_at": "2026-12-29T21:57:09.749Z"
-  },
-  {
-   "name": "Loser",
-   "artists": [
-    "Tame Impala"
-   ],
-   "album": "Deadbeat",
-   "image": "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b",
-   "url": "https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR",
-   "played_at": "2026-12-29T21:53:42.048Z"
-  },
-  {
-   "name": "ATM",
-   "artists": [
-    "Don Toliver"
-   ],
-   "album": "OCTANE",
-   "image": "https://i.scdn.co/image/ab67616d0000485125c28f3c9fbdbab1a88dd619",
-   "url": "https://open.spotify.com/track/03auLpFLdCv4HozP4pQseu",
-   "played_at": "2026-12-29T21:49:59.845Z"
-  },
-  {
-   "name": "DIE TRYING",
-   "artists": [
-    "PARTYNEXTDOOR",
-    "Drake",
-    "Yebba"
-   ],
-   "album": "$ome $exy $ongs 4 U",
-   "image": "https://i.scdn.co/image/ab67616d0000485182e549302f7a635fedc98331",
-   "url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL",
-   "played_at": "2026-12-29T21:47:36.654Z"
-  },
-  {
-   "name": "So Good (feat. Kendrick Lamar)",
-   "artists": [
-    "Jhené Aiko",
-    "Kendrick Lamar"
-   ],
-   "album": "Westside Whimsy",
-   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
-   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
-   "played_at": "2026-12-29T21:44:25.697Z"
-  },
-  {
-   "name": "Quebec",
-   "artists": [
-    "Drake"
-   ],
-   "album": "HABIBTI (FOMO)",
-   "image": "https://i.scdn.co/image/ab67616d000048512685b70af798b4f272c00d8a",
-   "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN",
-   "played_at": "2026-12-29T21:40:49.944Z"
-  },
-  {
-   "name": "Homecoming",
-   "artists": [
-    "Kanye West",
-    "Chris Martin"
-   ],
-   "album": "Graduation",
-   "image": "https://i.scdn.co/image/ab67616d0000485126f7f19c7f0381e56156c94a",
-   "url": "https://open.spotify.com/track/4iz9lGMjU1lXS51oPmUmTe",
-   "played_at": "2026-12-29T13:32:09.954Z"
   }
  ],
  "top_artists": [
@@ -417,5 +413,5 @@
    ]
   }
  },
- "updated_at": "2026-12-29T23:51:08+00:00"
+ "updated_at": "2026-12-30T12:32:12+00:00"
 }
