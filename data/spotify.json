@@ -1,6 +1,47 @@
 {
  "recently_played": [
   {
+   "name": "Robbery",
+   "artists": [
+    "Juice WRLD"
+   ],
+   "album": "Death Race For Love (Bonus Track Version)",
+   "image": "https://i.scdn.co/image/ab67616d000048518b27d35aa2c6dcf99895d664",
+   "url": "https://open.spotify.com/track/6iaSML1PIYq936g62BDtBq",
+   "played_at": "2026-12-30T22:21:45.217Z"
+  },
+  {
+   "name": "Hope",
+   "artists": [
+    "XXXTENTACION"
+   ],
+   "album": "?",
+   "image": "https://i.scdn.co/image/ab67616d00004851806c160566580d6335d1f16c",
+   "url": "https://open.spotify.com/track/2ZRo7axmMPeSVUvDbGkJah",
+   "played_at": "2026-12-30T22:17:44.650Z"
+  },
+  {
+   "name": "Girls Want Girls (with Lil Baby)",
+   "artists": [
+    "Drake",
+    "Lil Baby"
+   ],
+   "album": "Certified Lover Boy",
+   "image": "https://i.scdn.co/image/ab67616d00004851cd945b4e3de57edd28481a3f",
+   "url": "https://open.spotify.com/track/37Nqx7iavZpotJSDXZWbJ3",
+   "played_at": "2026-12-30T21:51:44.067Z"
+  },
+  {
+   "name": "All Girls Are The Same",
+   "artists": [
+    "Juice WRLD"
+   ],
+   "album": "Goodbye & Good Riddance",
+   "image": "https://i.scdn.co/image/ab67616d00004851f7db43292a6a99b21b51d5b4",
+   "url": "https://open.spotify.com/track/4VXIryQMWpIdGgYR4TrjT1",
+   "played_at": "2026-12-30T21:48:01.564Z"
+  },
+  {
    "name": "Airbender",
    "artists": [
     "Anderson .Paak",
@@ -60,46 +101,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
    "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn",
    "played_at": "2026-12-30T10:53:18.481Z"
-  },
-  {
-   "name": "Lover",
-   "artists": [
-    "Taylor Swift"
-   ],
-   "album": "Lover",
-   "image": "https://i.scdn.co/image/ab67616d00004851e787cffec20aa2a396a61647",
-   "url": "https://open.spotify.com/track/1dGr1c8CrMLDpV6mPbImSI",
-   "played_at": "2026-12-30T10:50:24.431Z"
-  },
-  {
-   "name": "Somebody Else",
-   "artists": [
-    "The 1975"
-   ],
-   "album": "I like it when you sleep, for you are so beautiful yet so unaware of it",
-   "image": "https://i.scdn.co/image/ab67616d00004851d3de03550f715df1ea7e0c08",
-   "url": "https://open.spotify.com/track/5hc71nKsUgtwQ3z52KEKQk",
-   "played_at": "2026-12-29T22:31:16.998Z"
-  },
-  {
-   "name": "drivers license",
-   "artists": [
-    "Olivia Rodrigo"
-   ],
-   "album": "SOUR",
-   "image": "https://i.scdn.co/image/ab67616d00004851a91c10fe9472d9bd89802e5a",
-   "url": "https://open.spotify.com/track/5wANPM4fQCJwkGd4rN57mH",
-   "played_at": "2026-12-29T22:29:28.275Z"
-  },
-  {
-   "name": "Lover",
-   "artists": [
-    "Taylor Swift"
-   ],
-   "album": "Lover",
-   "image": "https://i.scdn.co/image/ab67616d00004851e787cffec20aa2a396a61647",
-   "url": "https://open.spotify.com/track/1dGr1c8CrMLDpV6mPbImSI",
-   "played_at": "2026-12-29T22:25:25.705Z"
   }
  ],
  "top_artists": [
@@ -413,5 +414,5 @@
    ]
   }
  },
- "updated_at": "2026-12-30T12:32:12+00:00"
+ "updated_at": "2026-12-31T01:12:20+00:00"
 }
