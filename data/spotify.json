@@ -1,6 +1,47 @@
 {
  "recently_played": [
   {
+   "name": "Unforgettable",
+   "artists": [
+    "French Montana",
+    "Swae Lee"
+   ],
+   "album": "Jungle Rules",
+   "image": "https://i.scdn.co/image/ab67616d000048518a31195a371b2233456f6c07",
+   "url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
+   "played_at": "2026-12-31T11:57:37.872Z"
+  },
+  {
+   "name": "hate that i made you love me",
+   "artists": [
+    "Ariana Grande"
+   ],
+   "album": "petal",
+   "image": "https://i.scdn.co/image/ab67616d000048518baf677ee2d8dda6cc9fcbd7",
+   "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
+   "played_at": "2026-12-31T11:54:02.376Z"
+  },
+  {
+   "name": "2 Hard 4 The Radio",
+   "artists": [
+    "Drake"
+   ],
+   "album": "ICEMAN",
+   "image": "https://i.scdn.co/image/ab67616d00004851fe9d3ab9adb1d3b59835b81c",
+   "url": "https://open.spotify.com/track/7COiiObIVJIdBcW3J43Iy2",
+   "played_at": "2026-12-31T11:50:59.972Z"
+  },
+  {
+   "name": "LOT OF ME",
+   "artists": [
+    "Lil Tecca"
+   ],
+   "album": "We Love You Tecca 2",
+   "image": "https://i.scdn.co/image/ab67616d00004851f156ced88fa6920e86ddf11f",
+   "url": "https://open.spotify.com/track/2ZXxRC6V6AXzMdbLQZMHSB",
+   "played_at": "2026-12-30T22:25:11.314Z"
+  },
+  {
    "name": "Robbery",
    "artists": [
     "Juice WRLD"
@@ -61,46 +102,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048519e1cfc756886ac782e363d79",
    "url": "https://open.spotify.com/track/6K4t31amVTZDgR3sKmwUJJ",
    "played_at": "2026-12-30T11:06:12.870Z"
-  },
-  {
-   "name": "Diet Pepsi",
-   "artists": [
-    "Addison Rae"
-   ],
-   "album": "Addison",
-   "image": "https://i.scdn.co/image/ab67616d00004851089511953028cbfeb095c593",
-   "url": "https://open.spotify.com/track/6ouhsRJ7gExB7LCYjITk4Y",
-   "played_at": "2026-12-30T11:02:36.671Z"
-  },
-  {
-   "name": "drop dead",
-   "artists": [
-    "Olivia Rodrigo"
-   ],
-   "album": "drop dead",
-   "image": "https://i.scdn.co/image/ab67616d00004851c25b53f0a34aa1bb4f77cb3e",
-   "url": "https://open.spotify.com/track/6gkbtMtioHgtyGjrMel6ei",
-   "played_at": "2026-12-30T10:59:53.568Z"
-  },
-  {
-   "name": "I Like Me Better",
-   "artists": [
-    "Lauv"
-   ],
-   "album": "I met you when I was 18. (the playlist)",
-   "image": "https://i.scdn.co/image/ab67616d000048519ed5fcf212f05d55b1e61eae",
-   "url": "https://open.spotify.com/track/4MagTPnkPiDuIa4P8GtW1b",
-   "played_at": "2026-12-30T10:56:28.971Z"
-  },
-  {
-   "name": "God's Plan",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Scorpion",
-   "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
-   "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn",
-   "played_at": "2026-12-30T10:53:18.481Z"
   }
  ],
  "top_artists": [
@@ -414,5 +415,5 @@
    ]
   }
  },
- "updated_at": "2026-12-31T01:12:20+00:00"
+ "updated_at": "2026-12-31T16:37:33+00:00"
 }
