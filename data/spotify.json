@@ -1,6 +1,28 @@
 {
  "recently_played": [
   {
+   "name": "So Good (feat. Kendrick Lamar)",
+   "artists": [
+    "Jhené Aiko",
+    "Kendrick Lamar"
+   ],
+   "album": "Westside Whimsy",
+   "image": "https://i.scdn.co/image/ab67616d0000485149bd89da3bd906d2f8406875",
+   "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+   "played_at": "2027-01-02T13:12:31.806Z"
+  },
+  {
+   "name": "Power Trip (feat. Miguel)",
+   "artists": [
+    "J. Cole",
+    "Miguel"
+   ],
+   "album": "Born Sinner (Deluxe Version)",
+   "image": "https://i.scdn.co/image/ab67616d00004851c1bb124f993488cf21b269fc",
+   "url": "https://open.spotify.com/track/2uwnP6tZVVmTovzX5ELooy",
+   "played_at": "2027-01-01T23:26:06.060Z"
+  },
+  {
    "name": "WHITE KEYS",
    "artists": [
     "Dominic Fike"
@@ -83,26 +105,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851281138c415d56cd82514bbb6",
    "url": "https://open.spotify.com/track/5xYS6MQKWWdMYg63hrwIiM",
    "played_at": "2027-01-01T15:50:30.182Z"
-  },
-  {
-   "name": "God's Plan",
-   "artists": [
-    "Drake"
-   ],
-   "album": "Scorpion",
-   "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5",
-   "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn",
-   "played_at": "2027-01-01T15:47:30.982Z"
-  },
-  {
-   "name": "REEL IT IN",
-   "artists": [
-    "Aminé"
-   ],
-   "album": "ONEPOINTFIVE",
-   "image": "https://i.scdn.co/image/ab67616d00004851a52fb68f00620e45ed7467c5",
-   "url": "https://open.spotify.com/track/5qHirGR7M9tdm6C17DlzSY",
-   "played_at": "2027-01-01T15:42:37.600Z"
   }
  ],
  "top_artists": [
@@ -112,14 +114,14 @@
    "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
   },
   {
-   "name": "Olivia Rodrigo",
-   "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
-   "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-  },
-  {
    "name": "Post Malone",
    "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
    "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+  },
+  {
+   "name": "Olivia Rodrigo",
+   "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
+   "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
   },
   {
    "name": "Russ",
@@ -191,14 +193,14 @@
      "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
     },
     {
-     "name": "Olivia Rodrigo",
-     "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
-     "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-    },
-    {
      "name": "Post Malone",
      "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
      "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+    },
+    {
+     "name": "Olivia Rodrigo",
+     "image": "https://i.scdn.co/image/ab6761610000f178b14eb4dcfd2f3858bed06e44",
+     "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
     },
     {
      "name": "Russ",
@@ -341,14 +343,14 @@
   "long_term": {
    "top_artists": [
     {
-     "name": "Post Malone",
-     "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
-     "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
-    },
-    {
      "name": "Drake",
      "image": "https://i.scdn.co/image/ab6761610000f1784293385d324db8558179afd9",
      "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+    },
+    {
+     "name": "Post Malone",
+     "image": "https://i.scdn.co/image/ab6761610000f178e17c0aa1714a03d62b5ce4e0",
+     "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
     },
     {
      "name": "The Weeknd",
@@ -418,5 +420,5 @@
    ]
   }
  },
- "updated_at": "2027-01-02T00:52:44+00:00"
+ "updated_at": "2027-01-02T14:45:46+00:00"
 }
